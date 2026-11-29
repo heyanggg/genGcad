@@ -1,8 +1,32 @@
 {
-  "github_uploaded": false,
+  "github_uploaded": true,
   "repository": "heyanggg/genGcad",
   "branch": "codex/smartgen-gcad-rasr",
   "groups": 17,
   "bundle_set_sha256": "8954de71c2fde80d20ad4bb103fa73d771e1ad6f99d350da5b8749d5cdac25e6",
-  "bytes": 2275126189
+  "bytes": 2275126189,
+  "remote_commit": "8f3c643bfeb2b7d0df7aeb95f1fa6e350729c84b",
+  "remote_parent": "410f98d02e19d0f06aa4255884c6c8af50d9502b",
+  "remote_metrics_verified": true,
+  "main_branch_changed": false,
+  "release_url": "https://github.com/heyanggg/genGcad/releases/tag/smartgen-formal-17-portable-20261129",
+  "archives": [
+    {
+      "archive": "smartgen-formal-17-core-20261129.zip",
+      "bytes": 1079134045,
+      "sha256": "fa20814bf91427294d975db23ed17298d1ba489fb969a33d217d4a11a01c0609",
+      "role": "project_RaSR_8_shared_assets",
+      "url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-17-portable-20261129/smartgen-formal-17-core-20261129.zip",
+      "github_digest": "sha256:fa20814bf91427294d975db23ed17298d1ba489fb969a33d217d4a11a01c0609"
+    },
+    {
+      "archive": "smartgen-formal-17-gen-gcad-20261129.zip",
+      "bytes": 1195992144,
+      "sha256": "fb7d33c8e70ca6e25af1e4908a3e3e513c68516bec6792baf868accfea10c044",
+      "role": "Gen_GCAD_9_results",
+      "url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-17-portable-20261129/smartgen-formal-17-gen-gcad-20261129.zip",
+      "github_digest": "sha256:fb7d33c8e70ca6e25af1e4908a3e3e513c68516bec6792baf868accfea10c044"
+    }
+  ],
+  "new_experiments": 0
 }
