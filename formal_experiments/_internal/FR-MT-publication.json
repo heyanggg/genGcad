@@ -1,0 +1,28 @@
+{
+  "archive": {
+    "archive": "smartgen-formal-18-fr-mt-20261129.zip",
+    "bytes": 133645070,
+    "sha256": "65ee2107fedcba6d44fdba64676326150c2ba8c8452ae0e5e3a85a201663fed8",
+    "role": "FR_MT_increment",
+    "url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-18-fr-mt-20261129/smartgen-formal-18-fr-mt-20261129.zip"
+  },
+  "members": 165,
+  "groups": 18,
+  "selected_f1": 0.9836065573770492,
+  "original_17_archives_unchanged": true,
+  "new_generation_calls": 0,
+  "new_training_runs": 0,
+  "authorization": {
+    "authority": "Human instruction: stop experiments and upload the original FR-MT B3 result 98.3607 percent",
+    "selected_run": "rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3",
+    "selected_f1": 0.9836065573770492,
+    "allow_this_result_below_reference": true,
+    "other_new_attempts_allowed_for_upload": false,
+    "experiments_stopped": true
+  },
+  "github_uploaded": true,
+  "release_url": "https://github.com/heyanggg/genGcad/releases/tag/smartgen-formal-18-fr-mt-20261129",
+  "asset_url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-18-fr-mt-20261129/smartgen-formal-18-fr-mt-20261129.zip",
+  "github_digest": "sha256:65ee2107fedcba6d44fdba64676326150c2ba8c8452ae0e5e3a85a201663fed8",
+  "branch": "codex/smartgen-gcad-rasr"
+}

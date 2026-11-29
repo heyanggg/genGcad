@@ -29,7 +29,7 @@
   "incremental_bytes": 133645070,
   "branch": "codex/smartgen-gcad-rasr",
   "release_tag": "smartgen-formal-18-fr-mt-20261129",
-  "availability": "uploading_FR_MT_increment",
+  "availability": "published",
   "overlay_files": [
     {
       "path": "formal_experiments/directory.txt",
@@ -76,5 +76,6 @@
     "path": "formal_experiments/_internal/base-17-release-manifest.json",
     "sha256": "4460f13c152f5496f2184c7e69e4076edb11fea00eedd377e5d0a20492f843cd"
   },
-  "selected_FR_MT_F1": 0.9836065573770492
+  "selected_FR_MT_F1": 0.9836065573770492,
+  "release_url": "https://github.com/heyanggg/genGcad/releases/tag/smartgen-formal-18-fr-mt-20261129"
 }
