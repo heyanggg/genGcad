@@ -1,0 +1,771 @@
+{
+  "schema": 1,
+  "scenarios": {
+    "FR-DT": {
+      "dataset": "fr",
+      "source": "daytime",
+      "target": "night",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 95.0,
+        "seed": 2024,
+        "input_feature": "hour",
+        "threshold": 0.022233746945858,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false,
+        "calibration_source": "validation"
+      },
+      "compression_threshold": 0.92,
+      "model": "gpt-5.6-sol",
+      "calls": 7,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/FR-DT/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "49275accc317486a7a8bdf0a27a9415d7a5ba5ca742f46fb51bfa2ecc4fe5ace"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/FR-DT/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "1faf8ef1c25777430a3eed4b6b8b6f6f3288b40494fe637384c630b36cdd46e0"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/fr/night/normal.pkl",
+          "sha256": "056d7d5e2b82d951a21f0b648fad6a3b9ab8c5cd663d27e4e5c8c2a1cd10b368"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/fr/night/attack.pkl",
+          "sha256": "56feecf33dd7e77f98d037050909ebc2db631cd6e636b6823d9a7dea07679bd9"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/FR-DT/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "0f55b21160c4a5104c4e29605c426e01100e97164f5c24a946c30b100f6e6ac1"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/FR-DT/models/artifacts/ssc/model.pth",
+          "sha256": "b13ff4e77074dad6efd6ec343214117d63fd9ee16cc47a5763bc38927066b4fc"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/FR-DT/models/artifacts/tof/model.pth",
+          "sha256": "91d7e759a4dce712eb851860b1576b42eb71e42da736a0783818b448a0852763"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/FR-DT/data/artifacts/tof/fr_night_generation_SPPC_th=0.92_gpt-5.6-sol__seed2024_calibrated_none_seq_filter_true.pkl",
+          "sha256": "2b21e2e138460004121ce1ca8b8e244b91e09b587e7bf3bab010ee98ef1c91c3"
+        },
+        "saved_training": {
+          "path": "formal_experiments/Gen_GCAD/FR-DT/data/artifacts/anomaly_detection/train.pkl",
+          "sha256": "89bd4e5a4f549bf366b954a06c78dc117b5eeaa2a222d81239b29de7e08a8340"
+        },
+        "saved_validation": {
+          "path": "formal_experiments/Gen_GCAD/FR-DT/data/artifacts/anomaly_detection/validation.pkl",
+          "sha256": "1e59c29cf64c8ad1244697cdffd07c8bacd99ae513736ed911c6542daa8c1cf2"
+        }
+      },
+      "metrics": {
+        "id": "FR-DT-Gen_GCAD",
+        "scenario": "FR-DT",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9719244512506381,
+          "precision": 0.945382323733863,
+          "recall": 1.0,
+          "FPR": 0.05777310924369748,
+          "FNR": 0.0,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 0.9711134453781513,
+          "TP": 952,
+          "TN": 897,
+          "FP": 55,
+          "FN": 0
+        }
+      }
+    },
+    "FR-MT": {
+      "dataset": "fr",
+      "source": "single",
+      "target": "multiple",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 99.0,
+        "seed": 2024,
+        "input_feature": "device",
+        "threshold": 0.00020209409500239416,
+        "scoring_batch_size": 1,
+        "split": "all",
+        "calibration_views": false,
+        "calibration_source": "training"
+      },
+      "compression_threshold": 0.915,
+      "model": "gpt-5.6-sol",
+      "calls": 9,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/FR-MT/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "e9cc00ae510b531dfd087801ae1ab5138235469f5aad421fad422f0a9ea83b5f"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/FR-MT/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "c96a010506017224c575d79dd43b0ec5d09ceb4a7cd8fd377f817a9d558a38fd"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/fr/multiple/normal.pkl",
+          "sha256": "50360b3d5c90d35fa8b1760f09bac8cbbfc77e669d4a6a3f8cf476f8bf2a4c7a"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/fr/multiple/attack.pkl",
+          "sha256": "d2282e1fdf38c06cd7aa6f57dcd3bd91971ef88b95ccbbef5a9d7ac4f03dcb3e"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/FR-MT/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "719fe5a28310f030dd0beef8a1652935d3f13d9cf804a692fddc34f8ed8d0e95"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/FR-MT/models/artifacts/ssc/model.pth",
+          "sha256": "52f5567b0e6253d3cfd74c774286b533b46892232b77c97e108600cc86e1b909"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/FR-MT/models/artifacts/tof/model.pth",
+          "sha256": "741981364ca4e7103c48629abb1ed05703100400494b22a15d91e5e7768c6488"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/FR-MT/data/artifacts/tof/fr_multiple_generation_SPPC_th=0.915_gpt-5.6-sol__seed2024_gcad_h2_original_seq_filter_true.pkl",
+          "sha256": "2013118783fadb4315c25ae56bc0c7b90636d079a7a1a8b22a083f23d8269291"
+        }
+      },
+      "metrics": {
+        "id": "FR-MT-Gen_GCAD",
+        "scenario": "FR-MT",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.994475138121547,
+          "precision": 0.989010989010989,
+          "recall": 1.0,
+          "FPR": 0.011111111111111112,
+          "FNR": 0.0,
+          "auroc": 0.9968518518518518,
+          "auprc": 0.9937728937728938,
+          "accuracy": 0.9944444444444445,
+          "TP": 90,
+          "TN": 89,
+          "FP": 1,
+          "FN": 0
+        }
+      }
+    },
+    "FR-ST": {
+      "dataset": "fr",
+      "source": "winter",
+      "target": "spring",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 95.5,
+        "seed": 2024,
+        "input_feature": "action",
+        "threshold": 0.574917899533904,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false,
+        "calibration_source": "validation"
+      },
+      "compression_threshold": 0.918,
+      "model": "gpt-5.6-sol",
+      "calls": 16,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/FR-ST/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "bbaf902a85a145fcf4a874cbe1e06e794c3648bfcebac81c9cfc940e430cd84f"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/FR-ST/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "5ed99cb3c2084e1e8a2917ee81930460638dabea37c43acc66393c5bc8722d76"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/fr/spring/normal.pkl",
+          "sha256": "3a1fa8f6de48ede61f34a8ffeae590d8f1a0df4cacd18ae94252b74a4c300444"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/fr/spring/attack.pkl",
+          "sha256": "6fe6a85932fe7ceb5a08f20a716435012d4312ed31aa910192969d9c9b7a01e9"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/FR-ST/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "d3328fbdf57cda2180d8da7a18b9fd905436d28f1cee5dbc8429cddf7285648b"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/FR-ST/models/artifacts/ssc/model.pth",
+          "sha256": "0a99c84337b1f77f9e703fd2299f31b5016536e06285b5db940c5aa7eba79d2c"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/FR-ST/models/artifacts/tof/model.pth",
+          "sha256": "4eb24be0a8151f58b8537c5679ec4c543ae1435abff46d489e5788159b488687"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/FR-ST/data/artifacts/tof/fr_spring_generation_SPPC_th=0.918_gpt-5.6-sol__seed2024_gcad_require_explore_seq_filter_true.pkl",
+          "sha256": "e066c9f5b80b285aed68bc7806c3d14e165df5670bd25e97bc3b808105d31d42"
+        },
+        "saved_training": {
+          "path": "formal_experiments/Gen_GCAD/FR-ST/data/artifacts/anomaly_detection/train.pkl",
+          "sha256": "96c3e70a2a04bcb3fea5bbc8b34e09a60d1350824e1d19d236f3cc9b65c9d6db"
+        },
+        "saved_validation": {
+          "path": "formal_experiments/Gen_GCAD/FR-ST/data/artifacts/anomaly_detection/validation.pkl",
+          "sha256": "fcb58584212e8c69ab211b62833461ff5cbf416a79694fc8c60a9f10f6915c73"
+        }
+      },
+      "metrics": {
+        "id": "FR-ST-Gen_GCAD",
+        "scenario": "FR-ST",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9617486338797814,
+          "precision": 0.9263157894736842,
+          "recall": 1.0,
+          "FPR": 0.07954545454545454,
+          "FNR": 0.0,
+          "auroc": 0.9788223140495868,
+          "auprc": 0.9752206950826237,
+          "accuracy": 0.9602272727272727,
+          "TP": 88,
+          "TN": 81,
+          "FP": 7,
+          "FN": 0
+        }
+      }
+    },
+    "SP-DT": {
+      "dataset": "sp",
+      "source": "daytime",
+      "target": "night",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 95.0,
+        "seed": 2024,
+        "input_feature": "hour",
+        "threshold": 0.002369719964917749,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false,
+        "calibration_source": "validation"
+      },
+      "compression_threshold": 0.917,
+      "model": "gpt-5.6-sol",
+      "calls": 13,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/SP-DT/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "be0b4f276b3bd783c41329d7c07a780c0b5b5b85b8cbe822a46d88dddf296fbe"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/SP-DT/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "24a0b5275fa8c249d09af4b0b41995fc3be1f88eefefdff33ce7bebbc1a755a8"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/sp/night/normal.pkl",
+          "sha256": "ef79cd1e0e64934ac63f8cc647d87d476f18391d647dc7d97e95bb8c5fa78ae0"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/sp/night/attack.pkl",
+          "sha256": "7758d19dbd13f8ea069cf51b2091c8055372351570e54c0c3b5b979d21e19695"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/SP-DT/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "5a0694a2baed0a9deafd180f0fee372e454d1afffe7c3b430dd3609c56c326a5"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/SP-DT/models/artifacts/ssc/model.pth",
+          "sha256": "aef5dca85758108e6ea16f94be38d9dd3f94535e1618611aef4dec034570b295"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/SP-DT/models/artifacts/tof/model.pth",
+          "sha256": "3b303515d3d50bcbde53e682eecf553ceb4b981994de948da83bd00a878a5556"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/SP-DT/data/artifacts/tof/sp_night_generation_SPPC_th=0.917_gpt-5.6-sol__seed2024_gcad_h4_auto_envaware_seq_filter_true.pkl",
+          "sha256": "0f9a7ff7e0e12c7ba22a25dd807cf0955e254ea0b2ed31b2f861af0dddc4ff9a"
+        },
+        "saved_training": {
+          "path": "formal_experiments/Gen_GCAD/SP-DT/data/artifacts/anomaly_detection/train.pkl",
+          "sha256": "cade7df3678339b2b71764967879fe123e26a6df59828fbf13dfe43d33f77bd1"
+        },
+        "saved_validation": {
+          "path": "formal_experiments/Gen_GCAD/SP-DT/data/artifacts/anomaly_detection/validation.pkl",
+          "sha256": "54970d43c9a5e8d86ff2005810e00338f78172251da96f74b7beeabbae21627b"
+        }
+      },
+      "metrics": {
+        "id": "SP-DT-Gen_GCAD",
+        "scenario": "SP-DT",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9844200807847664,
+          "precision": 0.9693181818181819,
+          "recall": 1.0,
+          "FPR": 0.031652989449003514,
+          "FNR": 0.0,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 0.9841735052754983,
+          "TP": 1706,
+          "TN": 1652,
+          "FP": 54,
+          "FN": 0
+        }
+      }
+    },
+    "SP-MT": {
+      "dataset": "sp",
+      "source": "single",
+      "target": "multiple",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 99.0,
+        "seed": 2024,
+        "input_feature": "device",
+        "threshold": 0.0006041320459917165,
+        "scoring_batch_size": 1,
+        "split": "all",
+        "calibration_views": false,
+        "calibration_source": "training"
+      },
+      "compression_threshold": 0.915,
+      "model": "gpt-5.6-sol",
+      "calls": 8,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/SP-MT/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "6d1e21e7ae5f52f4c39dd87ef1e132014cca384598157b9986dae642be8d2f1e"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/SP-MT/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "247d3cd78e69c033bfd930c8e945ae8cc194f5c29a31acdb8cadf8b9459819b0"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/sp/multiple/normal.pkl",
+          "sha256": "428cc7aa0d16b618abc7a69f3f107626a087e49e041ff3f551223789a72d1e28"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/sp/multiple/attack.pkl",
+          "sha256": "8e96aee61946cd9f581638cd067faaf23cbda98ab59aa912ccf087fefaa59bd8"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/SP-MT/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "573be047ad20b966f3bb0f9cd2c16d0ea2637b31c3811c59dad12fa32cbd7c18"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/SP-MT/models/artifacts/ssc/model.pth",
+          "sha256": "3e09856a336c1dee6f4f2feec15d5da32033f8f03198054aa9ecf183356c789a"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/SP-MT/models/artifacts/tof/model.pth",
+          "sha256": "33307695d09b4ce5827a3cc8c08f2d897ee1f1247a6a8b3d6f5a69c12baaae34"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/SP-MT/data/artifacts/tof/sp_multiple_generation_SPPC_th=0.915_gpt-5.6-sol__seed2024_gcad_h4_original_seq_filter_true.pkl",
+          "sha256": "ae2da406b9a7ad92bbc9ab0fe5bf9991adda0b9e6fc9d502f53c97cb85b1d333"
+        }
+      },
+      "metrics": {
+        "id": "SP-MT-Gen_GCAD",
+        "scenario": "SP-MT",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9132947976878613,
+          "precision": 0.8404255319148937,
+          "recall": 1.0,
+          "FPR": 0.189873417721519,
+          "FNR": 0.0,
+          "auroc": 0.8588567537253645,
+          "auprc": 0.8286212795073554,
+          "accuracy": 0.9050632911392406,
+          "TP": 158,
+          "TN": 128,
+          "FP": 30,
+          "FN": 0
+        }
+      }
+    },
+    "SP-ST": {
+      "dataset": "sp",
+      "source": "winter",
+      "target": "spring",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 95.0,
+        "seed": 2024,
+        "input_feature": "action",
+        "threshold": 1.1483060121536255,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false,
+        "calibration_source": "validation"
+      },
+      "compression_threshold": 0.915,
+      "model": "gpt-5.6-sol",
+      "calls": 16,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/SP-ST/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "89f6cab8cfd78673b36b3f22fd9c1185656a83cb46c2bf3c6a8991b0372388f2"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/SP-ST/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "2f8a94b9743986fe8d052b851ea6da1749bfec1a2c39e43684aa68b56b4df633"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/sp/spring/normal.pkl",
+          "sha256": "bf0543ee88bf5a97e1acad045e3b72749ac8c78e3d27d3ae617b813dd6183ef7"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/sp/spring/attack.pkl",
+          "sha256": "7ea75d71ce7c3a587fb8ee591a743430d6fcc4e2a100611256720c68e574f5e1"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/SP-ST/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "cdaa6206561383b39200eb0576df919b2ee36b91332411965a5f36b686bcc128"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/SP-ST/models/artifacts/ssc/model.pth",
+          "sha256": "e00c7aa604d232072ccd8e34e7574a3011c25e25d8935ab8ecb204b1c0ae704d"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/SP-ST/models/artifacts/tof/model.pth",
+          "sha256": "41747282a2dcc9260cc814ca886e457a18d7f2d52b2bb1da01541df3c7d7608a"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/SP-ST/data/artifacts/tof/sp_spring_generation_SPPC_th=0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware_seq_filter_true.pkl",
+          "sha256": "1fa62e448203dbad9854f87fedfaf671640a5c044938be31af980156c8115413"
+        },
+        "saved_training": {
+          "path": "formal_experiments/Gen_GCAD/SP-ST/data/artifacts/anomaly_detection/train.pkl",
+          "sha256": "3a00173638c9d6b77bff34474eefcb2e51f068428104442ac505d57214961c5c"
+        },
+        "saved_validation": {
+          "path": "formal_experiments/Gen_GCAD/SP-ST/data/artifacts/anomaly_detection/validation.pkl",
+          "sha256": "5bf2858420ce4b51cd9235e2db0ae3348c35d198a0757873ae5fb7cc946d67a5"
+        }
+      },
+      "metrics": {
+        "id": "SP-ST-Gen_GCAD",
+        "scenario": "SP-ST",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9711215580926797,
+          "precision": 0.9500657030223391,
+          "recall": 0.9931318681318682,
+          "FPR": 0.0521978021978022,
+          "FNR": 0.006868131868131868,
+          "auroc": 0.9826787223765246,
+          "auprc": 0.9791831466321852,
+          "accuracy": 0.970467032967033,
+          "TP": 723,
+          "TN": 690,
+          "FP": 38,
+          "FN": 5
+        }
+      }
+    },
+    "US-DT": {
+      "dataset": "us",
+      "source": "daytime",
+      "target": "night",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 93.0,
+        "seed": 2024,
+        "input_feature": "hour",
+        "threshold": 0.0020601516449823974,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false,
+        "calibration_source": "validation"
+      },
+      "compression_threshold": 0.919,
+      "model": "gpt-5.6-sol",
+      "calls": 18,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/US-DT/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "7f172ac9db2c3d6024f4345b96a47a44d07d582056498b5ad3dd8f8909823d81"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/US-DT/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "0ac2e56e5aae29dc884843238fb5379b9ff3f445880bdbb198b620b2e4b73072"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/us/night/normal.pkl",
+          "sha256": "afc8138967467e3a24ce68c64a496409017537b680698aa19f2c85befa65f03a"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/us/night/attack.pkl",
+          "sha256": "daebbcbeed00ad6e540bd41d2ee9a8f8bd93308a4a9857f121ef727e21d04a69"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/US-DT/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "8571a1cf710b1c4835e03631c837d3961443f978661ce41ea8c70193ed6765b6"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/US-DT/models/artifacts/ssc/model.pth",
+          "sha256": "ca3dc4c8a96d9b93ada39cc97f099016c6254e3cd6ec8e75a7f313c0500a2691"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/US-DT/models/artifacts/tof/model.pth",
+          "sha256": "ac50565263947be9a1af4cfc41bb26ee2e473fcd7f9ace7feeaf311c520abf98"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/US-DT/data/artifacts/tof/us_night_generation_SPPC_th=0.919_gpt-5.6-sol__seed2024_gcad_balanced11_night5pct_seq_filter_true.pkl",
+          "sha256": "4946cf2777ac66e6a38f38a19391caa9babe16e59fac88c9f766f0d1ab01d58c"
+        },
+        "saved_training": {
+          "path": "formal_experiments/Gen_GCAD/US-DT/data/artifacts/anomaly_detection/train.pkl",
+          "sha256": "c3cc79c7535db1b78120ad0caf6ed47c07d0822d391c3c55eebaad325c10d18a"
+        },
+        "saved_validation": {
+          "path": "formal_experiments/Gen_GCAD/US-DT/data/artifacts/anomaly_detection/validation.pkl",
+          "sha256": "277886a94a4a3799a3da0644a8706e6ed7ca803af7801ebf0a008751335f090c"
+        }
+      },
+      "metrics": {
+        "id": "US-DT-Gen_GCAD",
+        "scenario": "US-DT",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9035871045860452,
+          "precision": 0.95550576184379,
+          "recall": 0.8570198105081827,
+          "FPR": 0.03990812517944301,
+          "FNR": 0.1429801894918174,
+          "auroc": 0.9417488116885189,
+          "auprc": 0.9585462390836756,
+          "accuracy": 0.9085558426643698,
+          "TP": 2985,
+          "TN": 3344,
+          "FP": 139,
+          "FN": 498
+        }
+      }
+    },
+    "US-MT": {
+      "dataset": "us",
+      "source": "single",
+      "target": "multiple",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 99.0,
+        "seed": 2024,
+        "input_feature": "device",
+        "threshold": 8.947730384534247e-05,
+        "scoring_batch_size": 1,
+        "split": "all",
+        "calibration_views": false,
+        "calibration_source": "training"
+      },
+      "compression_threshold": 0.913,
+      "model": "gpt-5.6-sol",
+      "calls": 26,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/US-MT/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "25151136a1816404a00e018ce68b18d09e7f9d4228183ce448650b1c6cff48d3"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/US-MT/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "7b412ed3763aa80aa2c9b484e1f8a27e061743aeb5dfc05bd04fe58f197ff75e"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/us/multiple/normal.pkl",
+          "sha256": "e77b413f676c5eb1b3c1731f8f3dcbaf0a3bb93c0b258392ca6b4a5351d5f884"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/us/multiple/attack.pkl",
+          "sha256": "cd0d5f8a0ea2a1d3f6ed77cd1e16a764fdabe81ac23c3ff7e4802cc1c3722628"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/US-MT/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "99fc137db764465d35df2501fef3954b2e7e905b00b856288719848cd6f0d600"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/US-MT/models/artifacts/ssc/model.pth",
+          "sha256": "cdd99d4480c64673233d3801df72b29dad2a12b25577edf498ddfdb9d919a4ae"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/US-MT/models/artifacts/tof/model.pth",
+          "sha256": "5f7479a5611cba1b3fb62705813164978e2f44f44adbb64c216991496d241eff"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/US-MT/data/artifacts/tof/us_multiple_generation_SPPC_th=0.913_gpt-5.6-sol__seed2024_gcad_h4_original_seq_filter_true.pkl",
+          "sha256": "2dbae9292a61aa174bb173e87a9101ae169b7fb3f5ab9b3548cc182193d34c17"
+        }
+      },
+      "metrics": {
+        "id": "US-MT-Gen_GCAD",
+        "scenario": "US-MT",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9417461482024945,
+          "precision": 0.8899057127010538,
+          "recall": 1.0,
+          "FPR": 0.12371455282019321,
+          "FNR": 0.0,
+          "accuracy": 0.9381427235899034,
+          "TP": 3209,
+          "TN": 2812,
+          "FP": 397,
+          "FN": 0
+        }
+      }
+    },
+    "US-ST": {
+      "dataset": "us",
+      "source": "winter",
+      "target": "spring",
+      "method": "Gen_GCAD",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 95.0,
+        "seed": 2024,
+        "input_feature": "action",
+        "threshold": 1.335315418243408,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false,
+        "calibration_source": "validation"
+      },
+      "compression_threshold": 0.905,
+      "model": "gpt-5.6-sol",
+      "calls": 11,
+      "templates": [],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/Gen_GCAD/US-ST/data/artifacts/source_snapshot/trn.pkl",
+          "sha256": "1069591bb71b831409023f4edc419ec5565cdaa75defd87c3e289d992edf13a3"
+        },
+        "source_tss": {
+          "path": "formal_experiments/Gen_GCAD/US-ST/data/artifacts/source_snapshot/split_trn.pkl",
+          "sha256": "7363d0bd39baf96b73313e0982fcffcddaf560aabf42fcd71d1a79fedf1a2927"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/us/spring/normal.pkl",
+          "sha256": "3118c547ce0feb9ddc8858287cddf9fb0e2619e13323ec8c4b8d1a97666abbef"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/us/spring/attack.pkl",
+          "sha256": "421ddbd0ec3009b0c111b7d7f1d356aa4625033c8c2d963500b8f5975d761bfc"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD/US-ST/models/artifacts/anomaly_detection/detector.pth",
+          "sha256": "ae34c087bb1554d7b0818702c92cf501f9eb51e4c1f25d077f6ad777a50fda02"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD/US-ST/models/artifacts/ssc/model.pth",
+          "sha256": "e45297deaee8f0c290c4ac41a73bbb69c7ec07db435277a1d15ef30f5cb2cd0d"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD/US-ST/models/artifacts/tof/model.pth",
+          "sha256": "753a75d2ffbe024c567f2570768cd86b9d35c7345843eb3e5ca395f1eac8ac2e"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD/US-ST/data/artifacts/tof/us_spring_generation_SPPC_th=0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2_seq_filter_true.pkl",
+          "sha256": "1f20e7660a751e57931c4543e51ffd298c1133217e210df5b6df77f342819f45"
+        },
+        "saved_training": {
+          "path": "formal_experiments/Gen_GCAD/US-ST/data/artifacts/anomaly_detection/train.pkl",
+          "sha256": "7b6c52a320f67728ef5265d403cfdc3a457c2b9fe76042cd21c19ce9d6734ae7"
+        },
+        "saved_validation": {
+          "path": "formal_experiments/Gen_GCAD/US-ST/data/artifacts/anomaly_detection/validation.pkl",
+          "sha256": "55a4384559c2d6df462e38718d2c066af244fffd63914f90551ab6df22a6c14e"
+        }
+      },
+      "metrics": {
+        "id": "US-ST-Gen_GCAD",
+        "scenario": "US-ST",
+        "method": "Gen+GCAD",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9533746331920444,
+          "precision": 0.9377806286080821,
+          "recall": 0.9694960212201591,
+          "FPR": 0.0643236074270557,
+          "FNR": 0.03050397877984085,
+          "auroc": 0.9692301425993288,
+          "auprc": 0.9494183298962511,
+          "accuracy": 0.9525862068965517,
+          "TP": 2924,
+          "TN": 2822,
+          "FP": 194,
+          "FN": 92
+        }
+      }
+    }
+  }
+}

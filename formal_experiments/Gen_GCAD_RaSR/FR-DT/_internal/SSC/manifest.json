@@ -1,0 +1,81 @@
+{
+  "mode": "original SSC on full joint I+J; fixed calls and example upper budget",
+  "origin_quota": null,
+  "source_checkpoint_sha256": "b13ff4e77074dad6efd6ec343214117d63fd9ee16cc47a5763bc38927066b4fc",
+  "J_input": 392,
+  "J_selected_for_prompts": 16,
+  "days": [
+    {
+      "day": 0,
+      "input": 85,
+      "all_retained": 12,
+      "prompt_budget": 6,
+      "actual_prompt_examples": 6,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 6,
+      "prompt_J": 3
+    },
+    {
+      "day": 1,
+      "input": 99,
+      "all_retained": 19,
+      "prompt_budget": 7,
+      "actual_prompt_examples": 7,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 12,
+      "prompt_J": 3
+    },
+    {
+      "day": 2,
+      "input": 125,
+      "all_retained": 14,
+      "prompt_budget": 8,
+      "actual_prompt_examples": 8,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 6,
+      "prompt_J": 2
+    },
+    {
+      "day": 3,
+      "input": 144,
+      "all_retained": 17,
+      "prompt_budget": 8,
+      "actual_prompt_examples": 8,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 9,
+      "prompt_J": 2
+    },
+    {
+      "day": 4,
+      "input": 192,
+      "all_retained": 23,
+      "prompt_budget": 11,
+      "actual_prompt_examples": 11,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 13,
+      "prompt_J": 4
+    },
+    {
+      "day": 5,
+      "input": 40,
+      "all_retained": 4,
+      "prompt_budget": 3,
+      "actual_prompt_examples": 3,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 1,
+      "prompt_J": 1
+    },
+    {
+      "day": 6,
+      "input": 26,
+      "all_retained": 6,
+      "prompt_budget": 4,
+      "actual_prompt_examples": 4,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 2,
+      "prompt_J": 1
+    }
+  ],
+  "actual_examples": 47,
+  "semantics": "memory-only optimization: no_grad and row-wise greedy cosine; no algorithm/threshold change"
+}

@@ -1,0 +1,85 @@
+{
+  "category": "0_1",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "f41a3de05baa2f0a077d8a1a5c84f54498f071efbe3d024552ebfa5ea779aa0e",
+  "actual_examples": 2,
+  "example_upper_budget": 2,
+  "origins": {
+    "J": 1,
+    "I": 1
+  },
+  "records": [
+    {
+      "id": "91:0:J0",
+      "parent_id": "91:0",
+      "parent_group": "3afcf40933b3f59c115f110982c0c62882eb3a2a293cac50973a0e94422e7a58",
+      "origin": "J",
+      "tokens": [
+        70,
+        51,
+        70
+      ],
+      "row": [
+        0,
+        3,
+        12,
+        70,
+        0,
+        3,
+        6,
+        51,
+        0,
+        3,
+        12,
+        70
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 70,
+        "new_token": 51
+      }
+    },
+    {
+      "id": "92:0",
+      "parent_group": "e14957bc178c70b6f6bcddb700c3d54d02a71dd15ac437701207c941b271b62f",
+      "parent_index": 92,
+      "tokens": [
+        214
+      ],
+      "row": [
+        0,
+        4,
+        30,
+        214
+      ],
+      "valid": true,
+      "origin": "I"
+    }
+  ],
+  "text_examples": [
+    [
+      "Monday",
+      "(9~12)",
+      "GarageDoor",
+      "GarageDoor:doorControl open",
+      "Monday",
+      "(9~12)",
+      "ContactSensor",
+      "ContactSensor:switch off",
+      "Monday",
+      "(9~12)",
+      "GarageDoor",
+      "GarageDoor:doorControl open"
+    ],
+    [
+      "Monday",
+      "(12~15)",
+      "Television",
+      "Television:switch on"
+    ]
+  ],
+  "prompt_sha256": "77078278edfe0fe4ba17b8e168378a93d47b31ecb901524f042a4ecdf6c5d644"
+}

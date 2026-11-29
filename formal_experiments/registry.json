@@ -1,0 +1,364 @@
+{
+  "schema_version": 2,
+  "repository": "https://github.com/heyanggg/genGcad",
+  "formal_groups": [
+    {
+      "id": "SP-ST-Gen_GCAD",
+      "scenario": "SP-ST",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9711215580926797,
+        "precision": 0.9500657030223391,
+        "recall": 0.9931318681318682,
+        "FPR": 0.0521978021978022,
+        "FNR": 0.006868131868131868,
+        "auroc": 0.9826787223765246,
+        "auprc": 0.9791831466321852,
+        "accuracy": 0.970467032967033,
+        "TP": 723,
+        "TN": 690,
+        "FP": 38,
+        "FN": 5
+      }
+    },
+    {
+      "id": "SP-DT-Gen_GCAD",
+      "scenario": "SP-DT",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9844200807847664,
+        "precision": 0.9693181818181819,
+        "recall": 1.0,
+        "FPR": 0.031652989449003514,
+        "FNR": 0.0,
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "accuracy": 0.9841735052754983,
+        "TP": 1706,
+        "TN": 1652,
+        "FP": 54,
+        "FN": 0
+      }
+    },
+    {
+      "id": "SP-MT-Gen_GCAD",
+      "scenario": "SP-MT",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9132947976878613,
+        "precision": 0.8404255319148937,
+        "recall": 1.0,
+        "FPR": 0.189873417721519,
+        "FNR": 0.0,
+        "auroc": 0.8588567537253645,
+        "auprc": 0.8286212795073554,
+        "accuracy": 0.9050632911392406,
+        "TP": 158,
+        "TN": 128,
+        "FP": 30,
+        "FN": 0
+      }
+    },
+    {
+      "id": "US-ST-Gen_GCAD",
+      "scenario": "US-ST",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9533746331920444,
+        "precision": 0.9377806286080821,
+        "recall": 0.9694960212201591,
+        "FPR": 0.0643236074270557,
+        "FNR": 0.03050397877984085,
+        "auroc": 0.9692301425993288,
+        "auprc": 0.9494183298962511,
+        "accuracy": 0.9525862068965517,
+        "TP": 2924,
+        "TN": 2822,
+        "FP": 194,
+        "FN": 92
+      }
+    },
+    {
+      "id": "US-DT-Gen_GCAD",
+      "scenario": "US-DT",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9035871045860452,
+        "precision": 0.95550576184379,
+        "recall": 0.8570198105081827,
+        "FPR": 0.03990812517944301,
+        "FNR": 0.1429801894918174,
+        "auroc": 0.9417488116885189,
+        "auprc": 0.9585462390836756,
+        "accuracy": 0.9085558426643698,
+        "TP": 2985,
+        "TN": 3344,
+        "FP": 139,
+        "FN": 498
+      }
+    },
+    {
+      "id": "US-MT-Gen_GCAD",
+      "scenario": "US-MT",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9417461482024945,
+        "precision": 0.8899057127010538,
+        "recall": 1.0,
+        "FPR": 0.12371455282019321,
+        "FNR": 0.0,
+        "accuracy": 0.9381427235899034,
+        "TP": 3209,
+        "TN": 2812,
+        "FP": 397,
+        "FN": 0
+      }
+    },
+    {
+      "id": "FR-ST-Gen_GCAD",
+      "scenario": "FR-ST",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9617486338797814,
+        "precision": 0.9263157894736842,
+        "recall": 1.0,
+        "FPR": 0.07954545454545454,
+        "FNR": 0.0,
+        "auroc": 0.9788223140495868,
+        "auprc": 0.9752206950826237,
+        "accuracy": 0.9602272727272727,
+        "TP": 88,
+        "TN": 81,
+        "FP": 7,
+        "FN": 0
+      }
+    },
+    {
+      "id": "FR-DT-Gen_GCAD",
+      "scenario": "FR-DT",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9719244512506381,
+        "precision": 0.945382323733863,
+        "recall": 1.0,
+        "FPR": 0.05777310924369748,
+        "FNR": 0.0,
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "accuracy": 0.9711134453781513,
+        "TP": 952,
+        "TN": 897,
+        "FP": 55,
+        "FN": 0
+      }
+    },
+    {
+      "id": "FR-MT-Gen_GCAD",
+      "scenario": "FR-MT",
+      "method": "Gen+GCAD",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.994475138121547,
+        "precision": 0.989010989010989,
+        "recall": 1.0,
+        "FPR": 0.011111111111111112,
+        "FNR": 0.0,
+        "auroc": 0.9968518518518518,
+        "auprc": 0.9937728937728938,
+        "accuracy": 0.9944444444444445,
+        "TP": 90,
+        "TN": 89,
+        "FP": 1,
+        "FN": 0
+      }
+    },
+    {
+      "id": "SP-ST-Gen_GCAD_RaSR",
+      "scenario": "SP-ST",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9820193637621024,
+        "precision": 0.9888579387186629,
+        "recall": 0.9752747252747253,
+        "FPR": 0.01098901098901099,
+        "FNR": 0.024725274725274724,
+        "auroc": 0.9959545948556938,
+        "auprc": 0.9949128021979587,
+        "accuracy": 0.9821428571428571,
+        "TP": 710,
+        "TN": 720,
+        "FP": 8,
+        "FN": 18
+      },
+      "Gen_GCAD_F1": 0.9711215580926797,
+      "F1提升_百分点": 1.0897805669422667
+    },
+    {
+      "id": "SP-DT-Gen_GCAD_RaSR",
+      "scenario": "SP-DT",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9912841371295759,
+        "precision": 0.9827188940092166,
+        "recall": 1.0,
+        "FPR": 0.017584994138335287,
+        "FNR": 0.0,
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "accuracy": 0.9912075029308324,
+        "TP": 1706,
+        "TN": 1676,
+        "FP": 30,
+        "FN": 0
+      },
+      "Gen_GCAD_F1": 0.9844200807847664,
+      "F1提升_百分点": 0.6864056344809466
+    },
+    {
+      "id": "SP-MT-Gen_GCAD_RaSR",
+      "scenario": "SP-MT",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9404761904761905,
+        "precision": 0.8876404494382022,
+        "recall": 1.0,
+        "FPR": 0.12658227848101267,
+        "FNR": 0.0,
+        "auroc": 0.9462025316455696,
+        "auprc": 0.9239766081871345,
+        "accuracy": 0.9367088607594937,
+        "TP": 158,
+        "TN": 138,
+        "FP": 20,
+        "FN": 0
+      },
+      "Gen_GCAD_F1": 0.9132947976878613,
+      "F1提升_百分点": 2.7181392788329206
+    },
+    {
+      "id": "US-ST-Gen_GCAD_RaSR",
+      "scenario": "US-ST",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9597454256165473,
+        "precision": 0.9226063016212909,
+        "recall": 1.0,
+        "FPR": 0.08388594164456234,
+        "FNR": 0.0,
+        "auroc": 0.9706682067874958,
+        "auprc": 0.9355678018007016,
+        "TP": 3016,
+        "TN": 2763,
+        "FP": 253,
+        "FN": 0,
+        "accuracy": 0.9580570291777188
+      },
+      "Gen_GCAD_F1": 0.9533746331920444,
+      "F1提升_百分点": 0.6370792424502891
+    },
+    {
+      "id": "US-DT-Gen_GCAD_RaSR",
+      "scenario": "US-DT",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9230055658627088,
+        "precision": 1.0,
+        "recall": 0.8570198105081827,
+        "FPR": 0.0,
+        "FNR": 0.1429801894918174,
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "accuracy": 0.9285099052540913,
+        "TP": 2985,
+        "TN": 3483,
+        "FP": 0,
+        "FN": 498
+      },
+      "Gen_GCAD_F1": 0.9035871045860452,
+      "F1提升_百分点": 1.941846127666358
+    },
+    {
+      "id": "US-MT-Gen_GCAD_RaSR",
+      "scenario": "US-MT",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9525081626595429,
+        "precision": 0.9093227543213375,
+        "recall": 1.0,
+        "FPR": 0.09971953879713306,
+        "FNR": 0.0,
+        "auroc": 0.9376878153440567,
+        "auprc": 0.8938529741278457,
+        "accuracy": 0.9501402306014335,
+        "TP": 3209,
+        "TN": 2889,
+        "FP": 320,
+        "FN": 0
+      },
+      "Gen_GCAD_F1": 0.9417461482024945,
+      "F1提升_百分点": 1.0762014457048386
+    },
+    {
+      "id": "FR-ST-Gen_GCAD_RaSR",
+      "scenario": "FR-ST",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9887640449438202,
+        "precision": 0.9777777777777777,
+        "recall": 1.0,
+        "FPR": 0.022727272727272728,
+        "FNR": 0.0,
+        "auroc": 1.0,
+        "auprc": 0.9999999999999998,
+        "TP": 88,
+        "TN": 86,
+        "FP": 2,
+        "FN": 0,
+        "accuracy": 0.9886363636363636
+      },
+      "Gen_GCAD_F1": 0.9617486338797814,
+      "F1提升_百分点": 2.701541106403882
+    },
+    {
+      "id": "FR-DT-Gen_GCAD_RaSR",
+      "scenario": "FR-DT",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9916666666666667,
+        "precision": 0.9834710743801653,
+        "recall": 1.0,
+        "FPR": 0.01680672268907563,
+        "FNR": 0.0,
+        "auroc": 1.0,
+        "auprc": 0.9999999999999999,
+        "TP": 952,
+        "TN": 936,
+        "FP": 16,
+        "FN": 0,
+        "accuracy": 0.9915966386554622
+      },
+      "Gen_GCAD_F1": 0.9719244512506381,
+      "F1提升_百分点": 1.9742215416028608
+    }
+  ],
+  "selected_group_count": 17,
+  "Gen_GCAD_group_count": 9,
+  "Gen_GCAD_RaSR_group_count": 8,
+  "overview": "formal_experiments/results.json"
+}

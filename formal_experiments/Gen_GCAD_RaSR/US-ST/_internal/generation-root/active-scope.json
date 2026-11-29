@@ -1,0 +1,173 @@
+{
+  "version": "single-SP-ST-B3-historical-baseline-v1",
+  "dataset": "sp",
+  "arm": "B3",
+  "seed": 2024,
+  "runs_required": 1,
+  "historical_baseline": {
+    "dataset": "sp",
+    "environment": "spring",
+    "method": "SPPC",
+    "generator_model": "gpt-5.6-sol__seed2024_gcad_h4_envaware",
+    "generation_threshold": 0.915,
+    "validation_percentile": 95.0,
+    "seed": 2024,
+    "generated_sequence_count": 205,
+    "training_sequence_count": 164,
+    "validation_sequence_count": 41,
+    "normal_test_count": 728,
+    "attack_test_count": 728,
+    "detection_threshold": 1.1483060121536255,
+    "metrics": {
+      "TP": 723,
+      "TN": 690,
+      "FP": 38,
+      "FN": 5,
+      "FPR": 0.0521978021978022,
+      "FNR": 0.006868131868131868,
+      "recall": 0.9931318681318682,
+      "precision": 0.9500657030223391,
+      "accuracy": 0.970467032967033,
+      "f1_score": 0.9711215580926797
+    }
+  },
+  "baseline_files_sha256": {
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/anomaly_detection/metrics.json": "e25873278dad4cba4331940b59817fee738751260bce644a8df5d2b207c65e1b",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/anomaly_detection/train.pkl": "3a00173638c9d6b77bff34474eefcb2e51f068428104442ac505d57214961c5c",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/anomaly_detection/validation.pkl": "5bf2858420ce4b51cd9235e2db0ae3348c35d198a0757873ae5fb7cc946d67a5",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/anomaly_detection/detector.pth": "cdaa6206561383b39200eb0576df919b2ee36b91332411965a5f36b686bcc128",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/gss/action_transitions.json": "65840bdf92af560eb4c3053017dbe97269733a9b4ce35a0ac52dd67ed9c82fc5",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/gcad/gcad_hints.json": "d909e1000457c6c036e5c229bf27325e526676584e9c06ddb15dd9debc89a35d",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/ssc/model.pth": "e00c7aa604d232072ccd8e34e7574a3011c25e25d8935ab8ecb204b1c0ae704d",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/tof/sp_spring_generation_SPPC_th=0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware_seq.pkl": "6246b8629e1ae4ed4208ee6ad92b6b583921c37830f542788a129a0934c6ce18",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/tof/sp_spring_generation_SPPC_th=0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware_seq_filter_true.pkl": "1fa62e448203dbad9854f87fedfaf671640a5c044938be31af980156c8115413"
+  },
+  "baseline_new_codex_calls": 0,
+  "planned_B3_calls": 16,
+  "repetitions": 1,
+  "baseline_selection_reason": "complete original formal archive; scenario fixed before seeing B3 results",
+  "supersedes": "protocol.json 18-run schedule; the old protocol is retained as historical evidence only",
+  "suspended": [
+    "all fresh B0",
+    "B1",
+    "B2",
+    "B4",
+    "B5",
+    "US-ST",
+    "seeds 2025/2026",
+    "independent regenerator"
+  ],
+  "generation_policy": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/generation-policy.json",
+  "same_formal_tof": {
+    "epochs": 10,
+    "implementation_unchanged": true
+  },
+  "same_formal_detector": {
+    "epochs": 15,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "train_ratio": 0.8,
+    "validation_percentile": 95,
+    "implementation_unchanged": true
+  },
+  "prompt_checks": [
+    {
+      "category": "0_0",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "0_1",
+      "actual_examples": 21,
+      "example_upper_budget": 21,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "1_0",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "1_1",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "1_2",
+      "actual_examples": 11,
+      "example_upper_budget": 11,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "2_0",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "2_1",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "2_2",
+      "actual_examples": 6,
+      "example_upper_budget": 6,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "3_0",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "3_1",
+      "actual_examples": 24,
+      "example_upper_budget": 24,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "4_0",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "4_1",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "4_2",
+      "actual_examples": 21,
+      "example_upper_budget": 21,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "5_0",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "5_1",
+      "actual_examples": 18,
+      "example_upper_budget": 18,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "6",
+      "actual_examples": 28,
+      "example_upper_budget": 28,
+      "non_example_content_identical": true
+    }
+  ],
+  "ssc": "original joint I+J selection, no forced J ratio; original source checkpoint and threshold 0.915",
+  "limits": "same protocol is not bitwise historical reproduction; Codex sampling seed unavailable; only one B3 run, no significance claim"
+}

@@ -1,0 +1,71 @@
+{
+  "category": "2_1",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "029581515e4d7630fb86ff94964a32eccb935d528a628315ce42cadc57b3079f",
+  "actual_examples": 1,
+  "example_upper_budget": 1,
+  "origins": {
+    "J": 1
+  },
+  "records": [
+    {
+      "id": "292:1:J0",
+      "parent_id": "292:1",
+      "parent_group": "ae5aa5cd51dff3e33afe9e3a4f23d22c033c7ada7d74152e9cd685b8f80d6ecc",
+      "origin": "J",
+      "tokens": [
+        77,
+        71,
+        77,
+        77
+      ],
+      "row": [
+        2,
+        2,
+        13,
+        77,
+        2,
+        2,
+        12,
+        71,
+        2,
+        5,
+        13,
+        77,
+        2,
+        5,
+        13,
+        77
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 77,
+        "new_token": 71
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Wednesday",
+      "(6~9)",
+      "Light",
+      "Light:setLevel",
+      "Wednesday",
+      "(6~9)",
+      "GarageDoor",
+      "GarageDoor:refresh refresh",
+      "Wednesday",
+      "(15~18)",
+      "Light",
+      "Light:setLevel",
+      "Wednesday",
+      "(15~18)",
+      "Light",
+      "Light:setLevel"
+    ]
+  ],
+  "prompt_sha256": "9e366f86483c5d03113911436297fab797d7f04c63b352374f9e72ff209e9050"
+}

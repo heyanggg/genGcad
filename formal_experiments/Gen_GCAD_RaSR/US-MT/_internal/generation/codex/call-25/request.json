@@ -1,0 +1,11 @@
+{
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "none",
+  "prompt_sha256": "d70f17ef61805921b3242b496925a4f0d97aeb4fb64c1dcd817e2c1107884821",
+  "priority": [
+    2,
+    2024,
+    25,
+    "us"
+  ]
+}

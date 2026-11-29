@@ -1,0 +1,263 @@
+{
+  "category": "2_2",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "321d13350f293bac21fa2cc95c15055c5e8dd1b04f1e97dae9fb00075b150804",
+  "actual_examples": 6,
+  "example_upper_budget": 6,
+  "origins": {
+    "J": 4,
+    "I": 2
+  },
+  "records": [
+    {
+      "id": "907:0:J1",
+      "parent_id": "907:0",
+      "parent_group": "f571a2094cbbeb9efb458da640b36f971cc0cba73d9f0193d6f218c8d73b8de1",
+      "origin": "J",
+      "tokens": [
+        26
+      ],
+      "row": [
+        2,
+        3,
+        2,
+        26
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 75,
+        "new_token": 26
+      }
+    },
+    {
+      "id": "951:0",
+      "parent_group": "6d729742ec4523be608acdea121d2885915a53a8bacef056c5096a94acf39617",
+      "parent_index": 951,
+      "tokens": [
+        208,
+        208,
+        80,
+        208,
+        208,
+        208
+      ],
+      "row": [
+        2,
+        2,
+        30,
+        208,
+        2,
+        3,
+        30,
+        208,
+        2,
+        3,
+        13,
+        80,
+        2,
+        6,
+        30,
+        208,
+        3,
+        0,
+        30,
+        208,
+        3,
+        1,
+        30,
+        208
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "951:0:J2",
+      "parent_id": "951:0",
+      "parent_group": "6d729742ec4523be608acdea121d2885915a53a8bacef056c5096a94acf39617",
+      "origin": "J",
+      "tokens": [
+        208,
+        80,
+        80,
+        208,
+        208,
+        208
+      ],
+      "row": [
+        2,
+        2,
+        30,
+        208,
+        2,
+        3,
+        13,
+        80,
+        2,
+        3,
+        13,
+        80,
+        2,
+        6,
+        30,
+        208,
+        3,
+        0,
+        30,
+        208,
+        3,
+        1,
+        30,
+        208
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 1,
+        "old_token": 208,
+        "new_token": 80
+      }
+    },
+    {
+      "id": "1007:1",
+      "parent_group": "95cdf57fdcc9e2e22aac5f55647279a0a87572b598a1d401e7da946a700bad64",
+      "parent_index": 1007,
+      "tokens": [
+        217
+      ],
+      "row": [
+        2,
+        7,
+        30,
+        217
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "1049:0:J1",
+      "parent_id": "1049:0",
+      "parent_group": "d2710e6ae7c63923939f9eacddafe869a2c1b39e751c1620e05d24e4e7f1f621",
+      "origin": "J",
+      "tokens": [
+        116
+      ],
+      "row": [
+        2,
+        1,
+        18,
+        116
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 217,
+        "new_token": 116
+      }
+    },
+    {
+      "id": "1067:0:J1",
+      "parent_id": "1067:0",
+      "parent_group": "c04d2b6067820e73c2c02ca5a9765a67c3771f307b0428feee51f4e74d8dc35c",
+      "origin": "J",
+      "tokens": [
+        198
+      ],
+      "row": [
+        2,
+        1,
+        29,
+        198
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 208,
+        "new_token": 198
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Wednesday",
+      "(9~12)",
+      "Blind",
+      "Blind:switch on"
+    ],
+    [
+      "Wednesday",
+      "(6~9)",
+      "Television",
+      "Television:setChannel",
+      "Wednesday",
+      "(9~12)",
+      "Television",
+      "Television:setChannel",
+      "Wednesday",
+      "(9~12)",
+      "Light",
+      "Light:switch on",
+      "Wednesday",
+      "(18~21)",
+      "Television",
+      "Television:setChannel",
+      "Thursday",
+      "(0~3)",
+      "Television",
+      "Television:setChannel",
+      "Thursday",
+      "(3~6)",
+      "Television",
+      "Television:setChannel"
+    ],
+    [
+      "Wednesday",
+      "(6~9)",
+      "Television",
+      "Television:setChannel",
+      "Wednesday",
+      "(9~12)",
+      "Light",
+      "Light:switch on",
+      "Wednesday",
+      "(9~12)",
+      "Light",
+      "Light:switch on",
+      "Wednesday",
+      "(18~21)",
+      "Television",
+      "Television:setChannel",
+      "Thursday",
+      "(0~3)",
+      "Television",
+      "Television:setChannel",
+      "Thursday",
+      "(3~6)",
+      "Television",
+      "Television:setChannel"
+    ],
+    [
+      "Wednesday",
+      "(21~24)",
+      "Television",
+      "Television:volumeDown"
+    ],
+    [
+      "Wednesday",
+      "(3~6)",
+      "Other",
+      "Other:samsungvd.mediaInputSource setInputSource"
+    ],
+    [
+      "Wednesday",
+      "(3~6)",
+      "Switch",
+      "Switch:switch off"
+    ]
+  ],
+  "prompt_sha256": "70e0a9b25c1fc2d5505bdef394ec0f5fee5216674fa48646fe6d170b96a88569"
+}

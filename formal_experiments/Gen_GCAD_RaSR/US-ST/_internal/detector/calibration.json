@@ -1,0 +1,14 @@
+{
+  "threshold": 0.02830824814736827,
+  "parameters": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 25,
+    "score": "max",
+    "percentile": 97.5
+  },
+  "train_count": 71,
+  "validation_count": 18,
+  "calibration_view_count": 182,
+  "selection_sha256": "22a0dece7c407f547ff1a6eb2f1e15e584986440cf0f622bc9287fc91a492019"
+}

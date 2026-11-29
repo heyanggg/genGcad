@@ -1,0 +1,634 @@
+{
+  "verified": true,
+  "project": "/tmp/smartgen-formal17-migration-20261129",
+  "interpreter": "/home/heyang/miniconda3/envs/smartguard_env/bin/python",
+  "generation_calls": 0,
+  "training_runs": 0,
+  "bundle_set_sha256": "8954de71c2fde80d20ad4bb103fa73d771e1ad6f99d350da5b8749d5cdac25e6",
+  "formal_groups": 17,
+  "evidence": {
+    "conversion": {
+      "raw_count": 28,
+      "archived_raw_rows_equal": true,
+      "generation_calls": 0,
+      "training_runs": 0
+    },
+    "rebuilt_augmentation": {
+      "originals": true,
+      "variants": true,
+      "parent_split": true
+    },
+    "fresh_ssc": {
+      "mode": "I+J joint original SSC",
+      "forced_origin_quota": null,
+      "reused_archived_selection": false,
+      "original_count": 319,
+      "augmentation_count": 392,
+      "calls": 7,
+      "actual_prompt_examples": 47,
+      "actual_J_prompt_examples": 16,
+      "new_generation_calls": 0
+    }
+  },
+  "tests": [
+    {
+      "command": [
+        "status"
+      ],
+      "returncode": 0,
+      "seconds": 0.08,
+      "stdout": "Gen_GCAD FR-DT  F1=97.192445%  READY\nGen_GCAD FR-MT  F1=99.447514%  READY\nGen_GCAD FR-ST  F1=96.174863%  READY\nGen_GCAD SP-DT  F1=98.442008%  READY\nGen_GCAD SP-MT  F1=91.329480%  READY\nGen_GCAD SP-ST  F1=97.112156%  READY\nGen_GCAD US-DT  F1=90.358710%  READY\nGen_GCAD US-MT  F1=94.174615%  READY\nGen_GCAD US-ST  F1=95.337463%  READY\nGen_GCAD_RaSR FR-DT  F1=99.166667%  READY\nGen_GCAD_RaSR FR-ST  F1=98.876404%  READY\nGen_GCAD_RaSR SP-DT  F1=99.128414%  READY\nGen_GCAD_RaSR SP-MT  F1=94.047619%  READY\nGen_GCAD_RaSR SP-ST  F1=98.201936%  READY\nGen_GCAD_RaSR US-DT  F1=92.300557%  READY\nGen_GCAD_RaSR US-MT  F1=95.250816%  READY\nGen_GCAD_RaSR US-ST  F1=95.974543%  READY\nNo experiments started. New runs: /tmp/smartgen-formal17-migration-20261129/runs\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "doctor"
+      ],
+      "returncode": 0,
+      "seconds": 5.74,
+      "stdout": "{\n  \"python\": \"3.8.20\",\n  \"platform\": \"Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.17\",\n  \"root\": \"/tmp/smartgen-formal17-migration-20261129\",\n  \"codex_executable\": null,\n  \"dependencies\": {\n    \"numpy\": \"1.24.4\",\n    \"torch\": \"2.2.0\",\n    \"sklearn\": \"1.3.2\",\n    \"scipy\": \"1.10.1\",\n    \"pytest\": \"8.3.5\"\n  },\n  \"missing\": [],\n  \"cuda_build\": \"11.8\",\n  \"cuda_available\": true,\n  \"gpu\": \"NVIDIA GeForce GTX 1660 Ti\",\n  \"reference\": {\n    \"python\": \"3.8.20\",\n    \"torch\": \"2.2.0\",\n    \"cuda\": \"11.8\"\n  },\n  \"generation_called\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "verify",
+        "--full"
+      ],
+      "returncode": 0,
+      "seconds": 17.55,
+      "stdout": "{\"verified\": true, \"checks\": 3338, \"full\": true, \"generation_calls\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--scenario",
+        "FR-DT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/FR-DT.json"
+      ],
+      "returncode": 0,
+      "seconds": 5.0,
+      "stdout": "{\n  \"scenario\": \"FR-DT\",\n  \"method\": \"Gen_GCAD_RaSR\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.9545902013778685,\n  \"checkpoint_sha256\": \"af7abff08c30d569b4b285eaa813df2ad292d4df5fb6ccdbdc695a06192decba\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 15,\n    \"FP\": 1,\n    \"FN\": 0,\n    \"precision\": 0.9411764705882353,\n    \"recall\": 1.0,\n    \"FPR\": 0.0625,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.96875,\n    \"f1_score\": 0.9696969696969697,\n    \"auroc\": 1.0,\n    \"auprc\": 1.0\n  },\n  \"max_abs_score_difference\": 2.86102294921875e-06,\n  \"cached_predictions_equal\": true,\n  \"score_arrays_close\": true\n}\n",
+      "stderr": "/home/heyang/miniconda3/envs/smartguard_env/lib/python3.8/site-packages/torch/nn/modules/transformer.py:384: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /opt/conda/conda-bld/pytorch_1704987290659/work/aten/src/ATen/NestedTensorImpl.cpp:177.)\n  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)\n"
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "FR-DT",
+        "--run",
+        "acceptance-FR-DT",
+        "--reuse-responses"
+      ],
+      "returncode": 0,
+      "seconds": 3.13,
+      "stdout": "Prepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-FR-DT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--scenario",
+        "FR-ST",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/FR-ST.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.34,
+      "stdout": "{\n  \"scenario\": \"FR-ST\",\n  \"method\": \"Gen_GCAD_RaSR\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.004694698983803386,\n  \"checkpoint_sha256\": \"56361f6089b3e0cc1633cd2fb65e5e8572536cd875b793e6ca92c38bb3099f1f\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 15,\n    \"FP\": 1,\n    \"FN\": 0,\n    \"precision\": 0.9411764705882353,\n    \"recall\": 1.0,\n    \"FPR\": 0.0625,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.96875,\n    \"f1_score\": 0.9696969696969697,\n    \"auroc\": 1.0,\n    \"auprc\": 1.0\n  },\n  \"max_abs_score_difference\": 1.9073486328125e-06,\n  \"cached_predictions_equal\": true,\n  \"score_arrays_close\": true\n}\n",
+      "stderr": "/home/heyang/miniconda3/envs/smartguard_env/lib/python3.8/site-packages/torch/nn/modules/transformer.py:384: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /opt/conda/conda-bld/pytorch_1704987290659/work/aten/src/ATen/NestedTensorImpl.cpp:177.)\n  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)\n"
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "FR-ST",
+        "--run",
+        "acceptance-FR-ST",
+        "--reuse-responses"
+      ],
+      "returncode": 0,
+      "seconds": 3.07,
+      "stdout": "Prepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-FR-ST\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--scenario",
+        "SP-DT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/SP-DT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.43,
+      "stdout": "{\n  \"scenario\": \"SP-DT\",\n  \"method\": \"Gen_GCAD_RaSR\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.0662797327968292,\n  \"checkpoint_sha256\": \"36cd4b1da067a5be4f2e4a2c96303195824fe5d6a755bea077eb307a640e6022\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 16,\n    \"FP\": 0,\n    \"FN\": 0,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"FPR\": 0.0,\n    \"FNR\": 0.0,\n    \"accuracy\": 1.0,\n    \"f1_score\": 1.0,\n    \"auroc\": 1.0,\n    \"auprc\": 1.0\n  },\n  \"max_abs_score_difference\": 0.0,\n  \"cached_predictions_equal\": true,\n  \"score_arrays_close\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "SP-DT",
+        "--run",
+        "acceptance-SP-DT",
+        "--reuse-responses"
+      ],
+      "returncode": 0,
+      "seconds": 3.03,
+      "stdout": "Prepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-SP-DT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--scenario",
+        "SP-MT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/SP-MT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.41,
+      "stdout": "{\n  \"scenario\": \"SP-MT\",\n  \"method\": \"Gen_GCAD_RaSR\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.0005464891914743928,\n  \"checkpoint_sha256\": \"d18a940542c1bd262da2e7f663fdfa9fe46323674e17a4a51a23d90dd47adbaa\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 13,\n    \"FP\": 3,\n    \"FN\": 0,\n    \"precision\": 0.8421052631578947,\n    \"recall\": 1.0,\n    \"FPR\": 0.1875,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.90625,\n    \"f1_score\": 0.9142857142857143,\n    \"auroc\": 0.9375,\n    \"auprc\": 0.8888888888888888\n  },\n  \"max_abs_score_difference\": 0.0,\n  \"cached_predictions_equal\": true,\n  \"score_arrays_close\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "SP-MT",
+        "--run",
+        "acceptance-SP-MT",
+        "--reuse-responses"
+      ],
+      "returncode": 0,
+      "seconds": 3.11,
+      "stdout": "Prepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-SP-MT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--scenario",
+        "SP-ST",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/SP-ST.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.48,
+      "stdout": "{\n  \"scenario\": \"SP-ST\",\n  \"method\": \"Gen_GCAD_RaSR\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 1.288826155662536,\n  \"checkpoint_sha256\": \"3f8ff51a004fc356214276402aa0a2efcf301e08cfb05357e41930f6048a8f28\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 16,\n    \"FP\": 0,\n    \"FN\": 0,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"FPR\": 0.0,\n    \"FNR\": 0.0,\n    \"accuracy\": 1.0,\n    \"f1_score\": 1.0,\n    \"auroc\": 1.0,\n    \"auprc\": 1.0\n  },\n  \"max_abs_score_difference\": 0.0,\n  \"cached_predictions_equal\": true,\n  \"score_arrays_close\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "SP-ST",
+        "--run",
+        "acceptance-SP-ST",
+        "--reuse-responses"
+      ],
+      "returncode": 0,
+      "seconds": 3.13,
+      "stdout": "Prepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-SP-ST\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--scenario",
+        "US-DT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/US-DT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.39,
+      "stdout": "{\n  \"scenario\": \"US-DT\",\n  \"method\": \"Gen_GCAD_RaSR\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.2926191370189188,\n  \"checkpoint_sha256\": \"3af98704e27a54c1857e46df9484ae28d06323bd9e47c8ee838206317f4d18ad\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 12,\n    \"TN\": 16,\n    \"FP\": 0,\n    \"FN\": 4,\n    \"precision\": 1.0,\n    \"recall\": 0.75,\n    \"FPR\": 0.0,\n    \"FNR\": 0.25,\n    \"accuracy\": 0.875,\n    \"f1_score\": 0.8571428571428571,\n    \"auroc\": 1.0,\n    \"auprc\": 1.0\n  },\n  \"max_abs_score_difference\": 0.0,\n  \"cached_predictions_equal\": true,\n  \"score_arrays_close\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "US-DT",
+        "--run",
+        "acceptance-US-DT",
+        "--reuse-responses"
+      ],
+      "returncode": 0,
+      "seconds": 3.09,
+      "stdout": "Prepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-US-DT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--scenario",
+        "US-MT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/US-MT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.53,
+      "stdout": "{\n  \"scenario\": \"US-MT\",\n  \"method\": \"Gen_GCAD_RaSR\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.00041845624218694866,\n  \"checkpoint_sha256\": \"46164074ff7b9861c10a79440414a00e42a3abe20be5957bfbe3383ada4e28fd\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 13,\n    \"FP\": 3,\n    \"FN\": 0,\n    \"precision\": 0.8421052631578947,\n    \"recall\": 1.0,\n    \"FPR\": 0.1875,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.90625,\n    \"f1_score\": 0.9142857142857143,\n    \"auroc\": 0.89453125,\n    \"auprc\": 0.8258513931888545\n  },\n  \"max_abs_score_difference\": 0.0,\n  \"cached_predictions_equal\": true,\n  \"score_arrays_close\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "US-MT",
+        "--run",
+        "acceptance-US-MT",
+        "--reuse-responses"
+      ],
+      "returncode": 0,
+      "seconds": 3.48,
+      "stdout": "Prepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-US-MT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--scenario",
+        "US-ST",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/US-ST.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.2,
+      "stdout": "{\n  \"scenario\": \"US-ST\",\n  \"method\": \"Gen_GCAD_RaSR\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.02830824814736827,\n  \"checkpoint_sha256\": \"f710dd54fd2d77e94238a188fed04893a8afa60120d751c5ceb79013ed02c8c9\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 15,\n    \"FP\": 1,\n    \"FN\": 0,\n    \"precision\": 0.9411764705882353,\n    \"recall\": 1.0,\n    \"FPR\": 0.0625,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.96875,\n    \"f1_score\": 0.9696969696969697,\n    \"auroc\": 0.97265625,\n    \"auprc\": 0.9700697586726998\n  },\n  \"max_abs_score_difference\": 1.9073486328125e-06,\n  \"cached_predictions_equal\": true,\n  \"score_arrays_close\": true\n}\n",
+      "stderr": "/home/heyang/miniconda3/envs/smartguard_env/lib/python3.8/site-packages/torch/nn/modules/transformer.py:384: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /opt/conda/conda-bld/pytorch_1704987290659/work/aten/src/ATen/NestedTensorImpl.cpp:177.)\n  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)\n"
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "US-ST",
+        "--run",
+        "acceptance-US-ST",
+        "--reuse-responses"
+      ],
+      "returncode": 0,
+      "seconds": 3.41,
+      "stdout": "Prepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-US-ST\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "FR-DT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-FR-DT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.53,
+      "stdout": "{\n  \"scenario\": \"FR-DT\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.022233746945858,\n  \"checkpoint_sha256\": \"0f55b21160c4a5104c4e29605c426e01100e97164f5c24a946c30b100f6e6ac1\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 15,\n    \"FP\": 1,\n    \"FN\": 0,\n    \"precision\": 0.9411764705882353,\n    \"recall\": 1.0,\n    \"FPR\": 0.0625,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.96875,\n    \"f1_score\": 0.9696969696969697,\n    \"auroc\": 1.0,\n    \"auprc\": 1.0\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "FR-DT",
+        "--run",
+        "acceptance-base-FR-DT"
+      ],
+      "returncode": 0,
+      "seconds": 0.55,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-FR-DT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "FR-MT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-FR-MT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.4,
+      "stdout": "{\n  \"scenario\": \"FR-MT\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.00020209409500239416,\n  \"checkpoint_sha256\": \"719fe5a28310f030dd0beef8a1652935d3f13d9cf804a692fddc34f8ed8d0e95\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 16,\n    \"FP\": 0,\n    \"FN\": 0,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"FPR\": 0.0,\n    \"FNR\": 0.0,\n    \"accuracy\": 1.0,\n    \"f1_score\": 1.0,\n    \"auroc\": 1.0,\n    \"auprc\": 1.0\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "FR-MT",
+        "--run",
+        "acceptance-base-FR-MT"
+      ],
+      "returncode": 0,
+      "seconds": 0.55,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-FR-MT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "FR-ST",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-FR-ST.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.62,
+      "stdout": "{\n  \"scenario\": \"FR-ST\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.574917899533904,\n  \"checkpoint_sha256\": \"d3328fbdf57cda2180d8da7a18b9fd905436d28f1cee5dbc8429cddf7285648b\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 15,\n    \"FP\": 1,\n    \"FN\": 0,\n    \"precision\": 0.9411764705882353,\n    \"recall\": 1.0,\n    \"FPR\": 0.0625,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.96875,\n    \"f1_score\": 0.9696969696969697,\n    \"auroc\": 0.9765625,\n    \"auprc\": 0.9737703013897867\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "FR-ST",
+        "--run",
+        "acceptance-base-FR-ST"
+      ],
+      "returncode": 0,
+      "seconds": 0.56,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-FR-ST\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "SP-DT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-SP-DT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.4,
+      "stdout": "{\n  \"scenario\": \"SP-DT\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.002369719964917749,\n  \"checkpoint_sha256\": \"5a0694a2baed0a9deafd180f0fee372e454d1afffe7c3b430dd3609c56c326a5\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 16,\n    \"FP\": 0,\n    \"FN\": 0,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"FPR\": 0.0,\n    \"FNR\": 0.0,\n    \"accuracy\": 1.0,\n    \"f1_score\": 1.0,\n    \"auroc\": 1.0,\n    \"auprc\": 1.0\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "SP-DT",
+        "--run",
+        "acceptance-base-SP-DT"
+      ],
+      "returncode": 0,
+      "seconds": 0.55,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-SP-DT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "SP-MT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-SP-MT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.62,
+      "stdout": "{\n  \"scenario\": \"SP-MT\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.0006041320459917165,\n  \"checkpoint_sha256\": \"573be047ad20b966f3bb0f9cd2c16d0ea2637b31c3811c59dad12fa32cbd7c18\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 13,\n    \"FP\": 3,\n    \"FN\": 0,\n    \"precision\": 0.8421052631578947,\n    \"recall\": 1.0,\n    \"FPR\": 0.1875,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.90625,\n    \"f1_score\": 0.9142857142857143,\n    \"auroc\": 0.87890625,\n    \"auprc\": 0.8207236842105263\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "SP-MT",
+        "--run",
+        "acceptance-base-SP-MT"
+      ],
+      "returncode": 0,
+      "seconds": 0.57,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-SP-MT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "SP-ST",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-SP-ST.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.47,
+      "stdout": "{\n  \"scenario\": \"SP-ST\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 1.1483060121536255,\n  \"checkpoint_sha256\": \"cdaa6206561383b39200eb0576df919b2ee36b91332411965a5f36b686bcc128\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 15,\n    \"FP\": 1,\n    \"FN\": 0,\n    \"precision\": 0.9411764705882353,\n    \"recall\": 1.0,\n    \"FPR\": 0.0625,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.96875,\n    \"f1_score\": 0.9696969696969697,\n    \"auroc\": 0.96484375,\n    \"auprc\": 0.9555884832079684\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "SP-ST",
+        "--run",
+        "acceptance-base-SP-ST"
+      ],
+      "returncode": 0,
+      "seconds": 0.56,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-SP-ST\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "US-DT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-US-DT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.52,
+      "stdout": "{\n  \"scenario\": \"US-DT\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 0.0020601516449823974,\n  \"checkpoint_sha256\": \"8571a1cf710b1c4835e03631c837d3961443f978661ce41ea8c70193ed6765b6\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 12,\n    \"TN\": 16,\n    \"FP\": 0,\n    \"FN\": 4,\n    \"precision\": 1.0,\n    \"recall\": 0.75,\n    \"FPR\": 0.0,\n    \"FNR\": 0.25,\n    \"accuracy\": 0.875,\n    \"f1_score\": 0.8571428571428571,\n    \"auroc\": 0.890625,\n    \"auprc\": 0.9239130434782609\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "US-DT",
+        "--run",
+        "acceptance-base-US-DT"
+      ],
+      "returncode": 0,
+      "seconds": 0.56,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-US-DT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "US-MT",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-US-MT.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.4,
+      "stdout": "{\n  \"scenario\": \"US-MT\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 8.947730384534247e-05,\n  \"checkpoint_sha256\": \"99fc137db764465d35df2501fef3954b2e7e905b00b856288719848cd6f0d600\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 12,\n    \"FP\": 4,\n    \"FN\": 0,\n    \"precision\": 0.8,\n    \"recall\": 1.0,\n    \"FPR\": 0.25,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.875,\n    \"f1_score\": 0.8888888888888888,\n    \"auroc\": 0.912109375,\n    \"auprc\": 0.8519736842105263\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "US-MT",
+        "--run",
+        "acceptance-base-US-MT"
+      ],
+      "returncode": 0,
+      "seconds": 0.56,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-US-MT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "evaluate",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "US-ST",
+        "--limit",
+        "32",
+        "--output",
+        "/tmp/smartgen-formal17-migration-20261129/runs/acceptance/Gen_GCAD-US-ST.json"
+      ],
+      "returncode": 0,
+      "seconds": 4.43,
+      "stdout": "{\n  \"scenario\": \"US-ST\",\n  \"method\": \"Gen_GCAD\",\n  \"count\": 32,\n  \"device\": \"cuda\",\n  \"threshold\": 1.335315418243408,\n  \"checkpoint_sha256\": \"ae34c087bb1554d7b0818702c92cf501f9eb51e4c1f25d077f6ad777a50fda02\",\n  \"generation_calls\": 0,\n  \"metrics\": {\n    \"TP\": 16,\n    \"TN\": 15,\n    \"FP\": 1,\n    \"FN\": 0,\n    \"precision\": 0.9411764705882353,\n    \"recall\": 1.0,\n    \"FPR\": 0.0625,\n    \"FNR\": 0.0,\n    \"accuracy\": 0.96875,\n    \"f1_score\": 0.9696969696969697,\n    \"auroc\": 0.9609375,\n    \"auprc\": 0.9485177761372614\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--method",
+        "Gen_GCAD",
+        "--scenario",
+        "US-ST",
+        "--run",
+        "acceptance-base-US-ST"
+      ],
+      "returncode": 0,
+      "seconds": 0.55,
+      "stdout": "Prepared archived Gen+GCAD detector inputs; no generation: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-base-US-ST\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "postprocess",
+        "--run",
+        "acceptance-FR-DT",
+        "--convert-only"
+      ],
+      "returncode": 0,
+      "seconds": 2.42,
+      "stdout": "Conversion completed without TOF/training: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-FR-DT/runtime/filter_data/fr/night/fr_night_generation_SPPC_th=0.92_portable-B3-s2024_seq.pkl\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "augment",
+        "--scenario",
+        "FR-DT",
+        "--run",
+        "acceptance-augmentation"
+      ],
+      "returncode": 0,
+      "seconds": 2.65,
+      "stdout": "Prepared C/T/S and B3_J with the existing algorithm, no generation/training: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-augmentation\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "prepare",
+        "--scenario",
+        "FR-DT",
+        "--run",
+        "acceptance-fresh-ssc",
+        "--rerun-ssc"
+      ],
+      "returncode": 0,
+      "seconds": 5.23,
+      "stdout": "SSC fr B3 day=0 input=85 retained=12 budget=6 J=3\nSSC fr B3 day=1 input=99 retained=19 budget=7 J=3\nSSC fr B3 day=2 input=125 retained=14 budget=8 J=2\nSSC fr B3 day=3 input=144 retained=17 budget=8 J=2\nSSC fr B3 day=4 input=192 retained=23 budget=11 J=4\nSSC fr B3 day=5 input=40 retained=4 budget=3 J=1\nSSC fr B3 day=6 input=26 retained=6 budget=4 J=1\nQUEUED fr B3: 7 calls x 1 repetition(s); no remote calls made\nPrepared, PAUSED, no model calls: /tmp/smartgen-formal17-migration-20261129/runs/acceptance-fresh-ssc\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "verify",
+        "--full"
+      ],
+      "returncode": 0,
+      "seconds": 17.6,
+      "stdout": "{\"verified\": true, \"checks\": 3338, \"full\": true, \"generation_calls\": 0}\n",
+      "stderr": ""
+    }
+  ],
+  "completed_commands": 41,
+  "planned_commands": 41
+}

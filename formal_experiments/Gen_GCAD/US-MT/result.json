@@ -1,0 +1,18 @@
+{
+  "id": "US-MT-Gen_GCAD",
+  "scenario": "US-MT",
+  "method": "Gen+GCAD",
+  "status": "正式实验组",
+  "metrics": {
+    "f1_score": 0.9417461482024945,
+    "precision": 0.8899057127010538,
+    "recall": 1.0,
+    "FPR": 0.12371455282019321,
+    "FNR": 0.0,
+    "accuracy": 0.9381427235899034,
+    "TP": 3209,
+    "TN": 2812,
+    "FP": 397,
+    "FN": 0
+  }
+}

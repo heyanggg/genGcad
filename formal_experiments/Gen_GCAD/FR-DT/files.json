@@ -1,0 +1,142 @@
+{
+  "scenario": "FR-DT",
+  "method": "Gen+GCAD",
+  "files": [
+    {
+      "path": "data/artifacts/anomaly_detection/train.pkl",
+      "bytes": 1344
+    },
+    {
+      "path": "data/artifacts/anomaly_detection/validation.pkl",
+      "bytes": 392
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_0.pkl",
+      "bytes": 1654
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_1.pkl",
+      "bytes": 1849
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_2.pkl",
+      "bytes": 1868
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_3.pkl",
+      "bytes": 1715
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_4.pkl",
+      "bytes": 1681
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_5.pkl",
+      "bytes": 1694
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_6.pkl",
+      "bytes": 1565
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_0.pkl",
+      "bytes": 1770
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_1.pkl",
+      "bytes": 1973
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_2.pkl",
+      "bytes": 1988
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_3.pkl",
+      "bytes": 1831
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_4.pkl",
+      "bytes": 1801
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_5.pkl",
+      "bytes": 1810
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_6.pkl",
+      "bytes": 1677
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_0.pkl",
+      "bytes": 452
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_1.pkl",
+      "bytes": 528
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_2.pkl",
+      "bytes": 896
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_3.pkl",
+      "bytes": 1148
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_4.pkl",
+      "bytes": 1288
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_5.pkl",
+      "bytes": 220
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_6.pkl",
+      "bytes": 288
+    },
+    {
+      "path": "data/artifacts/source_snapshot/rs_trn.pkl",
+      "bytes": 3320
+    },
+    {
+      "path": "data/artifacts/source_snapshot/rs_vld.pkl",
+      "bytes": 864
+    },
+    {
+      "path": "data/artifacts/source_snapshot/split_trn.pkl",
+      "bytes": 4724
+    },
+    {
+      "path": "data/artifacts/source_snapshot/trn.pkl",
+      "bytes": 4168
+    },
+    {
+      "path": "data/artifacts/source_snapshot/vld.pkl",
+      "bytes": 168
+    },
+    {
+      "path": "data/artifacts/tof/fr_night_generation_SPPC_th=0.92_gpt-5.6-sol__seed2024_calibrated_none_seq.pkl",
+      "bytes": 1720
+    },
+    {
+      "path": "data/artifacts/tof/fr_night_generation_SPPC_th=0.92_gpt-5.6-sol__seed2024_calibrated_none_seq_filter.pkl",
+      "bytes": 1720
+    },
+    {
+      "path": "data/artifacts/tof/fr_night_generation_SPPC_th=0.92_gpt-5.6-sol__seed2024_calibrated_none_seq_filter_true.pkl",
+      "bytes": 1720
+    },
+    {
+      "path": "models/artifacts/anomaly_detection/detector.pth",
+      "bytes": 59788764
+    },
+    {
+      "path": "models/artifacts/ssc/model.pth",
+      "bytes": 23632926
+    },
+    {
+      "path": "models/artifacts/tof/model.pth",
+      "bytes": 59791706
+    }
+  ]
+}

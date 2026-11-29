@@ -1,0 +1,1765 @@
+{
+  "schema": 1,
+  "scenarios": {
+    "FR-DT": {
+      "dataset": "fr",
+      "source": "daytime",
+      "target": "night",
+      "compression_threshold": 0.92,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "none",
+      "seed": 2024,
+      "detector": {
+        "epochs": 5,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 97.5,
+        "seed": 2024,
+        "input_feature": "hour",
+        "threshold": 0.9545902013778685,
+        "scoring_batch_size": 64,
+        "split": "coverage",
+        "calibration_views": true
+      },
+      "calls": 7,
+      "day_example_budget": {
+        "0": 6,
+        "1": 7,
+        "2": 8,
+        "3": 8,
+        "4": 11,
+        "5": 3,
+        "6": 4
+      },
+      "templates": [
+        {
+          "category": "0",
+          "day": 0,
+          "examples": 6,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-00/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-00/input_audit.json"
+        },
+        {
+          "category": "1",
+          "day": 1,
+          "examples": 7,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-01/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-01/input_audit.json"
+        },
+        {
+          "category": "2",
+          "day": 2,
+          "examples": 8,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-02/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-02/input_audit.json"
+        },
+        {
+          "category": "3",
+          "day": 3,
+          "examples": 8,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-03/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-03/input_audit.json"
+        },
+        {
+          "category": "4",
+          "day": 4,
+          "examples": 11,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-04/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-04/input_audit.json"
+        },
+        {
+          "category": "5",
+          "day": 5,
+          "examples": 3,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-05/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-05/input_audit.json"
+        },
+        {
+          "category": "6",
+          "day": 6,
+          "examples": 4,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-06/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/generation/codex/call-06/input_audit.json"
+        }
+      ],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/datasets/source/fr/daytime/trn.pkl",
+          "sha256": "49275accc317486a7a8bdf0a27a9415d7a5ba5ca742f46fb51bfa2ecc4fe5ace"
+        },
+        "source_tss": {
+          "path": "formal_experiments/datasets/source/fr/daytime/split_trn.pkl",
+          "sha256": "1faf8ef1c25777430a3eed4b6b8b6f6f3288b40494fe637384c630b36cdd46e0"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/fr/night/normal.pkl",
+          "sha256": "056d7d5e2b82d951a21f0b648fad6a3b9ab8c5cd663d27e4e5c8c2a1cd10b368"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/fr/night/attack.pkl",
+          "sha256": "56feecf33dd7e77f98d037050909ebc2db631cd6e636b6823d9a7dea07679bd9"
+        },
+        "originals": {
+          "path": "formal_experiments/datasets/augmentation/FR-DT/I.pkl",
+          "sha256": "77ec6ba1a2986706439701fb4ba24477122ab3ac5540b870a6584f1dc65863c3"
+        },
+        "variants": {
+          "path": "formal_experiments/datasets/augmentation/FR-DT/B3_J.pkl",
+          "sha256": "014217a60a4dc92d6dbf761f7fb8fa926d6b2bf63497db5cad1299e560dd7c64"
+        },
+        "relations": {
+          "path": "formal_experiments/datasets/augmentation/FR-DT/relations.npz",
+          "sha256": "5efa3cc8b2dbd2ebf1df5fbdbeafc478b437ce63a3042ad41fbe1e38f12fb2fa"
+        },
+        "parent_split": {
+          "path": "formal_experiments/datasets/augmentation/FR-DT/split.json",
+          "sha256": "b614470b2d059f207ceefa658a19c0ffab1518725b32ffa028d6a104526135e9"
+        },
+        "embeddings": {
+          "path": "formal_experiments/datasets/semantic_embeddings/fr_embeddings.json",
+          "sha256": "de39081b4e1cb1e25c35e2980ee79f0ea512c220e2a1dd97ebc307b5abf8f537"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-DT/models/ssc/model.pth",
+          "sha256": "b13ff4e77074dad6efd6ec343214117d63fd9ee16cc47a5763bc38927066b4fc"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-DT/models/detector/detector.pth",
+          "sha256": "af7abff08c30d569b4b285eaa813df2ad292d4df5fb6ccdbdc695a06192decba"
+        },
+        "cached_scores": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-DT/_internal/detector/continuous_scores.npz",
+          "sha256": "0f7d7f0f5402cc76f1225d2ce01574767046947c2557d6f18dac95ddac6a19e7"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-DT/models/generation/runtime/check_model/best_fr_formal-B3-s2024_SPPC.pth",
+          "sha256": "3031e9af23eff85e7e749a016787e1706ae766e8794450795cfd67ada152dc28"
+        },
+        "raw_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-DT/data/generation/runtime/filter_data/fr/night/fr_night_generation_SPPC_th=0.92_formal-B3-s2024_seq.pkl",
+          "sha256": "17c2fcd17fa35d702f1ecf39596eb6c777b2eba6404bb28f8bbf03475c839e20"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-DT/data/generation/runtime/filter_data/fr/night/fr_night_generation_SPPC_th=0.92_formal-B3-s2024_seq_filter_true.pkl",
+          "sha256": "17c2fcd17fa35d702f1ecf39596eb6c777b2eba6404bb28f8bbf03475c839e20"
+        }
+      },
+      "metrics": {
+        "id": "FR-DT-Gen_GCAD_RaSR",
+        "scenario": "FR-DT",
+        "method": "Gen+GCAD+RaSR",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9916666666666667,
+          "precision": 0.9834710743801653,
+          "recall": 1.0,
+          "FPR": 0.01680672268907563,
+          "FNR": 0.0,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999999,
+          "TP": 952,
+          "TN": 936,
+          "FP": 16,
+          "FN": 0,
+          "accuracy": 0.9915966386554622
+        },
+        "Gen_GCAD_F1": 0.9719244512506381,
+        "F1提升_百分点": 1.9742215416028608
+      }
+    },
+    "FR-ST": {
+      "dataset": "fr",
+      "source": "winter",
+      "target": "spring",
+      "compression_threshold": 0.918,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "none",
+      "seed": 2024,
+      "detector": {
+        "epochs": 25,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 32,
+        "score": "max",
+        "percentile": 97.5,
+        "seed": 2024,
+        "input_feature": "action",
+        "threshold": 0.004694698983803386,
+        "scoring_batch_size": 64,
+        "split": "coverage",
+        "calibration_views": true
+      },
+      "calls": 16,
+      "day_example_budget": {
+        "0": 42,
+        "1": 57,
+        "2": 51,
+        "3": 64,
+        "4": 64,
+        "5": 34,
+        "6": 46
+      },
+      "templates": [
+        {
+          "category": "0_0",
+          "day": 0,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-00/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-00/input_audit.json"
+        },
+        {
+          "category": "0_1",
+          "day": 0,
+          "examples": 12,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-01/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-01/input_audit.json"
+        },
+        {
+          "category": "1_0",
+          "day": 1,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-02/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-02/input_audit.json"
+        },
+        {
+          "category": "1_1",
+          "day": 1,
+          "examples": 27,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-03/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-03/input_audit.json"
+        },
+        {
+          "category": "2_0",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-04/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-04/input_audit.json"
+        },
+        {
+          "category": "2_1",
+          "day": 2,
+          "examples": 21,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-05/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-05/input_audit.json"
+        },
+        {
+          "category": "3_0",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-06/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-06/input_audit.json"
+        },
+        {
+          "category": "3_1",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-07/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-07/input_audit.json"
+        },
+        {
+          "category": "3_2",
+          "day": 3,
+          "examples": 4,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-08/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-08/input_audit.json"
+        },
+        {
+          "category": "4_0",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-09/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-09/input_audit.json"
+        },
+        {
+          "category": "4_1",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-10/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-10/input_audit.json"
+        },
+        {
+          "category": "4_2",
+          "day": 4,
+          "examples": 4,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-11/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-11/input_audit.json"
+        },
+        {
+          "category": "5_0",
+          "day": 5,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-12/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-12/input_audit.json"
+        },
+        {
+          "category": "5_1",
+          "day": 5,
+          "examples": 4,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-13/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-13/input_audit.json"
+        },
+        {
+          "category": "6_0",
+          "day": 6,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-14/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-14/input_audit.json"
+        },
+        {
+          "category": "6_1",
+          "day": 6,
+          "examples": 16,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-15/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/generation/codex/call-15/input_audit.json"
+        }
+      ],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/datasets/source/fr/winter/trn.pkl",
+          "sha256": "bbaf902a85a145fcf4a874cbe1e06e794c3648bfcebac81c9cfc940e430cd84f"
+        },
+        "source_tss": {
+          "path": "formal_experiments/datasets/source/fr/winter/split_trn.pkl",
+          "sha256": "5ed99cb3c2084e1e8a2917ee81930460638dabea37c43acc66393c5bc8722d76"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/fr/spring/normal.pkl",
+          "sha256": "3a1fa8f6de48ede61f34a8ffeae590d8f1a0df4cacd18ae94252b74a4c300444"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/fr/spring/attack.pkl",
+          "sha256": "6fe6a85932fe7ceb5a08f20a716435012d4312ed31aa910192969d9c9b7a01e9"
+        },
+        "originals": {
+          "path": "formal_experiments/datasets/augmentation/FR-ST/I.pkl",
+          "sha256": "3e707d1a94ea77f9cbfb32807d25b711a34fbc0983307735876df2d1ebb8f34c"
+        },
+        "variants": {
+          "path": "formal_experiments/datasets/augmentation/FR-ST/B3_J.pkl",
+          "sha256": "51d2d720d05c8dee3e21f729c0fcca302a0331c5e2cdeed34d582f13c7625908"
+        },
+        "relations": {
+          "path": "formal_experiments/datasets/augmentation/FR-ST/relations.npz",
+          "sha256": "16199b6f825965263a2852d4bfd99ee629bc78f35f62177dd3aa2c562109ee49"
+        },
+        "parent_split": {
+          "path": "formal_experiments/datasets/augmentation/FR-ST/split.json",
+          "sha256": "92b64fb7f60eb3ca264e92e540cb41cb48fd4ee6c12a14eab2ba700b8e9677c7"
+        },
+        "embeddings": {
+          "path": "formal_experiments/datasets/semantic_embeddings/fr_embeddings.json",
+          "sha256": "de39081b4e1cb1e25c35e2980ee79f0ea512c220e2a1dd97ebc307b5abf8f537"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-ST/models/ssc/model.pth",
+          "sha256": "0a99c84337b1f77f9e703fd2299f31b5016536e06285b5db940c5aa7eba79d2c"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-ST/models/detector/detector.pth",
+          "sha256": "56361f6089b3e0cc1633cd2fb65e5e8572536cd875b793e6ca92c38bb3099f1f"
+        },
+        "cached_scores": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-ST/_internal/detector/continuous_scores.npz",
+          "sha256": "ba10acec3576d1fe351b35c4820b95c7c2df66674254426fb905a1483b12eda9"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-ST/models/generation/runtime/check_model/best_fr_formal-B3-s2024_SPPC.pth",
+          "sha256": "8d38b3f2d6f0ec50a5d8ebf3fe6e9761b3dd5ca9bf8e329c943e297db727526f"
+        },
+        "raw_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-ST/data/generation/runtime/filter_data/fr/spring/fr_spring_generation_SPPC_th=0.918_formal-B3-s2024_seq.pkl",
+          "sha256": "484a1256edd3b7d0b426bc80c753b2fcd57649a9768fdc94f96dea3422c18178"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/FR-ST/data/generation/runtime/filter_data/fr/spring/fr_spring_generation_SPPC_th=0.918_formal-B3-s2024_seq_filter_true.pkl",
+          "sha256": "9c173633fc6baa49dae66a04be81bc25ff89b526a6ef022326c280b8c5f1d90e"
+        }
+      },
+      "metrics": {
+        "id": "FR-ST-Gen_GCAD_RaSR",
+        "scenario": "FR-ST",
+        "method": "Gen+GCAD+RaSR",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9887640449438202,
+          "precision": 0.9777777777777777,
+          "recall": 1.0,
+          "FPR": 0.022727272727272728,
+          "FNR": 0.0,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999998,
+          "TP": 88,
+          "TN": 86,
+          "FP": 2,
+          "FN": 0,
+          "accuracy": 0.9886363636363636
+        },
+        "Gen_GCAD_F1": 0.9617486338797814,
+        "F1提升_百分点": 2.701541106403882
+      }
+    },
+    "SP-DT": {
+      "dataset": "sp",
+      "source": "daytime",
+      "target": "night",
+      "compression_threshold": 0.917,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "none",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 95.0,
+        "seed": 2024,
+        "input_feature": "hour",
+        "threshold": 0.0662797327968292,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false
+      },
+      "calls": 13,
+      "day_example_budget": {
+        "0": 32,
+        "1": 51,
+        "2": 33,
+        "3": 44,
+        "4": 40,
+        "5": 44,
+        "6": 29
+      },
+      "templates": [
+        {
+          "category": "0_0",
+          "day": 0,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-00/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-00/input_audit.json"
+        },
+        {
+          "category": "0_1",
+          "day": 0,
+          "examples": 2,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-01/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-01/input_audit.json"
+        },
+        {
+          "category": "1_0",
+          "day": 1,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-02/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-02/input_audit.json"
+        },
+        {
+          "category": "1_1",
+          "day": 1,
+          "examples": 21,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-03/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-03/input_audit.json"
+        },
+        {
+          "category": "2_0",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-04/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-04/input_audit.json"
+        },
+        {
+          "category": "2_1",
+          "day": 2,
+          "examples": 3,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-05/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-05/input_audit.json"
+        },
+        {
+          "category": "3_0",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-06/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-06/input_audit.json"
+        },
+        {
+          "category": "3_1",
+          "day": 3,
+          "examples": 14,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-07/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-07/input_audit.json"
+        },
+        {
+          "category": "4_0",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-08/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-08/input_audit.json"
+        },
+        {
+          "category": "4_1",
+          "day": 4,
+          "examples": 10,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-09/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-09/input_audit.json"
+        },
+        {
+          "category": "5_0",
+          "day": 5,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-10/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-10/input_audit.json"
+        },
+        {
+          "category": "5_1",
+          "day": 5,
+          "examples": 14,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-11/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-11/input_audit.json"
+        },
+        {
+          "category": "6",
+          "day": 6,
+          "examples": 29,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-12/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/codex/call-12/input_audit.json"
+        }
+      ],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/datasets/source/sp/daytime/trn.pkl",
+          "sha256": "be0b4f276b3bd783c41329d7c07a780c0b5b5b85b8cbe822a46d88dddf296fbe"
+        },
+        "source_tss": {
+          "path": "formal_experiments/datasets/source/sp/daytime/split_trn.pkl",
+          "sha256": "24a0b5275fa8c249d09af4b0b41995fc3be1f88eefefdff33ce7bebbc1a755a8"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/sp/night/normal.pkl",
+          "sha256": "ef79cd1e0e64934ac63f8cc647d87d476f18391d647dc7d97e95bb8c5fa78ae0"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/sp/night/attack.pkl",
+          "sha256": "7758d19dbd13f8ea069cf51b2091c8055372351570e54c0c3b5b979d21e19695"
+        },
+        "originals": {
+          "path": "formal_experiments/datasets/augmentation/SP-DT/I.pkl",
+          "sha256": "0ea9f012b0cddfa00a347006d897acd64e19561562e2c79550aa89c317b0e607"
+        },
+        "variants": {
+          "path": "formal_experiments/datasets/augmentation/SP-DT/B3_J.pkl",
+          "sha256": "529123123e8984ef13feb0ebc3e2a8acbe34c03245bd80a3aea1662b19e47c75"
+        },
+        "relations": {
+          "path": "formal_experiments/datasets/augmentation/SP-DT/relations.npz",
+          "sha256": "ec3d71067b2f1208c0853ea2dd9ab60373f75982d58539fed5b801cd01f3c0bf"
+        },
+        "parent_split": {
+          "path": "formal_experiments/datasets/augmentation/SP-DT/split.json",
+          "sha256": "bd3397a19d2ff83520188319fd544856883f423e6c5687e55b226bf45b96feba"
+        },
+        "embeddings": {
+          "path": "formal_experiments/datasets/semantic_embeddings/sp_embeddings.json",
+          "sha256": "69e9692f7697a7efb9be09c3a41aa6b08a324c3eef87c044b1cec94f665f46b8"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-DT/models/ssc/model.pth",
+          "sha256": "aef5dca85758108e6ea16f94be38d9dd3f94535e1618611aef4dec034570b295"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-DT/models/generation/runtime/anomaly_runs/sp_night_formal-B3-s2024_SPPC_th-0.917_p-95_seed2024/detector.pth",
+          "sha256": "36cd4b1da067a5be4f2e4a2c96303195824fe5d6a755bea077eb307a640e6022"
+        },
+        "cached_scores": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-DT/_internal/generation/runtime/anomaly_runs/sp_night_formal-B3-s2024_SPPC_th-0.917_p-95_seed2024/continuous_scores.npz",
+          "sha256": "126eebcd9f2cab3019a8fcdb90a8f7a7c28ef8e2ac47a1573e4a3228ca486761"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-DT/models/generation/runtime/check_model/best_sp_formal-B3-s2024_SPPC.pth",
+          "sha256": "4eb73d04761fdb4e42830283a02ed3adea2ec236c5ca814e4359489b3e948759"
+        },
+        "raw_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-DT/data/generation/runtime/filter_data/sp/night/sp_night_generation_SPPC_th=0.917_formal-B3-s2024_seq.pkl",
+          "sha256": "3393fafd00589db56aed9114c717fe47e3b760d87c26f2f513ad8a78f4128ae9"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-DT/data/generation/runtime/filter_data/sp/night/sp_night_generation_SPPC_th=0.917_formal-B3-s2024_seq_filter_true.pkl",
+          "sha256": "3393fafd00589db56aed9114c717fe47e3b760d87c26f2f513ad8a78f4128ae9"
+        }
+      },
+      "metrics": {
+        "id": "SP-DT-Gen_GCAD_RaSR",
+        "scenario": "SP-DT",
+        "method": "Gen+GCAD+RaSR",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9912841371295759,
+          "precision": 0.9827188940092166,
+          "recall": 1.0,
+          "FPR": 0.017584994138335287,
+          "FNR": 0.0,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 0.9912075029308324,
+          "TP": 1706,
+          "TN": 1676,
+          "FP": 30,
+          "FN": 0
+        },
+        "Gen_GCAD_F1": 0.9844200807847664,
+        "F1提升_百分点": 0.6864056344809466
+      }
+    },
+    "SP-MT": {
+      "dataset": "sp",
+      "source": "single",
+      "target": "multiple",
+      "compression_threshold": 0.915,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "none",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 99.0,
+        "seed": 2024,
+        "input_feature": "device",
+        "threshold": 0.0005464891914743928,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false
+      },
+      "calls": 8,
+      "day_example_budget": {
+        "0": 26,
+        "1": 25,
+        "2": 31,
+        "3": 27,
+        "4": 29,
+        "5": 22,
+        "6": 16
+      },
+      "templates": [
+        {
+          "category": "0",
+          "day": 0,
+          "examples": 26,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-00/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-00/input_audit.json"
+        },
+        {
+          "category": "1",
+          "day": 1,
+          "examples": 25,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-01/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-01/input_audit.json"
+        },
+        {
+          "category": "2_0",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-02/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-02/input_audit.json"
+        },
+        {
+          "category": "2_1",
+          "day": 2,
+          "examples": 1,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-03/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-03/input_audit.json"
+        },
+        {
+          "category": "3",
+          "day": 3,
+          "examples": 27,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-04/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-04/input_audit.json"
+        },
+        {
+          "category": "4",
+          "day": 4,
+          "examples": 29,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-05/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-05/input_audit.json"
+        },
+        {
+          "category": "5",
+          "day": 5,
+          "examples": 22,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-06/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-06/input_audit.json"
+        },
+        {
+          "category": "6",
+          "day": 6,
+          "examples": 16,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-07/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/codex/call-07/input_audit.json"
+        }
+      ],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/datasets/source/sp/single/trn.pkl",
+          "sha256": "6d1e21e7ae5f52f4c39dd87ef1e132014cca384598157b9986dae642be8d2f1e"
+        },
+        "source_tss": {
+          "path": "formal_experiments/datasets/source/sp/single/split_trn.pkl",
+          "sha256": "247d3cd78e69c033bfd930c8e945ae8cc194f5c29a31acdb8cadf8b9459819b0"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/sp/multiple/normal.pkl",
+          "sha256": "428cc7aa0d16b618abc7a69f3f107626a087e49e041ff3f551223789a72d1e28"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/sp/multiple/attack.pkl",
+          "sha256": "8e96aee61946cd9f581638cd067faaf23cbda98ab59aa912ccf087fefaa59bd8"
+        },
+        "originals": {
+          "path": "formal_experiments/datasets/augmentation/SP-MT/I.pkl",
+          "sha256": "045695c28003a999d30386fffdcc6532b218bc326267dde348fce8c63021bb22"
+        },
+        "variants": {
+          "path": "formal_experiments/datasets/augmentation/SP-MT/B3_J.pkl",
+          "sha256": "a19ea7971523e1454e62f07d49fdc6593a0ce6133e1ac38e77f780389f5c7437"
+        },
+        "relations": {
+          "path": "formal_experiments/datasets/augmentation/SP-MT/relations.npz",
+          "sha256": "79160eac1e83212c403a0071028348d0f33a4c1d9fbc6e6c2a79a299b2b6de4a"
+        },
+        "parent_split": {
+          "path": "formal_experiments/datasets/augmentation/SP-MT/split.json",
+          "sha256": "b3fbd3756cf1eba3be4b4d3197915e749949074412823f50d033d67345b49f46"
+        },
+        "embeddings": {
+          "path": "formal_experiments/datasets/semantic_embeddings/sp_embeddings.json",
+          "sha256": "69e9692f7697a7efb9be09c3a41aa6b08a324c3eef87c044b1cec94f665f46b8"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-MT/models/ssc/model.pth",
+          "sha256": "3e09856a336c1dee6f4f2feec15d5da32033f8f03198054aa9ecf183356c789a"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-MT/models/generation/runtime/anomaly_runs/sp_multiple_formal-B3-s2024_SPPC_th-0.915_p-99_seed2024/detector.pth",
+          "sha256": "d18a940542c1bd262da2e7f663fdfa9fe46323674e17a4a51a23d90dd47adbaa"
+        },
+        "cached_scores": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-MT/_internal/generation/runtime/anomaly_runs/sp_multiple_formal-B3-s2024_SPPC_th-0.915_p-99_seed2024/continuous_scores.npz",
+          "sha256": "8d4cd389d6bd7fefbec67e0a821e67e7308573db3e0bf3cf4109f08d0b40bee2"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-MT/models/generation/runtime/check_model/best_sp_formal-B3-s2024_SPPC.pth",
+          "sha256": "1fce847f423e0023c5cafea1cbab636e07fb03afa84967cb5b0f6a69c063d6e9"
+        },
+        "raw_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-MT/data/generation/runtime/filter_data/sp/multiple/sp_multiple_generation_SPPC_th=0.915_formal-B3-s2024_seq.pkl",
+          "sha256": "2022578bc3d7e0ce8b4bf1d1c9913221085c7ccb2044d65bd47058ce0679a0de"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-MT/data/generation/runtime/filter_data/sp/multiple/sp_multiple_generation_SPPC_th=0.915_formal-B3-s2024_seq_filter_true.pkl",
+          "sha256": "f932656d9a16c9f2754f57815471e774e2d753f7e8297391ec7df22a130b5c86"
+        }
+      },
+      "metrics": {
+        "id": "SP-MT-Gen_GCAD_RaSR",
+        "scenario": "SP-MT",
+        "method": "Gen+GCAD+RaSR",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9404761904761905,
+          "precision": 0.8876404494382022,
+          "recall": 1.0,
+          "FPR": 0.12658227848101267,
+          "FNR": 0.0,
+          "auroc": 0.9462025316455696,
+          "auprc": 0.9239766081871345,
+          "accuracy": 0.9367088607594937,
+          "TP": 158,
+          "TN": 138,
+          "FP": 20,
+          "FN": 0
+        },
+        "Gen_GCAD_F1": 0.9132947976878613,
+        "F1提升_百分点": 2.7181392788329206
+      }
+    },
+    "SP-ST": {
+      "dataset": "sp",
+      "source": "winter",
+      "target": "spring",
+      "compression_threshold": 0.915,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "none",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 95.0,
+        "seed": 2024,
+        "input_feature": "action",
+        "threshold": 1.288826155662536,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false
+      },
+      "calls": 16,
+      "day_example_budget": {
+        "0": 51,
+        "1": 71,
+        "2": 66,
+        "3": 54,
+        "4": 81,
+        "5": 48,
+        "6": 28
+      },
+      "templates": [
+        {
+          "category": "0_0",
+          "day": 0,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-00/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-00/input_audit.json"
+        },
+        {
+          "category": "0_1",
+          "day": 0,
+          "examples": 21,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-01/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-01/input_audit.json"
+        },
+        {
+          "category": "1_0",
+          "day": 1,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-02/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-02/input_audit.json"
+        },
+        {
+          "category": "1_1",
+          "day": 1,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-03/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-03/input_audit.json"
+        },
+        {
+          "category": "1_2",
+          "day": 1,
+          "examples": 11,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-04/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-04/input_audit.json"
+        },
+        {
+          "category": "2_0",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-05/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-05/input_audit.json"
+        },
+        {
+          "category": "2_1",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-06/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-06/input_audit.json"
+        },
+        {
+          "category": "2_2",
+          "day": 2,
+          "examples": 6,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-07/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-07/input_audit.json"
+        },
+        {
+          "category": "3_0",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-08/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-08/input_audit.json"
+        },
+        {
+          "category": "3_1",
+          "day": 3,
+          "examples": 24,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-09/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-09/input_audit.json"
+        },
+        {
+          "category": "4_0",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-10/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-10/input_audit.json"
+        },
+        {
+          "category": "4_1",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-11/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-11/input_audit.json"
+        },
+        {
+          "category": "4_2",
+          "day": 4,
+          "examples": 21,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-12/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-12/input_audit.json"
+        },
+        {
+          "category": "5_0",
+          "day": 5,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-13/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-13/input_audit.json"
+        },
+        {
+          "category": "5_1",
+          "day": 5,
+          "examples": 18,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-14/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-14/input_audit.json"
+        },
+        {
+          "category": "6",
+          "day": 6,
+          "examples": 28,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-15/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/codex/call-15/input_audit.json"
+        }
+      ],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/datasets/source/sp/winter/trn.pkl",
+          "sha256": "89f6cab8cfd78673b36b3f22fd9c1185656a83cb46c2bf3c6a8991b0372388f2"
+        },
+        "source_tss": {
+          "path": "formal_experiments/datasets/source/sp/winter/split_trn.pkl",
+          "sha256": "2f8a94b9743986fe8d052b851ea6da1749bfec1a2c39e43684aa68b56b4df633"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/sp/spring/normal.pkl",
+          "sha256": "bf0543ee88bf5a97e1acad045e3b72749ac8c78e3d27d3ae617b813dd6183ef7"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/sp/spring/attack.pkl",
+          "sha256": "7ea75d71ce7c3a587fb8ee591a743430d6fcc4e2a100611256720c68e574f5e1"
+        },
+        "originals": {
+          "path": "formal_experiments/datasets/augmentation/SP-ST/I.pkl",
+          "sha256": "7d31cc311f7d3d49678564ef7d779646303f011be56ccc2ca8975639c2581d4b"
+        },
+        "variants": {
+          "path": "formal_experiments/datasets/augmentation/SP-ST/B3_J.pkl",
+          "sha256": "04e7816f26e79283700a9538fb5d87115eec459ad97bbd5b40496803336d29f0"
+        },
+        "relations": {
+          "path": "formal_experiments/datasets/augmentation/SP-ST/relations.npz",
+          "sha256": "1ff39c56f408011391e27ad9c11d7a45452c0914047cd46a14c4192dac763321"
+        },
+        "parent_split": {
+          "path": "formal_experiments/datasets/augmentation/SP-ST/split.json",
+          "sha256": "44ffa233ebb09f7483e4f106e6cce8a83806051c602e469dcac19ad0b9fdff8b"
+        },
+        "embeddings": {
+          "path": "formal_experiments/datasets/semantic_embeddings/sp_embeddings.json",
+          "sha256": "69e9692f7697a7efb9be09c3a41aa6b08a324c3eef87c044b1cec94f665f46b8"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-ST/models/ssc/model.pth",
+          "sha256": "e00c7aa604d232072ccd8e34e7574a3011c25e25d8935ab8ecb204b1c0ae704d"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-ST/models/generation/runtime/anomaly_runs/sp_spring_formal-B3-s2024_SPPC_th-0.915_p-95_seed2024/detector.pth",
+          "sha256": "3f8ff51a004fc356214276402aa0a2efcf301e08cfb05357e41930f6048a8f28"
+        },
+        "cached_scores": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-ST/_internal/generation/runtime/anomaly_runs/sp_spring_formal-B3-s2024_SPPC_th-0.915_p-95_seed2024/continuous_scores.npz",
+          "sha256": "1af4545ebaba3eb04cc3a4291c38d5ccce35ab899917397f1c4c3768c8ddc70a"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-ST/models/generation/runtime/check_model/best_sp_formal-B3-s2024_SPPC.pth",
+          "sha256": "ac6280df3438e097d06a4c11e15812747bcafdbcd1aa96f0955a0ca63669b83b"
+        },
+        "raw_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-ST/data/generation/runtime/filter_data/sp/spring/sp_spring_generation_SPPC_th=0.915_formal-B3-s2024_seq.pkl",
+          "sha256": "934e62dc512fdba10df3d1a898f1cebe489f3e7c7ba60cccc3b8fad26465ae63"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/SP-ST/data/generation/runtime/filter_data/sp/spring/sp_spring_generation_SPPC_th=0.915_formal-B3-s2024_seq_filter_true.pkl",
+          "sha256": "e67d93f71dd22e078bb8953df10d1a55b126bd7fd78614fe2d1565a0db75eef7"
+        }
+      },
+      "metrics": {
+        "id": "SP-ST-Gen_GCAD_RaSR",
+        "scenario": "SP-ST",
+        "method": "Gen+GCAD+RaSR",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9820193637621024,
+          "precision": 0.9888579387186629,
+          "recall": 0.9752747252747253,
+          "FPR": 0.01098901098901099,
+          "FNR": 0.024725274725274724,
+          "auroc": 0.9959545948556938,
+          "auprc": 0.9949128021979587,
+          "accuracy": 0.9821428571428571,
+          "TP": 710,
+          "TN": 720,
+          "FP": 8,
+          "FN": 18
+        },
+        "Gen_GCAD_F1": 0.9711215580926797,
+        "F1提升_百分点": 1.0897805669422667
+      }
+    },
+    "US-DT": {
+      "dataset": "us",
+      "source": "daytime",
+      "target": "night",
+      "compression_threshold": 0.919,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "none",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 93.0,
+        "seed": 2024,
+        "input_feature": "hour",
+        "threshold": 0.2926191370189188,
+        "scoring_batch_size": 1,
+        "split": "random80",
+        "calibration_views": false
+      },
+      "calls": 18,
+      "day_example_budget": {
+        "0": 53,
+        "1": 59,
+        "2": 69,
+        "3": 67,
+        "4": 63,
+        "5": 56,
+        "6": 83
+      },
+      "templates": [
+        {
+          "category": "0_0",
+          "day": 0,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/input_audit.json"
+        },
+        {
+          "category": "0_1",
+          "day": 0,
+          "examples": 23,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/input_audit.json"
+        },
+        {
+          "category": "1_0",
+          "day": 1,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/input_audit.json"
+        },
+        {
+          "category": "1_1",
+          "day": 1,
+          "examples": 29,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/input_audit.json"
+        },
+        {
+          "category": "2_0",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/input_audit.json"
+        },
+        {
+          "category": "2_1",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/input_audit.json"
+        },
+        {
+          "category": "2_2",
+          "day": 2,
+          "examples": 9,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/input_audit.json"
+        },
+        {
+          "category": "3_0",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/input_audit.json"
+        },
+        {
+          "category": "3_1",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/input_audit.json"
+        },
+        {
+          "category": "3_2",
+          "day": 3,
+          "examples": 7,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/input_audit.json"
+        },
+        {
+          "category": "4_0",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/input_audit.json"
+        },
+        {
+          "category": "4_1",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/input_audit.json"
+        },
+        {
+          "category": "4_2",
+          "day": 4,
+          "examples": 3,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/input_audit.json"
+        },
+        {
+          "category": "5_0",
+          "day": 5,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/input_audit.json"
+        },
+        {
+          "category": "5_1",
+          "day": 5,
+          "examples": 26,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/input_audit.json"
+        },
+        {
+          "category": "6_0",
+          "day": 6,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/input_audit.json"
+        },
+        {
+          "category": "6_1",
+          "day": 6,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/input_audit.json"
+        },
+        {
+          "category": "6_2",
+          "day": 6,
+          "examples": 23,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/input_audit.json"
+        }
+      ],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/datasets/source/us/daytime/trn.pkl",
+          "sha256": "7f172ac9db2c3d6024f4345b96a47a44d07d582056498b5ad3dd8f8909823d81"
+        },
+        "source_tss": {
+          "path": "formal_experiments/datasets/source/us/daytime/split_trn.pkl",
+          "sha256": "0ac2e56e5aae29dc884843238fb5379b9ff3f445880bdbb198b620b2e4b73072"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/us/night/normal.pkl",
+          "sha256": "afc8138967467e3a24ce68c64a496409017537b680698aa19f2c85befa65f03a"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/us/night/attack.pkl",
+          "sha256": "daebbcbeed00ad6e540bd41d2ee9a8f8bd93308a4a9857f121ef727e21d04a69"
+        },
+        "originals": {
+          "path": "formal_experiments/datasets/augmentation/US-DT/I.pkl",
+          "sha256": "e394b18363c0ed7f45a8e404f0b725dac3178df74d37d483f9f870d7a77b67c6"
+        },
+        "variants": {
+          "path": "formal_experiments/datasets/augmentation/US-DT/B3_J.pkl",
+          "sha256": "95f6793128a75b671b1c1ef92453a2bd4069befb98cee7fb6037d37a065de4f2"
+        },
+        "relations": {
+          "path": "formal_experiments/datasets/augmentation/US-DT/relations.npz",
+          "sha256": "ecc77bf8969d20f0a46b0ec6d65662e0dadae8bb0d961f6c314f87fdea5c46f6"
+        },
+        "parent_split": {
+          "path": "formal_experiments/datasets/augmentation/US-DT/split.json",
+          "sha256": "3a31de6e888f74f2638fe7de2ccc89f1c265099646b12712041647b566f2a7d2"
+        },
+        "embeddings": {
+          "path": "formal_experiments/datasets/semantic_embeddings/us_embeddings.json",
+          "sha256": "79a15b124b5f1d14c990b5a7ac7b5f7c3d08f76ed5a3b5d4f0d674435f52c464"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/models/ssc/model.pth",
+          "sha256": "ca3dc4c8a96d9b93ada39cc97f099016c6254e3cd6ec8e75a7f313c0500a2691"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/models/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/detector.pth",
+          "sha256": "3af98704e27a54c1857e46df9484ae28d06323bd9e47c8ee838206317f4d18ad"
+        },
+        "cached_scores": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/continuous_scores.npz",
+          "sha256": "8f71237b80f8903cf27a0a7c4a53c5947edd7b43b52d2dad3483c6634983f93a"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/models/generation/runtime/check_model/best_us_formal-B3-s2024_SPPC.pth",
+          "sha256": "0da4c0d366a42f71525440fa7491d4d3c00656c49e2bc9b3dd074a356332e4ea"
+        },
+        "raw_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+          "sha256": "ecd29cccd45291eba5f3300efdf611189d862935ab972287d4f7d60fcf362fdf"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_true.pkl",
+          "sha256": "7500660089535c7f1cc250db9146973b349c88276cd8132278832b9199ad7fcf"
+        }
+      },
+      "metrics": {
+        "id": "US-DT-Gen_GCAD_RaSR",
+        "scenario": "US-DT",
+        "method": "Gen+GCAD+RaSR",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9230055658627088,
+          "precision": 1.0,
+          "recall": 0.8570198105081827,
+          "FPR": 0.0,
+          "FNR": 0.1429801894918174,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 0.9285099052540913,
+          "TP": 2985,
+          "TN": 3483,
+          "FP": 0,
+          "FN": 498
+        },
+        "Gen_GCAD_F1": 0.9035871045860452,
+        "F1提升_百分点": 1.941846127666358
+      }
+    },
+    "US-MT": {
+      "dataset": "us",
+      "source": "single",
+      "target": "multiple",
+      "compression_threshold": 0.913,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "none",
+      "seed": 2024,
+      "detector": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 32,
+        "score": "mean",
+        "percentile": 99.0,
+        "seed": 2024,
+        "input_feature": "device",
+        "threshold": 0.00041845624218694866,
+        "rtol": 1.1920928955078125e-07,
+        "atol": 0.0,
+        "calibration_percentile": 99,
+        "scoring_batch_size": 1,
+        "split": "all",
+        "calibration_views": false
+      },
+      "calls": 26,
+      "day_example_budget": {
+        "0": 95,
+        "1": 113,
+        "2": 90,
+        "3": 72,
+        "4": 121,
+        "5": 90,
+        "6": 108
+      },
+      "templates": [
+        {
+          "category": "0_0",
+          "day": 0,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-00/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-00/input_audit.json"
+        },
+        {
+          "category": "0_1",
+          "day": 0,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-01/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-01/input_audit.json"
+        },
+        {
+          "category": "0_2",
+          "day": 0,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-02/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-02/input_audit.json"
+        },
+        {
+          "category": "0_3",
+          "day": 0,
+          "examples": 5,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-03/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-03/input_audit.json"
+        },
+        {
+          "category": "1_0",
+          "day": 1,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-04/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-04/input_audit.json"
+        },
+        {
+          "category": "1_1",
+          "day": 1,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-05/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-05/input_audit.json"
+        },
+        {
+          "category": "1_2",
+          "day": 1,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-06/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-06/input_audit.json"
+        },
+        {
+          "category": "1_3",
+          "day": 1,
+          "examples": 23,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-07/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-07/input_audit.json"
+        },
+        {
+          "category": "2_0",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-08/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-08/input_audit.json"
+        },
+        {
+          "category": "2_1",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-09/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-09/input_audit.json"
+        },
+        {
+          "category": "2_2",
+          "day": 2,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-10/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-10/input_audit.json"
+        },
+        {
+          "category": "3_0",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-11/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-11/input_audit.json"
+        },
+        {
+          "category": "3_1",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-12/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-12/input_audit.json"
+        },
+        {
+          "category": "3_2",
+          "day": 3,
+          "examples": 12,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-13/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-13/input_audit.json"
+        },
+        {
+          "category": "4_0",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-14/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-14/input_audit.json"
+        },
+        {
+          "category": "4_1",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-15/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-15/input_audit.json"
+        },
+        {
+          "category": "4_2",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-16/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-16/input_audit.json"
+        },
+        {
+          "category": "4_3",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-17/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-17/input_audit.json"
+        },
+        {
+          "category": "4_4",
+          "day": 4,
+          "examples": 1,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-18/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-18/input_audit.json"
+        },
+        {
+          "category": "5_0",
+          "day": 5,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-19/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-19/input_audit.json"
+        },
+        {
+          "category": "5_1",
+          "day": 5,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-20/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-20/input_audit.json"
+        },
+        {
+          "category": "5_2",
+          "day": 5,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-21/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-21/input_audit.json"
+        },
+        {
+          "category": "6_0",
+          "day": 6,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-22/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-22/input_audit.json"
+        },
+        {
+          "category": "6_1",
+          "day": 6,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-23/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-23/input_audit.json"
+        },
+        {
+          "category": "6_2",
+          "day": 6,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-24/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-24/input_audit.json"
+        },
+        {
+          "category": "6_3",
+          "day": 6,
+          "examples": 18,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-25/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/generation/codex/call-25/input_audit.json"
+        }
+      ],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/datasets/source/us/single/trn.pkl",
+          "sha256": "25151136a1816404a00e018ce68b18d09e7f9d4228183ce448650b1c6cff48d3"
+        },
+        "source_tss": {
+          "path": "formal_experiments/datasets/source/us/single/split_trn.pkl",
+          "sha256": "7b412ed3763aa80aa2c9b484e1f8a27e061743aeb5dfc05bd04fe58f197ff75e"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/us/multiple/normal.pkl",
+          "sha256": "e77b413f676c5eb1b3c1731f8f3dcbaf0a3bb93c0b258392ca6b4a5351d5f884"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/us/multiple/attack.pkl",
+          "sha256": "cd0d5f8a0ea2a1d3f6ed77cd1e16a764fdabe81ac23c3ff7e4802cc1c3722628"
+        },
+        "originals": {
+          "path": "formal_experiments/datasets/augmentation/US-MT/I.pkl",
+          "sha256": "38b99f5c8dbe6cf157f64cb896b6357602df615a37c9d9941fa5337504431bf5"
+        },
+        "variants": {
+          "path": "formal_experiments/datasets/augmentation/US-MT/B3_J.pkl",
+          "sha256": "486422d5546e59cf10dfd4180a4abc4c46d00e91c777e27d99541f78cf6370f2"
+        },
+        "relations": {
+          "path": "formal_experiments/datasets/augmentation/US-MT/relations.npz",
+          "sha256": "209e0594758f28177c640a37df835d558484c9e706a637be6524353bdc40097c"
+        },
+        "parent_split": {
+          "path": "formal_experiments/datasets/augmentation/US-MT/split.json",
+          "sha256": "d01eafc4fa55843cdc27372401f5e0e3152ae6cb8f366700a14780cb9e1081b1"
+        },
+        "embeddings": {
+          "path": "formal_experiments/datasets/semantic_embeddings/us_embeddings.json",
+          "sha256": "79a15b124b5f1d14c990b5a7ac7b5f7c3d08f76ed5a3b5d4f0d674435f52c464"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-MT/models/ssc/model.pth",
+          "sha256": "cdd99d4480c64673233d3801df72b29dad2a12b25577edf498ddfdb9d919a4ae"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-MT/models/detector/detector.pth",
+          "sha256": "46164074ff7b9861c10a79440414a00e42a3abe20be5957bfbe3383ada4e28fd"
+        },
+        "cached_scores": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-MT/_internal/selected-scores/continuous_scores.npz",
+          "sha256": "9c781932218da93010a8ac9c67f7247e05a11ee644ff3aad23ef4b435a88156e"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-MT/models/generation/runtime/check_model/best_us_formal-B3-s2024_SPPC.pth",
+          "sha256": "9c8eaf272f8d08c576c23f9155fb252a4f8a698b9393eb096f9c5c82d7217910"
+        },
+        "raw_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-MT/data/generation/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_formal-B3-s2024_seq.pkl",
+          "sha256": "43f4d42648645fa935067fce6bda1642661d1bd312773759e6e70e516b743b32"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-MT/data/generation/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_formal-B3-s2024_seq_filter_true.pkl",
+          "sha256": "204c0e4feacdb7eb0217c50536aff4642f3917165f68305c7825ff3d2deee196"
+        }
+      },
+      "metrics": {
+        "id": "US-MT-Gen_GCAD_RaSR",
+        "scenario": "US-MT",
+        "method": "Gen+GCAD+RaSR",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9525081626595429,
+          "precision": 0.9093227543213375,
+          "recall": 1.0,
+          "FPR": 0.09971953879713306,
+          "FNR": 0.0,
+          "auroc": 0.9376878153440567,
+          "auprc": 0.8938529741278457,
+          "accuracy": 0.9501402306014335,
+          "TP": 3209,
+          "TN": 2889,
+          "FP": 320,
+          "FN": 0
+        },
+        "Gen_GCAD_F1": 0.9417461482024945,
+        "F1提升_百分点": 1.0762014457048386
+      }
+    },
+    "US-ST": {
+      "dataset": "us",
+      "source": "winter",
+      "target": "spring",
+      "compression_threshold": 0.905,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "none",
+      "seed": 2024,
+      "detector": {
+        "epochs": 25,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 32,
+        "score": "max",
+        "percentile": 97.5,
+        "seed": 2024,
+        "input_feature": "action",
+        "threshold": 0.02830824814736827,
+        "scoring_batch_size": 64,
+        "split": "coverage",
+        "calibration_views": true
+      },
+      "calls": 11,
+      "day_example_budget": {
+        "0": 44,
+        "1": 14,
+        "2": 11,
+        "3": 33,
+        "4": 30,
+        "5": 47,
+        "6": 50
+      },
+      "templates": [
+        {
+          "category": "0_0",
+          "day": 0,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-00/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-00/input_audit.json"
+        },
+        {
+          "category": "0_1",
+          "day": 0,
+          "examples": 14,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-01/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-01/input_audit.json"
+        },
+        {
+          "category": "1",
+          "day": 1,
+          "examples": 14,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-02/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-02/input_audit.json"
+        },
+        {
+          "category": "2",
+          "day": 2,
+          "examples": 11,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-03/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-03/input_audit.json"
+        },
+        {
+          "category": "3_0",
+          "day": 3,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-04/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-04/input_audit.json"
+        },
+        {
+          "category": "3_1",
+          "day": 3,
+          "examples": 3,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-05/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-05/input_audit.json"
+        },
+        {
+          "category": "4",
+          "day": 4,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-06/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-06/input_audit.json"
+        },
+        {
+          "category": "5_0",
+          "day": 5,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-07/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-07/input_audit.json"
+        },
+        {
+          "category": "5_1",
+          "day": 5,
+          "examples": 17,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-08/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-08/input_audit.json"
+        },
+        {
+          "category": "6_0",
+          "day": 6,
+          "examples": 30,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-09/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-09/input_audit.json"
+        },
+        {
+          "category": "6_1",
+          "day": 6,
+          "examples": 20,
+          "prompt": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-10/prompt.txt",
+          "audit": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/generation/codex/call-10/input_audit.json"
+        }
+      ],
+      "assets": {
+        "source_raw": {
+          "path": "formal_experiments/datasets/source/us/winter/trn.pkl",
+          "sha256": "1069591bb71b831409023f4edc419ec5565cdaa75defd87c3e289d992edf13a3"
+        },
+        "source_tss": {
+          "path": "formal_experiments/datasets/source/us/winter/split_trn.pkl",
+          "sha256": "7363d0bd39baf96b73313e0982fcffcddaf560aabf42fcd71d1a79fedf1a2927"
+        },
+        "normal": {
+          "path": "formal_experiments/datasets/test/us/spring/normal.pkl",
+          "sha256": "3118c547ce0feb9ddc8858287cddf9fb0e2619e13323ec8c4b8d1a97666abbef"
+        },
+        "attack": {
+          "path": "formal_experiments/datasets/test/us/spring/attack.pkl",
+          "sha256": "421ddbd0ec3009b0c111b7d7f1d356aa4625033c8c2d963500b8f5975d761bfc"
+        },
+        "originals": {
+          "path": "formal_experiments/datasets/augmentation/US-ST/I.pkl",
+          "sha256": "c0380b37672c805f491afa9ea10544f8bd718d322cfb2164befd07d4abd873a8"
+        },
+        "variants": {
+          "path": "formal_experiments/datasets/augmentation/US-ST/B3_J.pkl",
+          "sha256": "ecd79d996999ad2c17c394b1c1c2a8e9e74e0bb9d563c3e427a8daa6d34425bd"
+        },
+        "relations": {
+          "path": "formal_experiments/datasets/augmentation/US-ST/relations.npz",
+          "sha256": "e3465ddaa6596dead2024fd346a40064b6c33a31e50be694d532dad23eb7adfc"
+        },
+        "parent_split": {
+          "path": "formal_experiments/datasets/augmentation/US-ST/split.json",
+          "sha256": "185bde4889f94c09ebe361ec34f25b22af771b4f2bfc2b7ce16a36d388f47146"
+        },
+        "embeddings": {
+          "path": "formal_experiments/datasets/semantic_embeddings/us_embeddings.json",
+          "sha256": "79a15b124b5f1d14c990b5a7ac7b5f7c3d08f76ed5a3b5d4f0d674435f52c464"
+        },
+        "ssc": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-ST/models/ssc/model.pth",
+          "sha256": "e45297deaee8f0c290c4ac41a73bbb69c7ec07db435277a1d15ef30f5cb2cd0d"
+        },
+        "detector": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-ST/models/detector/detector.pth",
+          "sha256": "f710dd54fd2d77e94238a188fed04893a8afa60120d751c5ceb79013ed02c8c9"
+        },
+        "cached_scores": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-ST/_internal/detector/continuous_scores.npz",
+          "sha256": "4d311b49dc307f09323ecc964080ba0eec8976d1eda810b7904f782fd0c36bc5"
+        },
+        "tof_model": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-ST/models/generation/runtime/check_model/best_us_formal-B3-s2024_SPPC.pth",
+          "sha256": "6a6f5180d0cc0f918a866418dbedc1c39684c723874df24a79b2989bc0a4dd51"
+        },
+        "raw_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-ST/data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+          "sha256": "e847c694e459fc50f1f90facedb4929f35df621d3802d5b3df3cd294e2d51e30"
+        },
+        "tof_generated": {
+          "path": "formal_experiments/Gen_GCAD_RaSR/US-ST/data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_true.pkl",
+          "sha256": "3510eda168b37a68c04cd0e1811098ef940717664bc74244a345e052d1f060f4"
+        }
+      },
+      "metrics": {
+        "id": "US-ST-Gen_GCAD_RaSR",
+        "scenario": "US-ST",
+        "method": "Gen+GCAD+RaSR",
+        "status": "正式实验组",
+        "metrics": {
+          "f1_score": 0.9597454256165473,
+          "precision": 0.9226063016212909,
+          "recall": 1.0,
+          "FPR": 0.08388594164456234,
+          "FNR": 0.0,
+          "auroc": 0.9706682067874958,
+          "auprc": 0.9355678018007016,
+          "TP": 3016,
+          "TN": 2763,
+          "FP": 253,
+          "FN": 0,
+          "accuracy": 0.9580570291777188
+        },
+        "Gen_GCAD_F1": 0.9533746331920444,
+        "F1提升_百分点": 0.6370792424502891
+      }
+    }
+  }
+}

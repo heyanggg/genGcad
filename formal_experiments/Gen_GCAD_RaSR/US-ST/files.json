@@ -1,0 +1,186 @@
+{
+  "scenario": "US-ST",
+  "method": "Gen+GCAD+RaSR",
+  "files": [
+    {
+      "path": "data/detector/train.pkl",
+      "bytes": 3339
+    },
+    {
+      "path": "data/detector/validation.pkl",
+      "bytes": 888
+    },
+    {
+      "path": "data/generation/runtime/attack/us/labeled_us_spring_attack_heater.pkl",
+      "bytes": 87722
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 4500
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter.pkl",
+      "bytes": 3979
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_0.pkl",
+      "bytes": 67
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_1.pkl",
+      "bytes": 59
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_10.pkl",
+      "bytes": 67
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_2.pkl",
+      "bytes": 62
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_3.pkl",
+      "bytes": 67
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_4.pkl",
+      "bytes": 60
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_5.pkl",
+      "bytes": 68
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_6.pkl",
+      "bytes": 59
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_7.pkl",
+      "bytes": 59
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_8.pkl",
+      "bytes": 59
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_out_9.pkl",
+      "bytes": 59
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_trn.pkl",
+      "bytes": 3205
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_true.pkl",
+      "bytes": 4211
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_formal-B3-s2024_seq_filter_vld.pkl",
+      "bytes": 790
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/split_test.pkl",
+      "bytes": 72687
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_0_0_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 4243
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_0_0_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 3975
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_0_1_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 3312
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_0_1_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 3104
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_1_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 3149
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_1_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 2949
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_2_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 3775
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_2_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 3549
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_3_0_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 1650
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_3_0_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 1544
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_3_1_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 1604
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_3_1_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 1498
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_4_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 3812
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_4_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 3576
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_5_0_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 3223
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_5_0_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 3027
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_5_1_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 3321
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_5_1_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 3113
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_6_0_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 2252
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_6_0_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 2108
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_6_1_SPPC_th=0.905_formal-B3-s2024.pkl",
+      "bytes": 1314
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/spring/us_spring_generation_day_6_1_SPPC_th=0.905_formal-B3-s2024_seq.pkl",
+      "bytes": 1222
+    },
+    {
+      "path": "models/detector/detector.pth",
+      "bytes": 59977372
+    },
+    {
+      "path": "models/generation/runtime/check_model/best_us_formal-B3-s2024_SPPC.pth",
+      "bytes": 59978840
+    },
+    {
+      "path": "models/ssc/model.pth",
+      "bytes": 23727259
+    }
+  ]
+}

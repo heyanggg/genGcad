@@ -1,0 +1,31 @@
+{
+  "dataset": "sp",
+  "environment": "multiple",
+  "method": "SPPC",
+  "generator_model": "formal-B3-s2024",
+  "generation_threshold": 0.915,
+  "validation_percentile": 99.0,
+  "seed": 2024,
+  "generated_sequence_count": 71,
+  "training_sequence_count": 56,
+  "validation_sequence_count": 15,
+  "normal_test_count": 158,
+  "attack_test_count": 158,
+  "detection_threshold": 0.0005464891914743928,
+  "metrics": {
+    "TP": 158,
+    "TN": 138,
+    "FP": 20,
+    "FN": 0,
+    "FPR": 0.12658227848101267,
+    "FNR": 0.0,
+    "recall": 1.0,
+    "precision": 0.8876404494382022,
+    "accuracy": 0.9367088607594937,
+    "f1_score": 0.9404761904761905,
+    "auroc": 0.9462025316455696,
+    "auprc": 0.9239766081871345
+  },
+  "continuous_scores_path": "anomaly_runs/sp_multiple_formal-B3-s2024_SPPC_th-0.915_p-99_seed2024/continuous_scores.npz",
+  "validation_scores_path": "anomaly_runs/sp_multiple_formal-B3-s2024_SPPC_th-0.915_p-99_seed2024/validation_scores.npz"
+}

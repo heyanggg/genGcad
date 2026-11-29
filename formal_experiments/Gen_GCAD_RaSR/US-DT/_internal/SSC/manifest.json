@@ -1,0 +1,81 @@
+{
+  "mode": "original SSC on full joint I+J; fixed calls and example upper budget",
+  "origin_quota": null,
+  "source_checkpoint_sha256": "ca3dc4c8a96d9b93ada39cc97f099016c6254e3cd6ec8e75a7f313c0500a2691",
+  "J_input": 3825,
+  "J_selected_for_prompts": 323,
+  "days": [
+    {
+      "day": 0,
+      "input": 826,
+      "all_retained": 257,
+      "prompt_budget": 53,
+      "actual_prompt_examples": 53,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 176,
+      "prompt_J": 39
+    },
+    {
+      "day": 1,
+      "input": 612,
+      "all_retained": 213,
+      "prompt_budget": 59,
+      "actual_prompt_examples": 59,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 155,
+      "prompt_J": 45
+    },
+    {
+      "day": 2,
+      "input": 874,
+      "all_retained": 211,
+      "prompt_budget": 69,
+      "actual_prompt_examples": 69,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 152,
+      "prompt_J": 43
+    },
+    {
+      "day": 3,
+      "input": 712,
+      "all_retained": 215,
+      "prompt_budget": 67,
+      "actual_prompt_examples": 67,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 156,
+      "prompt_J": 51
+    },
+    {
+      "day": 4,
+      "input": 757,
+      "all_retained": 198,
+      "prompt_budget": 63,
+      "actual_prompt_examples": 63,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 149,
+      "prompt_J": 46
+    },
+    {
+      "day": 5,
+      "input": 678,
+      "all_retained": 161,
+      "prompt_budget": 56,
+      "actual_prompt_examples": 56,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 120,
+      "prompt_J": 41
+    },
+    {
+      "day": 6,
+      "input": 730,
+      "all_retained": 230,
+      "prompt_budget": 83,
+      "actual_prompt_examples": 83,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 163,
+      "prompt_J": 58
+    }
+  ],
+  "actual_examples": 450,
+  "semantics": "memory-only optimization: no_grad and row-wise greedy cosine; no algorithm/threshold change"
+}

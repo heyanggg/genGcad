@@ -1,0 +1,798 @@
+{
+  "category": "5",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "192d45fb9b1396de4ef30f4eb5152823560a53e3f4d6bfc24ee6a1a7086bbf9f",
+  "actual_examples": 22,
+  "example_upper_budget": 22,
+  "origins": {
+    "I": 7,
+    "J": 15
+  },
+  "records": [
+    {
+      "id": "0:0",
+      "parent_group": "d4d3a4544c8baa813433ba82c1ab87d0cb03d7a76bddb47d18f57044ad6a32fa",
+      "parent_index": 0,
+      "tokens": [
+        204
+      ],
+      "row": [
+        5,
+        5,
+        30,
+        204
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "0:0:J0",
+      "parent_id": "0:0",
+      "parent_group": "d4d3a4544c8baa813433ba82c1ab87d0cb03d7a76bddb47d18f57044ad6a32fa",
+      "origin": "J",
+      "tokens": [
+        204,
+        139
+      ],
+      "row": [
+        5,
+        5,
+        30,
+        204,
+        5,
+        5,
+        21,
+        139
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 204,
+        "new_token": 139
+      }
+    },
+    {
+      "id": "0:0:J1",
+      "parent_id": "0:0",
+      "parent_group": "d4d3a4544c8baa813433ba82c1ab87d0cb03d7a76bddb47d18f57044ad6a32fa",
+      "origin": "J",
+      "tokens": [
+        166
+      ],
+      "row": [
+        5,
+        5,
+        24,
+        166
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 204,
+        "new_token": 166
+      }
+    },
+    {
+      "id": "3:1",
+      "parent_group": "91670c9f56dbcf5cf7e66afe52c1c449d515479d4d29aa4196708a58b4002dcf",
+      "parent_index": 3,
+      "tokens": [
+        100,
+        100,
+        100
+      ],
+      "row": [
+        5,
+        5,
+        18,
+        100,
+        6,
+        0,
+        18,
+        100,
+        6,
+        2,
+        18,
+        100
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "13:1:J0",
+      "parent_id": "13:1",
+      "parent_group": "cf7e291e536f9b6920ee352aec89413428b0e6861f67e9dcc5b17142f2497b38",
+      "origin": "J",
+      "tokens": [
+        208,
+        104
+      ],
+      "row": [
+        5,
+        2,
+        30,
+        208,
+        5,
+        2,
+        18,
+        104
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 208,
+        "new_token": 104
+      }
+    },
+    {
+      "id": "14:0",
+      "parent_group": "4dcf4527e998290c89586b69f858058c8b93e2196080fb49f132f5043ba5b533",
+      "parent_index": 14,
+      "tokens": [
+        80
+      ],
+      "row": [
+        5,
+        3,
+        13,
+        80
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "34:0:J0",
+      "parent_id": "34:0",
+      "parent_group": "7c43b56cc8c6d94791842e7c3dceaa1b3428873fefc1af06bfb0c7c3ba4bcfa2",
+      "origin": "J",
+      "tokens": [
+        75,
+        75,
+        20,
+        75,
+        75
+      ],
+      "row": [
+        5,
+        0,
+        13,
+        75,
+        5,
+        1,
+        13,
+        75,
+        5,
+        1,
+        1,
+        20,
+        5,
+        3,
+        13,
+        75,
+        5,
+        5,
+        13,
+        75
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 1,
+        "old_token": 75,
+        "new_token": 20
+      }
+    },
+    {
+      "id": "38:1:J1",
+      "parent_id": "38:1",
+      "parent_group": "f180529a8ee6d633328a70a1dcde31e91b443562865df9c7db7e113e3d71db74",
+      "origin": "J",
+      "tokens": [
+        59
+      ],
+      "row": [
+        5,
+        4,
+        9,
+        59
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 208,
+        "new_token": 59
+      }
+    },
+    {
+      "id": "50:0:J1",
+      "parent_id": "50:0",
+      "parent_group": "ebf36cad2891803312b66363400563cc631cf59a9a7666e499c76e0b134cb0a6",
+      "origin": "J",
+      "tokens": [
+        54
+      ],
+      "row": [
+        5,
+        2,
+        7,
+        54
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 208,
+        "new_token": 54
+      }
+    },
+    {
+      "id": "70:1",
+      "parent_group": "a2d5ac499b60ee2a2c2ae6507abfccce949cc69b8287d0ce0f2d063ddb48fce5",
+      "parent_index": 70,
+      "tokens": [
+        217
+      ],
+      "row": [
+        5,
+        1,
+        30,
+        217
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "81:0",
+      "parent_group": "72829e6c42ab6435e04e6830a3ca98acb25eb80602f4fe9a17de2754bdb5c6bb",
+      "parent_index": 81,
+      "tokens": [
+        70,
+        70
+      ],
+      "row": [
+        5,
+        4,
+        12,
+        70,
+        5,
+        4,
+        12,
+        70
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "102:1:J0",
+      "parent_id": "102:1",
+      "parent_group": "bc72233f35052c838fb5be657d544f7fb7b782347545e946d451e30da9683309",
+      "origin": "J",
+      "tokens": [
+        69,
+        15,
+        70
+      ],
+      "row": [
+        5,
+        3,
+        12,
+        69,
+        5,
+        3,
+        0,
+        15,
+        5,
+        4,
+        12,
+        70
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 69,
+        "new_token": 15
+      }
+    },
+    {
+      "id": "115:0:J0",
+      "parent_id": "115:0",
+      "parent_group": "2a9796de030baaf0f8133b2f025412af57f8ea3ba9d0a82e83af873704cf7439",
+      "origin": "J",
+      "tokens": [
+        80,
+        71
+      ],
+      "row": [
+        5,
+        2,
+        13,
+        80,
+        5,
+        2,
+        12,
+        71
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 80,
+        "new_token": 71
+      }
+    },
+    {
+      "id": "160:1:J0",
+      "parent_id": "160:1",
+      "parent_group": "60fcc9c0b9c2334c9784d1ec2502166ca660dc1a3af7f7e54e1f0c06dd75cfd6",
+      "origin": "J",
+      "tokens": [
+        120,
+        46
+      ],
+      "row": [
+        5,
+        1,
+        18,
+        120,
+        5,
+        1,
+        5,
+        46
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 120,
+        "new_token": 46
+      }
+    },
+    {
+      "id": "161:0",
+      "parent_group": "f19676393b0164b1493424a1b31574ae232204efbb6677b9faae9f3044047d12",
+      "parent_index": 161,
+      "tokens": [
+        67
+      ],
+      "row": [
+        5,
+        7,
+        11,
+        67
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "161:0:J0",
+      "parent_id": "161:0",
+      "parent_group": "f19676393b0164b1493424a1b31574ae232204efbb6677b9faae9f3044047d12",
+      "origin": "J",
+      "tokens": [
+        67,
+        119
+      ],
+      "row": [
+        5,
+        7,
+        11,
+        67,
+        5,
+        7,
+        18,
+        119
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 67,
+        "new_token": 119
+      }
+    },
+    {
+      "id": "161:3:J1",
+      "parent_id": "161:3",
+      "parent_group": "f19676393b0164b1493424a1b31574ae232204efbb6677b9faae9f3044047d12",
+      "origin": "J",
+      "tokens": [
+        61
+      ],
+      "row": [
+        5,
+        3,
+        9,
+        61
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 67,
+        "new_token": 61
+      }
+    },
+    {
+      "id": "161:5",
+      "parent_group": "f19676393b0164b1493424a1b31574ae232204efbb6677b9faae9f3044047d12",
+      "parent_index": 161,
+      "tokens": [
+        68
+      ],
+      "row": [
+        5,
+        3,
+        11,
+        68
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "167:0:J0",
+      "parent_id": "167:0",
+      "parent_group": "8c4dd3ce34435734f7e8962bfbe40fc286189533575f7ecf9853f923ab46dfd0",
+      "origin": "J",
+      "tokens": [
+        97,
+        87,
+        97,
+        45
+      ],
+      "row": [
+        5,
+        6,
+        16,
+        97,
+        5,
+        6,
+        16,
+        87,
+        5,
+        6,
+        16,
+        97,
+        5,
+        6,
+        5,
+        45
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 2,
+        "old_token": 97,
+        "new_token": 45
+      }
+    },
+    {
+      "id": "182:0:J1",
+      "parent_id": "182:0",
+      "parent_group": "cc7449c80096b19f681c0da6e75eb085fc7d35e8e98e4afe8b07f6e435d41308",
+      "origin": "J",
+      "tokens": [
+        69,
+        213,
+        69,
+        70,
+        70,
+        69
+      ],
+      "row": [
+        5,
+        2,
+        12,
+        69,
+        5,
+        2,
+        30,
+        213,
+        5,
+        3,
+        12,
+        69,
+        5,
+        3,
+        12,
+        70,
+        5,
+        4,
+        12,
+        70,
+        5,
+        4,
+        12,
+        69
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 1,
+        "old_token": 70,
+        "new_token": 213
+      }
+    },
+    {
+      "id": "188:2:J2",
+      "parent_id": "188:2",
+      "parent_group": "2fa49337186a0a65a68b38d51e7535305bcdb7f284498dec1221792e6fb28ee5",
+      "origin": "J",
+      "tokens": [
+        217
+      ],
+      "row": [
+        5,
+        0,
+        30,
+        217
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 0,
+        "old_token": 208,
+        "new_token": 217
+      }
+    },
+    {
+      "id": "195:3:J0",
+      "parent_id": "195:3",
+      "parent_group": "d4f4e01c33fa064af61f0259f889159d4d86240a8fe96fad11ff56942e6ec1f4",
+      "origin": "J",
+      "tokens": [
+        79,
+        56
+      ],
+      "row": [
+        5,
+        5,
+        13,
+        79,
+        5,
+        5,
+        8,
+        56
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 79,
+        "new_token": 56
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Saturday",
+      "(15~18)",
+      "Television",
+      "Television:audioMute unmute"
+    ],
+    [
+      "Saturday",
+      "(15~18)",
+      "Television",
+      "Television:audioMute unmute",
+      "Saturday",
+      "(15~18)",
+      "Projector",
+      "Projector:samsungvd.mediaInputSource setInputSource"
+    ],
+    [
+      "Saturday",
+      "(15~18)",
+      "RobotCleaner",
+      "RobotCleaner:setRobotCleanerMovement homing"
+    ],
+    [
+      "Saturday",
+      "(15~18)",
+      "Other",
+      "None:location",
+      "Sunday",
+      "(0~3)",
+      "Other",
+      "None:location",
+      "Sunday",
+      "(6~9)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Saturday",
+      "(6~9)",
+      "Television",
+      "Television:setChannel",
+      "Saturday",
+      "(6~9)",
+      "Other",
+      "Other:audioMute mute"
+    ],
+    [
+      "Saturday",
+      "(9~12)",
+      "Light",
+      "Light:switch on"
+    ],
+    [
+      "Saturday",
+      "(0~3)",
+      "Light",
+      "Light:setColor",
+      "Saturday",
+      "(3~6)",
+      "Light",
+      "Light:setColor",
+      "Saturday",
+      "(3~6)",
+      "AirPurifier",
+      "AirPurifier:switch off",
+      "Saturday",
+      "(9~12)",
+      "Light",
+      "Light:setColor",
+      "Saturday",
+      "(15~18)",
+      "Light",
+      "Light:setColor"
+    ],
+    [
+      "Saturday",
+      "(12~15)",
+      "Dryer",
+      "Dryer:notification"
+    ],
+    [
+      "Saturday",
+      "(6~9)",
+      "CurbPowerMeter",
+      "CurbPowerMeter:energyMeter resetEnergyMeter"
+    ],
+    [
+      "Saturday",
+      "(3~6)",
+      "Television",
+      "Television:volumeDown"
+    ],
+    [
+      "Saturday",
+      "(12~15)",
+      "GarageDoor",
+      "GarageDoor:doorControl open",
+      "Saturday",
+      "(12~15)",
+      "GarageDoor",
+      "GarageDoor:doorControl open"
+    ],
+    [
+      "Saturday",
+      "(9~12)",
+      "GarageDoor",
+      "GarageDoor:doorControl close",
+      "Saturday",
+      "(9~12)",
+      "AirConditioner",
+      "AirConditioner:temperatureUp",
+      "Saturday",
+      "(12~15)",
+      "GarageDoor",
+      "GarageDoor:doorControl open"
+    ],
+    [
+      "Saturday",
+      "(6~9)",
+      "Light",
+      "Light:switch on",
+      "Saturday",
+      "(6~9)",
+      "GarageDoor",
+      "GarageDoor:refresh refresh"
+    ],
+    [
+      "Saturday",
+      "(3~6)",
+      "Other",
+      "Other:switch on",
+      "Saturday",
+      "(3~6)",
+      "Computer",
+      "Computer:switch off"
+    ],
+    [
+      "Saturday",
+      "(21~24)",
+      "Fan",
+      "Fan:switch off"
+    ],
+    [
+      "Saturday",
+      "(21~24)",
+      "Fan",
+      "Fan:switch off",
+      "Saturday",
+      "(21~24)",
+      "Other",
+      "Other:switch off"
+    ],
+    [
+      "Saturday",
+      "(9~12)",
+      "Dryer",
+      "Dryer:setVolume"
+    ],
+    [
+      "Saturday",
+      "(9~12)",
+      "Fan",
+      "Fan:switch on"
+    ],
+    [
+      "Saturday",
+      "(18~21)",
+      "NetworkAudio",
+      "NetworkAudio:switch off",
+      "Saturday",
+      "(18~21)",
+      "NetworkAudio",
+      "NetworkAudio:audioVolume setVolume",
+      "Saturday",
+      "(18~21)",
+      "NetworkAudio",
+      "NetworkAudio:switch off",
+      "Saturday",
+      "(18~21)",
+      "Computer",
+      "Computer:refresh refresh"
+    ],
+    [
+      "Saturday",
+      "(6~9)",
+      "GarageDoor",
+      "GarageDoor:doorControl close",
+      "Saturday",
+      "(6~9)",
+      "Television",
+      "Television:switch off",
+      "Saturday",
+      "(9~12)",
+      "GarageDoor",
+      "GarageDoor:doorControl close",
+      "Saturday",
+      "(9~12)",
+      "GarageDoor",
+      "GarageDoor:doorControl open",
+      "Saturday",
+      "(12~15)",
+      "GarageDoor",
+      "GarageDoor:doorControl open",
+      "Saturday",
+      "(12~15)",
+      "GarageDoor",
+      "GarageDoor:doorControl close"
+    ],
+    [
+      "Saturday",
+      "(0~3)",
+      "Television",
+      "Television:volumeDown"
+    ],
+    [
+      "Saturday",
+      "(15~18)",
+      "Light",
+      "Light:switch off",
+      "Saturday",
+      "(15~18)",
+      "Dishwasher",
+      "Dishwasher:start"
+    ]
+  ],
+  "prompt_sha256": "65db742d89c5821240e1984f4bcc007f46d1b203b4120fdcc541e3cbe15d8bcf"
+}

@@ -1,0 +1,81 @@
+{
+  "mode": "original SSC on full joint I+J; fixed calls and example upper budget",
+  "origin_quota": null,
+  "source_checkpoint_sha256": "aef5dca85758108e6ea16f94be38d9dd3f94535e1618611aef4dec034570b295",
+  "J_input": 3045,
+  "J_selected_for_prompts": 195,
+  "days": [
+    {
+      "day": 0,
+      "input": 674,
+      "all_retained": 136,
+      "prompt_budget": 32,
+      "actual_prompt_examples": 32,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 100,
+      "prompt_J": 20
+    },
+    {
+      "day": 1,
+      "input": 698,
+      "all_retained": 193,
+      "prompt_budget": 51,
+      "actual_prompt_examples": 51,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 151,
+      "prompt_J": 37
+    },
+    {
+      "day": 2,
+      "input": 613,
+      "all_retained": 123,
+      "prompt_budget": 33,
+      "actual_prompt_examples": 33,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 92,
+      "prompt_J": 24
+    },
+    {
+      "day": 3,
+      "input": 588,
+      "all_retained": 125,
+      "prompt_budget": 44,
+      "actual_prompt_examples": 44,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 96,
+      "prompt_J": 32
+    },
+    {
+      "day": 4,
+      "input": 560,
+      "all_retained": 127,
+      "prompt_budget": 40,
+      "actual_prompt_examples": 40,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 102,
+      "prompt_J": 29
+    },
+    {
+      "day": 5,
+      "input": 759,
+      "all_retained": 157,
+      "prompt_budget": 44,
+      "actual_prompt_examples": 44,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 119,
+      "prompt_J": 32
+    },
+    {
+      "day": 6,
+      "input": 480,
+      "all_retained": 73,
+      "prompt_budget": 29,
+      "actual_prompt_examples": 29,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 52,
+      "prompt_J": 21
+    }
+  ],
+  "actual_examples": 273,
+  "semantics": "memory-only optimization: no_grad and row-wise greedy cosine; no algorithm/threshold change"
+}

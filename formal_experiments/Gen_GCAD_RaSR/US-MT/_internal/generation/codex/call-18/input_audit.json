@@ -1,0 +1,44 @@
+{
+  "category": "4_4",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "a83f7dca30df6d994e91e9ea59a850f5286d7e62ee03fb18282166fe483b12c8",
+  "actual_examples": 1,
+  "example_upper_budget": 1,
+  "origins": {
+    "J": 1
+  },
+  "records": [
+    {
+      "id": "1068:0:J1",
+      "parent_id": "1068:0",
+      "parent_group": "9f9661cccb1a914511f9ff23e9ac688d3f305c9b253eca62667a9a1c4aa25992",
+      "origin": "J",
+      "tokens": [
+        70
+      ],
+      "row": [
+        4,
+        2,
+        8,
+        70
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 245,
+        "new_token": 70
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Friday",
+      "(6~9)",
+      "Dryer",
+      "Dryer:switch on"
+    ]
+  ],
+  "prompt_sha256": "454c8d12725290a449076f74e8649b4baa80a5354db6aa07f8bae1d91cd3fc96"
+}

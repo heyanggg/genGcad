@@ -1,0 +1,123 @@
+{
+  "authority": "Explicit human message: 恢复任务; manual review of three quota-only failures",
+  "completed_slots_reused": {
+    "call-00": "3a9a6a5d4fac63fa58b403e4aaf37c5b48f28465ae9851c83437cb9f7e6ce783",
+    "call-01": "ed1d431a905025e23118213b8314ecede3493c2a021e2d2031fcc4edc5abf96f",
+    "call-02": "968314953f229beeb191ea8a2221c97b9bc5d3d2cd5dd8c316b740b733eda844"
+  },
+  "reviewed_failed_slots": [
+    "call-03",
+    "call-04",
+    "call-05"
+  ],
+  "unstarted_slots": [
+    "call-06",
+    "call-07",
+    "call-08",
+    "call-09",
+    "call-10",
+    "call-11",
+    "call-12",
+    "call-13",
+    "call-14",
+    "call-15",
+    "call-16",
+    "call-17",
+    "call-18",
+    "call-19",
+    "call-20",
+    "call-21",
+    "call-22",
+    "call-23",
+    "call-24",
+    "call-25"
+  ],
+  "max_new_attempts": 23,
+  "total_unique_slots": 26,
+  "prior_failed_attempts": 3,
+  "expected_total_attempts_if_completed": 29,
+  "automatic_retries": false,
+  "prompts_model_and_algorithms_changed": false,
+  "preserved_files": [
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\exit.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\prior-failed-attempt-before-explicit-resume-20261125\\exit.json",
+      "sha256": "c9b27d0b2e6bc8ff63dc1d8604e52b4e08defd9b590eb5408ae6cda6324331b5"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\stderr.txt",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\prior-failed-attempt-before-explicit-resume-20261125\\stderr.txt",
+      "sha256": "2e13c2fdd6a5d2d4a918f9a1f257531e07e6c8a34b0a92d0c0142e636ea67e9b"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\stdout.txt",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\prior-failed-attempt-before-explicit-resume-20261125\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\worker-claim.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\prior-failed-attempt-before-explicit-resume-20261125\\worker-claim.json",
+      "sha256": "bbf3229391463064411a0c9b9a5dafc0a1f340edfffe66ec89e6a31c5a57ae03"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\worker-error.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-03\\prior-failed-attempt-before-explicit-resume-20261125\\worker-error.json",
+      "sha256": "450769190ceb9c6d2b06509fb0d170e4f5a5ec7129216ff056325e6bb56bb5d6"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\exit.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\prior-failed-attempt-before-explicit-resume-20261125\\exit.json",
+      "sha256": "c9b27d0b2e6bc8ff63dc1d8604e52b4e08defd9b590eb5408ae6cda6324331b5"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\stderr.txt",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\prior-failed-attempt-before-explicit-resume-20261125\\stderr.txt",
+      "sha256": "c3076ae146bf7412e411da43068347823157fa91d62a8c108a94d675d6c99345"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\stdout.txt",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\prior-failed-attempt-before-explicit-resume-20261125\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\worker-claim.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\prior-failed-attempt-before-explicit-resume-20261125\\worker-claim.json",
+      "sha256": "979d4687a30444e481e32bb45aab4c4ffc1362d7550f178e850475e171824aff"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\worker-error.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-04\\prior-failed-attempt-before-explicit-resume-20261125\\worker-error.json",
+      "sha256": "28b92a082009e2fce597198565ded23e929c75707200f6260e5e57326eb3439d"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\exit.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\prior-failed-attempt-before-explicit-resume-20261125\\exit.json",
+      "sha256": "c9b27d0b2e6bc8ff63dc1d8604e52b4e08defd9b590eb5408ae6cda6324331b5"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\stderr.txt",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\prior-failed-attempt-before-explicit-resume-20261125\\stderr.txt",
+      "sha256": "481245a148d17e5380a7abe82ba78f82565638027af6ecb8b449250f09154892"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\stdout.txt",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\prior-failed-attempt-before-explicit-resume-20261125\\stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\worker-claim.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\prior-failed-attempt-before-explicit-resume-20261125\\worker-claim.json",
+      "sha256": "3f2e38a1fe5346dd77dcf0ee10449c540cd17034cb685cb924c7cf93688b2bd3"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\worker-error.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\codex\\call-05\\prior-failed-attempt-before-explicit-resume-20261125\\worker-error.json",
+      "sha256": "cb1e7be62a93f4602ee73f62a6a9a1dd35d7b978f87e9199f285e59bd8885e37"
+    },
+    {
+      "old": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\generation-halt.json",
+      "saved": "rasr_research\\runs\\formal-us-mt-20261125\\us\\seed-2024\\B3\\prior-generation-halt-before-explicit-resume-20261125.json",
+      "sha256": "c7d8c6965d4db1ac8169d839fefd6e496edf5c9ebe10d515f077811406c02ace"
+    }
+  ]
+}

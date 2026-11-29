@@ -1,0 +1,286 @@
+{
+  "category": "2",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "b27b0921a63db4fa9c0fd7db6a5dff06f928e53e7b312f5c86fadd3fd3ebdbe2",
+  "actual_examples": 8,
+  "example_upper_budget": 8,
+  "origins": {
+    "I": 6,
+    "J": 2
+  },
+  "records": [
+    {
+      "id": "9:1",
+      "parent_group": "73727fcb40d2056f8bf3f3205b491600511c2fad0b9e7969894b6696297ac6af",
+      "parent_index": 9,
+      "tokens": [
+        96
+      ],
+      "row": [
+        2,
+        4,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "10:1",
+      "parent_group": "9ae40a2674c87564dc9152573fd34e6d26de0236adcd486b4d1c29a6495c9024",
+      "parent_index": 10,
+      "tokens": [
+        205
+      ],
+      "row": [
+        2,
+        3,
+        29,
+        205
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "10:1:J1",
+      "parent_id": "10:1",
+      "parent_group": "9ae40a2674c87564dc9152573fd34e6d26de0236adcd486b4d1c29a6495c9024",
+      "origin": "J",
+      "tokens": [
+        59
+      ],
+      "row": [
+        2,
+        3,
+        10,
+        59
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 205,
+        "new_token": 59
+      }
+    },
+    {
+      "id": "29:0",
+      "parent_group": "37b7d1d67187750e010c765c88748cf00c2678456f1b21629bc635dcb6998d55",
+      "parent_index": 29,
+      "tokens": [
+        205
+      ],
+      "row": [
+        2,
+        2,
+        29,
+        205
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "29:0:J1",
+      "parent_id": "29:0",
+      "parent_group": "37b7d1d67187750e010c765c88748cf00c2678456f1b21629bc635dcb6998d55",
+      "origin": "J",
+      "tokens": [
+        168
+      ],
+      "row": [
+        2,
+        2,
+        26,
+        168
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 205,
+        "new_token": 168
+      }
+    },
+    {
+      "id": "33:0",
+      "parent_group": "918543a2f6abaf42f6fdc793f3dcd5e6a6f5a51c927a17ac60c486bd027e2dd3",
+      "parent_index": 33,
+      "tokens": [
+        28,
+        27,
+        155,
+        155,
+        156,
+        156
+      ],
+      "row": [
+        2,
+        5,
+        2,
+        28,
+        2,
+        5,
+        2,
+        27,
+        2,
+        5,
+        24,
+        155,
+        2,
+        5,
+        24,
+        155,
+        2,
+        5,
+        24,
+        156,
+        2,
+        5,
+        24,
+        156
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "38:1",
+      "parent_group": "2b9669d6bebabe996e517864b073929b597dd2051d8f2c7afd08e59e7f99f24d",
+      "parent_index": 38,
+      "tokens": [
+        96
+      ],
+      "row": [
+        2,
+        5,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "69:0",
+      "parent_group": "472d6f6926a2b1cfbc3929114d2b5e749c004645cf01332e8bc3927c100ef6c4",
+      "parent_index": 69,
+      "tokens": [
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "row": [
+        2,
+        2,
+        18,
+        96,
+        2,
+        2,
+        18,
+        96,
+        2,
+        2,
+        18,
+        96,
+        2,
+        5,
+        18,
+        96,
+        2,
+        5,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    }
+  ],
+  "text_examples": [
+    [
+      "Wednesday",
+      "(12~15)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Wednesday",
+      "(9~12)",
+      "Television",
+      "Television:volumeDown"
+    ],
+    [
+      "Wednesday",
+      "(9~12)",
+      "Elevator",
+      "Elevator:elevatorCall call"
+    ],
+    [
+      "Wednesday",
+      "(6~9)",
+      "Television",
+      "Television:volumeDown"
+    ],
+    [
+      "Wednesday",
+      "(6~9)",
+      "SmartLock",
+      "SmartLock:alarm both"
+    ],
+    [
+      "Wednesday",
+      "(15~18)",
+      "Blind",
+      "Blind:windowShade open",
+      "Wednesday",
+      "(15~18)",
+      "Blind",
+      "Blind:windowShade close",
+      "Wednesday",
+      "(15~18)",
+      "RobotCleaner",
+      "RobotCleaner:setRobotCleanerMovement charging",
+      "Wednesday",
+      "(15~18)",
+      "RobotCleaner",
+      "RobotCleaner:setRobotCleanerMovement charging",
+      "Wednesday",
+      "(15~18)",
+      "RobotCleaner",
+      "RobotCleaner:setRobotCleanerMovement cleaning",
+      "Wednesday",
+      "(15~18)",
+      "RobotCleaner",
+      "RobotCleaner:setRobotCleanerMovement cleaning"
+    ],
+    [
+      "Wednesday",
+      "(15~18)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Wednesday",
+      "(6~9)",
+      "Other",
+      "None:location",
+      "Wednesday",
+      "(6~9)",
+      "Other",
+      "None:location",
+      "Wednesday",
+      "(6~9)",
+      "Other",
+      "None:location",
+      "Wednesday",
+      "(15~18)",
+      "Other",
+      "None:location",
+      "Wednesday",
+      "(15~18)",
+      "Other",
+      "None:location"
+    ]
+  ],
+  "prompt_sha256": "cc72fd16e9dc9613fc86fb0dcb21830439b996f2b2ce617811690e18ca5748f3"
+}

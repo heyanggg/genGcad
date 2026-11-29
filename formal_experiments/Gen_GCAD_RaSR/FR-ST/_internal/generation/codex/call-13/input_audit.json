@@ -1,0 +1,177 @@
+{
+  "category": "5_1",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "4316a24df429728b545fced20e5c61a7dedd1546a2d308112693a4280264a436",
+  "actual_examples": 4,
+  "example_upper_budget": 4,
+  "origins": {
+    "J": 3,
+    "I": 1
+  },
+  "records": [
+    {
+      "id": "140:0:J0",
+      "parent_id": "140:0",
+      "parent_group": "e8be5624a72ace95f362ab3fffdb11fa1df482814117a97cbc5c858795e023aa",
+      "origin": "J",
+      "tokens": [
+        196,
+        120,
+        196
+      ],
+      "row": [
+        5,
+        6,
+        29,
+        196,
+        5,
+        6,
+        18,
+        120,
+        6,
+        1,
+        29,
+        196
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 196,
+        "new_token": 120
+      }
+    },
+    {
+      "id": "140:0:J1",
+      "parent_id": "140:0",
+      "parent_group": "e8be5624a72ace95f362ab3fffdb11fa1df482814117a97cbc5c858795e023aa",
+      "origin": "J",
+      "tokens": [
+        32,
+        196
+      ],
+      "row": [
+        5,
+        6,
+        3,
+        32,
+        6,
+        1,
+        29,
+        196
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 196,
+        "new_token": 32
+      }
+    },
+    {
+      "id": "141:3",
+      "parent_group": "7c758397301e2b1a32dd91baab081a1a6a3e42083f879258df96f2743cad0f65",
+      "parent_index": 141,
+      "tokens": [
+        96,
+        96,
+        96,
+        96
+      ],
+      "row": [
+        5,
+        6,
+        18,
+        96,
+        5,
+        7,
+        18,
+        96,
+        6,
+        1,
+        18,
+        96,
+        6,
+        3,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "145:2:J1",
+      "parent_id": "145:2",
+      "parent_group": "cdfd447a3b6fd18dcfa3b358a4837bc0e02ed359cdddf947348bb1ec2facbe99",
+      "origin": "J",
+      "tokens": [
+        164
+      ],
+      "row": [
+        5,
+        2,
+        24,
+        164
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 205,
+        "new_token": 164
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Saturday",
+      "(18~21)",
+      "Television",
+      "Television:setChannel",
+      "Saturday",
+      "(18~21)",
+      "Other",
+      "Other:windowShade open",
+      "Sunday",
+      "(3~6)",
+      "Television",
+      "Television:setChannel"
+    ],
+    [
+      "Saturday",
+      "(18~21)",
+      "Camera",
+      "Camera:cameraPreset execute",
+      "Sunday",
+      "(3~6)",
+      "Television",
+      "Television:setChannel"
+    ],
+    [
+      "Saturday",
+      "(18~21)",
+      "Other",
+      "None:location",
+      "Saturday",
+      "(21~24)",
+      "Other",
+      "None:location",
+      "Sunday",
+      "(3~6)",
+      "Other",
+      "None:location",
+      "Sunday",
+      "(9~12)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Saturday",
+      "(6~9)",
+      "RobotCleaner",
+      "RobotCleaner:setting"
+    ]
+  ],
+  "prompt_sha256": "1aa00b87efc1fce311fe3497b55a55fae8648f33576556113d214e6d21717ce7"
+}

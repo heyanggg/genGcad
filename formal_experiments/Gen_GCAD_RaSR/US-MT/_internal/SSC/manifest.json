@@ -1,0 +1,81 @@
+{
+  "mode": "original SSC on full joint I+J; fixed calls and example upper budget",
+  "origin_quota": null,
+  "source_checkpoint_sha256": "cdd99d4480c64673233d3801df72b29dad2a12b25577edf498ddfdb9d919a4ae",
+  "J_input": 66831,
+  "J_selected_for_prompts": 505,
+  "days": [
+    {
+      "day": 0,
+      "input": 12203,
+      "all_retained": 254,
+      "prompt_budget": 95,
+      "actual_prompt_examples": 95,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 187,
+      "prompt_J": 68
+    },
+    {
+      "day": 1,
+      "input": 12337,
+      "all_retained": 393,
+      "prompt_budget": 113,
+      "actual_prompt_examples": 113,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 306,
+      "prompt_J": 89
+    },
+    {
+      "day": 2,
+      "input": 13622,
+      "all_retained": 301,
+      "prompt_budget": 90,
+      "actual_prompt_examples": 90,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 212,
+      "prompt_J": 68
+    },
+    {
+      "day": 3,
+      "input": 13252,
+      "all_retained": 303,
+      "prompt_budget": 72,
+      "actual_prompt_examples": 72,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 220,
+      "prompt_J": 54
+    },
+    {
+      "day": 4,
+      "input": 13105,
+      "all_retained": 384,
+      "prompt_budget": 121,
+      "actual_prompt_examples": 121,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 285,
+      "prompt_J": 86
+    },
+    {
+      "day": 5,
+      "input": 12743,
+      "all_retained": 308,
+      "prompt_budget": 90,
+      "actual_prompt_examples": 90,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 233,
+      "prompt_J": 67
+    },
+    {
+      "day": 6,
+      "input": 12606,
+      "all_retained": 261,
+      "prompt_budget": 108,
+      "actual_prompt_examples": 108,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 182,
+      "prompt_J": 73
+    }
+  ],
+  "actual_examples": 689,
+  "semantics": "memory-only optimization: no_grad and row-wise greedy cosine; no algorithm/threshold change"
+}

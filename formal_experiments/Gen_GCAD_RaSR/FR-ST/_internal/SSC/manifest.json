@@ -1,0 +1,81 @@
+{
+  "mode": "original SSC on full joint I+J; fixed calls and example upper budget",
+  "origin_quota": null,
+  "source_checkpoint_sha256": "0a99c84337b1f77f9e703fd2299f31b5016536e06285b5db940c5aa7eba79d2c",
+  "J_input": 2417,
+  "J_selected_for_prompts": 209,
+  "days": [
+    {
+      "day": 0,
+      "input": 489,
+      "all_retained": 98,
+      "prompt_budget": 42,
+      "actual_prompt_examples": 42,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 61,
+      "prompt_J": 25
+    },
+    {
+      "day": 1,
+      "input": 765,
+      "all_retained": 117,
+      "prompt_budget": 57,
+      "actual_prompt_examples": 57,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 75,
+      "prompt_J": 34
+    },
+    {
+      "day": 2,
+      "input": 636,
+      "all_retained": 99,
+      "prompt_budget": 51,
+      "actual_prompt_examples": 51,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 69,
+      "prompt_J": 34
+    },
+    {
+      "day": 3,
+      "input": 679,
+      "all_retained": 133,
+      "prompt_budget": 64,
+      "actual_prompt_examples": 64,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 78,
+      "prompt_J": 33
+    },
+    {
+      "day": 4,
+      "input": 782,
+      "all_retained": 185,
+      "prompt_budget": 64,
+      "actual_prompt_examples": 64,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 124,
+      "prompt_J": 41
+    },
+    {
+      "day": 5,
+      "input": 395,
+      "all_retained": 78,
+      "prompt_budget": 34,
+      "actual_prompt_examples": 34,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 41,
+      "prompt_J": 17
+    },
+    {
+      "day": 6,
+      "input": 399,
+      "all_retained": 109,
+      "prompt_budget": 46,
+      "actual_prompt_examples": 46,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 65,
+      "prompt_J": 25
+    }
+  ],
+  "actual_examples": 358,
+  "semantics": "memory-only optimization: no_grad and row-wise greedy cosine; no algorithm/threshold change"
+}

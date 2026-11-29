@@ -1,0 +1,20 @@
+{
+  "id": "SP-DT-Gen_GCAD",
+  "scenario": "SP-DT",
+  "method": "Gen+GCAD",
+  "status": "正式实验组",
+  "metrics": {
+    "f1_score": 0.9844200807847664,
+    "precision": 0.9693181818181819,
+    "recall": 1.0,
+    "FPR": 0.031652989449003514,
+    "FNR": 0.0,
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "accuracy": 0.9841735052754983,
+    "TP": 1706,
+    "TN": 1652,
+    "FP": 54,
+    "FN": 0
+  }
+}

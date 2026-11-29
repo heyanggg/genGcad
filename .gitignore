@@ -1,0 +1,24 @@
+# Local-only archived exploration data, models and private review materials.
+/legacy_code/explorations/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/SmartGen/IoT_data/
+/SmartGen/IoT_model/
+/SmartGen/artifacts/
+/SmartGen/runs/
+/SmartGen/filter_data/
+/SmartGen/check_model/
+/SmartGen/anomaly_runs/
+/experiment_archive/
+/rasr_research/runs/
+/rasr_research/backups/
+/formal_experiments/**/data/
+/formal_experiments/**/models/
+/formal_experiments/datasets/
+/formal_experiments/_internal/publication-index*
+/other_experiments/runs/
+/other_experiments/_internal/
+/publication/
+/runs/
+/migration_check/

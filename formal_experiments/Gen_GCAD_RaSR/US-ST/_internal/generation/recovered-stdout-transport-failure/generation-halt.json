@@ -1,0 +1,6 @@
+{
+  "failed_call": "rasr_research\\runs\\formal-20261124\\us\\seed-2024\\B3\\codex\\call-00",
+  "type": "TypeError",
+  "error": "data must be str, not NoneType",
+  "resume_requires_explicit_review": true
+}

@@ -1,0 +1,51 @@
+{
+  "scenario": "FR-DT",
+  "method": "Gen+GCAD+RaSR",
+  "metrics": {
+    "f1_score": 0.9916666666666667,
+    "precision": 0.9834710743801653,
+    "recall": 1.0,
+    "FPR": 0.01680672268907563,
+    "FNR": 0.0,
+    "auroc": 1.0,
+    "auprc": 0.9999999999999999,
+    "TP": 952,
+    "TN": 936,
+    "FP": 16,
+    "FN": 0,
+    "accuracy": 0.9915966386554622
+  },
+  "config": {
+    "dataset": "fr",
+    "source_environment": "daytime",
+    "target_environment": "night",
+    "method": "Gen+GCAD+RaSR",
+    "compression_threshold": 0.92,
+    "generator_model": "gpt-5.6-sol",
+    "detector": {
+      "epochs": 5,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "score": "mean",
+      "percentile": 97.5,
+      "seed": 2024,
+      "input_feature": "hour"
+    },
+    "data_directory": "data",
+    "model_directory": "models",
+    "augmentation": {
+      "relations": [
+        "C",
+        "T",
+        "S"
+      ],
+      "window": 2,
+      "temporal_decay": 0.8,
+      "semantic_attempts": 2,
+      "statistical_attempts": 2
+    }
+  },
+  "data_and_model_inventory": "files.json",
+  "original_record_preserved_locally": true
+}

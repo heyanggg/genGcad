@@ -1,0 +1,129 @@
+{
+  "category": "6",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "317f39fb8a7ab00b851737544edffba00f52b65586275acd0ea5f036298236c0",
+  "actual_examples": 4,
+  "example_upper_budget": 4,
+  "origins": {
+    "I": 3,
+    "J": 1
+  },
+  "records": [
+    {
+      "id": "9:3",
+      "parent_group": "73727fcb40d2056f8bf3f3205b491600511c2fad0b9e7969894b6696297ac6af",
+      "parent_index": 9,
+      "tokens": [
+        96,
+        96,
+        96
+      ],
+      "row": [
+        6,
+        2,
+        18,
+        96,
+        6,
+        3,
+        18,
+        96,
+        6,
+        4,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "34:0",
+      "parent_group": "caa0ab7cb0045e3c23278d4e4acb00c55f8eb48350e91b4eaaf054db69d67107",
+      "parent_index": 34,
+      "tokens": [
+        205
+      ],
+      "row": [
+        6,
+        5,
+        29,
+        205
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "61:4",
+      "parent_group": "ca14862dc318b7738818491fee09ccd9b18c7ee38fb05fed918beff48d9a6842",
+      "parent_index": 61,
+      "tokens": [
+        96
+      ],
+      "row": [
+        6,
+        2,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "66:0:J1",
+      "parent_id": "66:0",
+      "parent_group": "caa0ab7cb0045e3c23278d4e4acb00c55f8eb48350e91b4eaaf054db69d67107",
+      "origin": "J",
+      "tokens": [
+        206
+      ],
+      "row": [
+        6,
+        5,
+        30,
+        206
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 205,
+        "new_token": 206
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Sunday",
+      "(6~9)",
+      "Other",
+      "None:location",
+      "Sunday",
+      "(9~12)",
+      "Other",
+      "None:location",
+      "Sunday",
+      "(12~15)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Sunday",
+      "(15~18)",
+      "Television",
+      "Television:volumeDown"
+    ],
+    [
+      "Sunday",
+      "(6~9)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Sunday",
+      "(15~18)",
+      "Heater",
+      "Heater:notification"
+    ]
+  ],
+  "prompt_sha256": "0a2d1a37cd4c33ff1a16fe687610791a3850c40773b71f1b4e00c551fe587a32"
+}

@@ -1,0 +1,13 @@
+{
+  "returncode": null,
+  "recovered_from_saved_stdout": true,
+  "original_cli_returncode_unavailable": true,
+  "stdout_sha256": "cc76fb217b5f80e36ad76c7905dfd47b2e7c4a862968c38e874da31918d29873",
+  "prompt_sha256": "a39736b53c53a9705d308abdeb495e0addc1df29979edfac3c2767fb25e43628",
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "none",
+  "parsed_sequences": 12,
+  "new_model_calls": 0,
+  "cause": "Windows GBK stderr decoding error followed by audit NoneType write error",
+  "missing_stderr_not_reconstructed": true
+}

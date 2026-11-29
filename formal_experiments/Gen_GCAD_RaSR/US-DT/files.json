@@ -1,0 +1,250 @@
+{
+  "scenario": "US-DT",
+  "method": "Gen+GCAD+RaSR",
+  "files": [
+    {
+      "path": "data/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/train.pkl",
+      "bytes": 3298
+    },
+    {
+      "path": "data/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/validation.pkl",
+      "bytes": 904
+    },
+    {
+      "path": "data/generation/runtime/attack/us/labeled_us_night_attack_time.pkl",
+      "bytes": 94736
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 4427
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter.pkl",
+      "bytes": 3644
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_0.pkl",
+      "bytes": 68
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_1.pkl",
+      "bytes": 75
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_10.pkl",
+      "bytes": 75
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_11.pkl",
+      "bytes": 67
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_12.pkl",
+      "bytes": 67
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_2.pkl",
+      "bytes": 83
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_3.pkl",
+      "bytes": 76
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_4.pkl",
+      "bytes": 75
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_5.pkl",
+      "bytes": 84
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_6.pkl",
+      "bytes": 83
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_7.pkl",
+      "bytes": 83
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_8.pkl",
+      "bytes": 67
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_9.pkl",
+      "bytes": 75
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_trn.pkl",
+      "bytes": 2884
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_true.pkl",
+      "bytes": 4186
+    },
+    {
+      "path": "data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_vld.pkl",
+      "bytes": 776
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/split_test.pkl",
+      "bytes": 80804
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_0_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1908
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_0_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1780
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_0_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1693
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_0_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1577
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_1_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1973
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_1_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1845
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_1_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1792
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_1_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1672
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1734
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1622
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1884
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1764
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_2_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1755
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_2_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1647
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1745
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1633
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1889
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1773
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_2_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1910
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_2_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1782
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1668
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1552
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 2039
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1907
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_2_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1579
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_2_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1475
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_5_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1901
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_5_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1781
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_5_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1914
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_5_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1790
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1816
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1704
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1863
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1743
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_2_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "bytes": 1761
+    },
+    {
+      "path": "data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_2_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "bytes": 1645
+    },
+    {
+      "path": "models/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/detector.pth",
+      "bytes": 59977372
+    },
+    {
+      "path": "models/generation/runtime/check_model/best_us_formal-B3-s2024_SPPC.pth",
+      "bytes": 59978840
+    },
+    {
+      "path": "models/ssc/model.pth",
+      "bytes": 23727326
+    }
+  ]
+}

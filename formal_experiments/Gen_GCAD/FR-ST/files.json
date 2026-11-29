@@ -1,0 +1,538 @@
+{
+  "scenario": "FR-ST",
+  "method": "Gen+GCAD",
+  "files": [
+    {
+      "path": "data/artifacts/anomaly_detection/train.pkl",
+      "bytes": 7788
+    },
+    {
+      "path": "data/artifacts/anomaly_detection/validation.pkl",
+      "bytes": 2056
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_0_0.pkl",
+      "bytes": 5325
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_0_1.pkl",
+      "bytes": 4751
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_1_0.pkl",
+      "bytes": 5549
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_1_1.pkl",
+      "bytes": 6744
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_2_0.pkl",
+      "bytes": 3215
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_2_1.pkl",
+      "bytes": 5202
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_3_0.pkl",
+      "bytes": 4859
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_3_1.pkl",
+      "bytes": 4148
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_3_2.pkl",
+      "bytes": 2466
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_4_0.pkl",
+      "bytes": 5034
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_4_1.pkl",
+      "bytes": 4759
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_4_2.pkl",
+      "bytes": 2540
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_5_0.pkl",
+      "bytes": 4487
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_5_1.pkl",
+      "bytes": 2093
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_6_0.pkl",
+      "bytes": 3868
+    },
+    {
+      "path": "data/artifacts/generation/parsed_categories/category_6_1.pkl",
+      "bytes": 4328
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_0_0.pkl",
+      "bytes": 5669
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_0_1.pkl",
+      "bytes": 5079
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_1_0.pkl",
+      "bytes": 5913
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_1_1.pkl",
+      "bytes": 7154
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_2_0.pkl",
+      "bytes": 3423
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_2_1.pkl",
+      "bytes": 5518
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_3_0.pkl",
+      "bytes": 5171
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_3_1.pkl",
+      "bytes": 4424
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_3_2.pkl",
+      "bytes": 2634
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_4_0.pkl",
+      "bytes": 5364
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_4_1.pkl",
+      "bytes": 5079
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_4_2.pkl",
+      "bytes": 2724
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_5_0.pkl",
+      "bytes": 4775
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_5_1.pkl",
+      "bytes": 2241
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_6_0.pkl",
+      "bytes": 4124
+    },
+    {
+      "path": "data/artifacts/generation/raw_categories/category_6_1.pkl",
+      "bytes": 4608
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_0.pkl",
+      "bytes": 3168
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_1.pkl",
+      "bytes": 5428
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_2.pkl",
+      "bytes": 4940
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_3.pkl",
+      "bytes": 5136
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_4.pkl",
+      "bytes": 5492
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_5.pkl",
+      "bytes": 3364
+    },
+    {
+      "path": "data/artifacts/source_snapshot/day_groups/trn_day_6.pkl",
+      "bytes": 2832
+    },
+    {
+      "path": "data/artifacts/source_snapshot/rs_trn.pkl",
+      "bytes": 21432
+    },
+    {
+      "path": "data/artifacts/source_snapshot/rs_vld.pkl",
+      "bytes": 5428
+    },
+    {
+      "path": "data/artifacts/source_snapshot/split_trn.pkl",
+      "bytes": 30266
+    },
+    {
+      "path": "data/artifacts/source_snapshot/split_vld.pkl",
+      "bytes": 7060
+    },
+    {
+      "path": "data/artifacts/source_snapshot/trn.pkl",
+      "bytes": 26844
+    },
+    {
+      "path": "data/artifacts/source_snapshot/vld.pkl",
+      "bytes": 6204
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_0_SPPC_th=0.918.pkl",
+      "bytes": 584
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_0_SPPC_th=0.918_text.pkl",
+      "bytes": 1183
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_1_SPPC_th=0.918.pkl",
+      "bytes": 200
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_1_SPPC_th=0.918_text.pkl",
+      "bytes": 412
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_2_SPPC_th=0.918.pkl",
+      "bytes": 568
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_2_SPPC_th=0.918_text.pkl",
+      "bytes": 950
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_3_SPPC_th=0.918.pkl",
+      "bytes": 328
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_3_SPPC_th=0.918_text.pkl",
+      "bytes": 679
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_0_SPPC_th=0.918.pkl",
+      "bytes": 768
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_0_SPPC_th=0.918.pkl",
+      "bytes": 512
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_0_SPPC_th=0.918_text.pkl",
+      "bytes": 902
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_1_SPPC_th=0.918.pkl",
+      "bytes": 532
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_1_SPPC_th=0.918_text.pkl",
+      "bytes": 962
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_2_SPPC_th=0.918.pkl",
+      "bytes": 592
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_2_SPPC_th=0.918_text.pkl",
+      "bytes": 968
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_3_SPPC_th=0.918.pkl",
+      "bytes": 568
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_3_SPPC_th=0.918_text.pkl",
+      "bytes": 844
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_4_SPPC_th=0.918.pkl",
+      "bytes": 632
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_4_SPPC_th=0.918_text.pkl",
+      "bytes": 1018
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_5_SPPC_th=0.918.pkl",
+      "bytes": 428
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_5_SPPC_th=0.918_text.pkl",
+      "bytes": 761
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_1_SPPC_th=0.918.pkl",
+      "bytes": 1028
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_0_SPPC_th=0.918.pkl",
+      "bytes": 648
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_0_SPPC_th=0.918_text.pkl",
+      "bytes": 1187
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_1_SPPC_th=0.918.pkl",
+      "bytes": 572
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_1_SPPC_th=0.918_text.pkl",
+      "bytes": 1009
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_2_SPPC_th=0.918.pkl",
+      "bytes": 544
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_2_SPPC_th=0.918_text.pkl",
+      "bytes": 1003
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_3_SPPC_th=0.918.pkl",
+      "bytes": 584
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_3_SPPC_th=0.918_text.pkl",
+      "bytes": 1015
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_4_SPPC_th=0.918.pkl",
+      "bytes": 704
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_4_SPPC_th=0.918_text.pkl",
+      "bytes": 1137
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_5_SPPC_th=0.918.pkl",
+      "bytes": 336
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_5_SPPC_th=0.918_text.pkl",
+      "bytes": 777
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_2_SPPC_th=0.918.pkl",
+      "bytes": 1204
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_0_SPPC_th=0.918.pkl",
+      "bytes": 720
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_0_SPPC_th=0.918_text.pkl",
+      "bytes": 1235
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_1_SPPC_th=0.918.pkl",
+      "bytes": 656
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_1_SPPC_th=0.918_text.pkl",
+      "bytes": 1166
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_2_SPPC_th=0.918.pkl",
+      "bytes": 104
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_2_SPPC_th=0.918_text.pkl",
+      "bytes": 332
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_3_SPPC_th=0.918.pkl",
+      "bytes": 656
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_3_SPPC_th=0.918_text.pkl",
+      "bytes": 1048
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_4_SPPC_th=0.918.pkl",
+      "bytes": 616
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_4_SPPC_th=0.918_text.pkl",
+      "bytes": 1031
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_5_SPPC_th=0.918.pkl",
+      "bytes": 296
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_5_SPPC_th=0.918_text.pkl",
+      "bytes": 622
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_SPPC_th=0.918.pkl",
+      "bytes": 1448
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_3_SPPC_th=0.918_text.pkl",
+      "bytes": 933
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_0_SPPC_th=0.918.pkl",
+      "bytes": 800
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_0_SPPC_th=0.918_text.pkl",
+      "bytes": 1408
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_1_SPPC_th=0.918.pkl",
+      "bytes": 616
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_1_SPPC_th=0.918_text.pkl",
+      "bytes": 1207
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_2_SPPC_th=0.918.pkl",
+      "bytes": 144
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_2_SPPC_th=0.918_text.pkl",
+      "bytes": 319
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_3_SPPC_th=0.918.pkl",
+      "bytes": 568
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_3_SPPC_th=0.918_text.pkl",
+      "bytes": 986
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_4_SPPC_th=0.918.pkl",
+      "bytes": 568
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_4_SPPC_th=0.918_text.pkl",
+      "bytes": 932
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_5_SPPC_th=0.918.pkl",
+      "bytes": 880
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_5_SPPC_th=0.918_text.pkl",
+      "bytes": 1301
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_6_SPPC_th=0.918.pkl",
+      "bytes": 164
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_6_SPPC_th=0.918_text.pkl",
+      "bytes": 467
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_4_SPPC_th=0.918.pkl",
+      "bytes": 1528
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_0_SPPC_th=0.918.pkl",
+      "bytes": 696
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_0_SPPC_th=0.918_text.pkl",
+      "bytes": 1177
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_1_SPPC_th=0.918.pkl",
+      "bytes": 152
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_1_SPPC_th=0.918_text.pkl",
+      "bytes": 506
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_2_SPPC_th=0.918.pkl",
+      "bytes": 664
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_2_SPPC_th=0.918_text.pkl",
+      "bytes": 1055
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_3_SPPC_th=0.918.pkl",
+      "bytes": 616
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_3_SPPC_th=0.918_text.pkl",
+      "bytes": 1134
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_5_SPPC_th=0.918.pkl",
+      "bytes": 832
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_6_0_SPPC_th=0.918.pkl",
+      "bytes": 632
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_6_0_SPPC_th=0.918_text.pkl",
+      "bytes": 1207
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_6_1_SPPC_th=0.918.pkl",
+      "bytes": 416
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_6_1_SPPC_th=0.918_text.pkl",
+      "bytes": 851
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_6_2_SPPC_th=0.918.pkl",
+      "bytes": 536
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_6_2_SPPC_th=0.918_text.pkl",
+      "bytes": 996
+    },
+    {
+      "path": "data/artifacts/ssc/selected_sequences/trn_day_6_SPPC_th=0.918.pkl",
+      "bytes": 1032
+    },
+    {
+      "path": "data/artifacts/tof/fr_spring_generation_SPPC_th=0.918_gpt-5.6-sol__seed2024_gcad_require_explore_seq.pkl",
+      "bytes": 10248
+    },
+    {
+      "path": "data/artifacts/tof/fr_spring_generation_SPPC_th=0.918_gpt-5.6-sol__seed2024_gcad_require_explore_seq_filter.pkl",
+      "bytes": 8968
+    },
+    {
+      "path": "data/artifacts/tof/fr_spring_generation_SPPC_th=0.918_gpt-5.6-sol__seed2024_gcad_require_explore_seq_filter_true.pkl",
+      "bytes": 9828
+    },
+    {
+      "path": "models/artifacts/anomaly_detection/detector.pth",
+      "bytes": 59788764
+    },
+    {
+      "path": "models/artifacts/ssc/model.pth",
+      "bytes": 23632859
+    },
+    {
+      "path": "models/artifacts/tof/model.pth",
+      "bytes": 59792105
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "US-DT-Gen_GCAD_RaSR",
+  "scenario": "US-DT",
+  "method": "Gen+GCAD+RaSR",
+  "status": "正式实验组",
+  "metrics": {
+    "f1_score": 0.9230055658627088,
+    "precision": 1.0,
+    "recall": 0.8570198105081827,
+    "FPR": 0.0,
+    "FNR": 0.1429801894918174,
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "accuracy": 0.9285099052540913,
+    "TP": 2985,
+    "TN": 3483,
+    "FP": 0,
+    "FN": 498
+  },
+  "Gen_GCAD_F1": 0.9035871045860452,
+  "F1提升_百分点": 1.941846127666358
+}

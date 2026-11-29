@@ -1,0 +1,13 @@
+US-ST Gen+GCAD 正式实验结果
+
+F1：95.337463%
+Precision：93.778063%
+Recall：96.949602%
+FPR：6.432361%
+FNR：3.050398%
+AUROC：0.9692301426
+AUPRC：0.9494183299
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

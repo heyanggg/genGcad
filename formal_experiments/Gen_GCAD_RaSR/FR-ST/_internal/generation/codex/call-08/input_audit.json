@@ -1,0 +1,144 @@
+{
+  "category": "3_2",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "c8f3fc102a4615882949c26f8e18c5623ac67b35db7449ac4d7a55aaf4016dc2",
+  "actual_examples": 4,
+  "example_upper_budget": 4,
+  "origins": {
+    "I": 2,
+    "J": 2
+  },
+  "records": [
+    {
+      "id": "321:2",
+      "parent_group": "e10b2d04ffcfdd06072729fe24baf9e99c321f1f95dd749bd9c52e8bd7bd316f",
+      "parent_index": 321,
+      "tokens": [
+        196,
+        76
+      ],
+      "row": [
+        3,
+        3,
+        29,
+        196,
+        3,
+        4,
+        13,
+        76
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "346:0",
+      "parent_group": "6115944d380ff43ed8c04d20d3a22db9899ba8b6f3836aea10b4ef802b2c10c0",
+      "parent_index": 346,
+      "tokens": [
+        77
+      ],
+      "row": [
+        3,
+        1,
+        13,
+        77
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "346:0:J0",
+      "parent_id": "346:0",
+      "parent_group": "6115944d380ff43ed8c04d20d3a22db9899ba8b6f3836aea10b4ef802b2c10c0",
+      "origin": "J",
+      "tokens": [
+        77,
+        60
+      ],
+      "row": [
+        3,
+        1,
+        13,
+        77,
+        3,
+        1,
+        10,
+        60
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 77,
+        "new_token": 60
+      }
+    },
+    {
+      "id": "365:0:J0",
+      "parent_id": "365:0",
+      "parent_group": "0922e9daf1830aa7efc21e203f2746ef616302c70d8e7a68999e63354364f83a",
+      "origin": "J",
+      "tokens": [
+        197,
+        139
+      ],
+      "row": [
+        3,
+        5,
+        29,
+        197,
+        3,
+        5,
+        22,
+        139
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 197,
+        "new_token": 139
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Thursday",
+      "(9~12)",
+      "Television",
+      "Television:setChannel",
+      "Thursday",
+      "(12~15)",
+      "Light",
+      "Light:setLightingMode"
+    ],
+    [
+      "Thursday",
+      "(3~6)",
+      "Light",
+      "Light:switch off"
+    ],
+    [
+      "Thursday",
+      "(3~6)",
+      "Light",
+      "Light:switch off",
+      "Thursday",
+      "(3~6)",
+      "Elevator",
+      "Elevator:refresh refresh"
+    ],
+    [
+      "Thursday",
+      "(15~18)",
+      "Television",
+      "Television:setInputSource",
+      "Thursday",
+      "(15~18)",
+      "Refrigerator",
+      "Refrigerator:samsungce.powerCool activate"
+    ]
+  ],
+  "prompt_sha256": "f3d441594fbc9c4274173f91311ca4e620cc9cf6065d67c33c5681d5a2693ef7"
+}

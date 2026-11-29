@@ -1,0 +1,13 @@
+SP-ST Gen+GCAD 正式实验结果
+
+F1：97.112156%
+Precision：95.006570%
+Recall：99.313187%
+FPR：5.219780%
+FNR：0.686813%
+AUROC：0.9826787224
+AUPRC：0.9791831466
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

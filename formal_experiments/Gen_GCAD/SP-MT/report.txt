@@ -1,0 +1,13 @@
+SP-MT Gen+GCAD 正式实验结果
+
+F1：91.329480%
+Precision：84.042553%
+Recall：100.000000%
+FPR：18.987342%
+FNR：0.000000%
+AUROC：0.8588567537
+AUPRC：0.8286212795
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

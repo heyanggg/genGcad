@@ -1,0 +1,103 @@
+SmartGen GCAD RaSR 项目目录
+
+项目代码与结果分开保存，所有代码均为原文件移动或原位修改，没有复制第二套项目。
+
+smartgen.py                    换电脑后的统一入口，默认不启动实验
+configs/portable.json          8组相对路径、资产摘要、调用上限与已选配置
+configs/gen_gcad.json          另外9组Gen+GCAD的相对路径、模型、数据及原阈值
+configs/publication.json       待上传分支与发布范围
+docs/MIGRATION.md              新电脑安装、恢复、运行与排错
+docs/COMMANDS.md               每个阶段的命令和输出位置
+docs/PUBLICATION.md            上传位置及后续分支清理安排
+environment.yml               Python3.8.20 / PyTorch2.2.0 / CUDA11.8
+requirements-runtime.txt       当前核心Python依赖
+runs/                         新运行独立输出（不自动上传）
+
+SmartGen/                       核心流程
+  main.py                       SmartGen 与 GCAD 基础流程入口
+  split.py, dayse.py             TSS 切分、日期分类
+  dictionary.py                 设备、动作与时间字典
+  rasr.py                       C/T/S 矩阵、语义插入/替换和统计替换
+  ssc_input.py                  原始与增强序列的 SSC 输入接口
+  baseline2.py, sppc.py          SSC 压缩模型训练与样本选择
+  text_translation_matrix.py    GSS 统计关系
+  gcad.py                       GCAD 方向与滞后关系
+  codex_backend.py              Codex 生成调用
+  extract.py, transnumber.py    生成文本解析及四元组转换
+  transtext.py                  数值序列转提示文本
+  find_categories.py            分类示例索引
+  security_check.py             TOF 两阶段过滤
+  baseline1.py, models1.py       异常检测训练、模型与数据接口
+  experiment.py, archiving.py   运行管理、配置与结果归档
+  *_keys_best.txt               合法设备和动作的提示字典
+
+rasr_research/                  完整融合项目运行代码
+  pipeline/
+    prepare_b3_source.py        源序列准备与 RaSR 增强
+    formal_experiment.py        I+J 经 SSC、原提示、Codex、TOF 与检测器的完整流程
+    codex_worker.py             Windows 调用桥接与生成预算控制
+  evaluation/
+    tune_detector.py            检测器训练、配置选择与验证
+    tune_mt_stability.py        已选 MT 训练过程
+    calibrate_mt_source.py      已选 MT 源数据校准
+    evaluate_mt_boundary.py     已选 MT 评分与阈值判定
+    verify_mt_boundary_bundle.py 保存分数及文件核验
+  support/
+    recover_mt_protocol.py      正式实验依赖的历史协议兼容与文件工具
+    tune_mt_batch.py            正式训练调用的批处理及确认逻辑
+    repair_mt_action.py         正式校准调用的前向输入校验
+    repair_tof_mt.py            正式流程调用的不可变记录校验
+    seal_tof_mt.py              正式流程调用的分数、指标一致性核验
+  archiving/
+    save_formal.py              正式实验登记与本地归档
+  generation-policy.json       生成范围与暂停策略
+  formal_records/              旧工作流程使用的原始记录，不改写
+  runs/, backups/              原运行材料和待上传包，不属于源码层
+
+tools/
+  portable_project.py          迁移入口实现，复用当前SSC/TOF/检测器
+  build_portable.py            从冻结正式组生成相对路径配置
+  check_portable.py            解压目录离线验收，不训练不生成
+  organize_formal.py            17组结果整理、校验及两个互补迁移ZIP
+  publish_formal_suite.py       显式授权后才允许上传
+
+formal_experiments/             结果汇总，不放项目代码
+  Gen_GCAD/                    本地9组结果
+  Gen_GCAD_RaSR/               8组完整项目结果
+  datasets/                    共用数据与固定语义向量
+    semantic_embeddings/       正式流程统一读取的3份冻结动作语义向量
+  index.html, directory.txt    查看各组结果
+
+legacy_code/                    已退出当前流程的代码，仅本地保留
+  relations/                   CBRT、环境关系迁移、旧预览和一次性向量构建工具
+  detector_trials/             位置编码、掩码重构等未采用试验
+  diagnostics/                 一次性诊断、早期小规模运行及旧发布脚本
+  prediction/                  当前异常检测项目不使用的 SASRec 预测代码
+  tests/                       对应历史代码的测试，显式指定时才运行
+  tooling/                     已完成的一次性代码迁移工具
+  explorations/
+    context_research/          旧上下文筛查、独立检测器及数据材料
+    relation_research/         旧关系探索、预览、模型缓存和向量备份
+    tof_research/              旧TOF探索的运行数据与模型
+
+other_experiments/              非正式实验结果，与历史源码及正式结果分开
+正式项目不再依赖根目录下的 context_research、relation_research 或 tof_research。
+原始运行记录中的旧向量路径由兼容解析转换到上述正式数据目录，不改写旧记录。
+
+查看命令帮助（不会启动实验）
+  python smartgen.py --help
+  python smartgen.py status
+  python smartgen.py verify --full
+以下为旧工作流程维护入口，日常迁移使用smartgen.py：
+  python -m rasr_research.pipeline.prepare_b3_source --help
+  python -m rasr_research.pipeline.formal_experiment --help
+  python -m rasr_research.evaluation.tune_detector --help
+
+运行代码测试（不是重新做研究实验）
+  python -m pytest tests -q
+  python -m pytest tests legacy_code/tests -q
+
+发布范围
+  17组正式实验：9组Gen+GCAD + 8组Gen+GCAD+RaSR，以及必要代码、数据和模型。
+  以核心ZIP和Gen+GCAD补充ZIP共同恢复；不上传legacy_code、other_experiments和未采用消融，也不推送本地混合历史。
+  上传保持暂停，等待连接实验室 Wi-Fi 后明确恢复。

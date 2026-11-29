@@ -1,0 +1,10 @@
+{
+  "mode": "I+J joint",
+  "counts": {
+    "I": 1364,
+    "J": 3825
+  },
+  "input_ids_sha256": "bc819c969dd10baca8dbc2fe1f9ed8699e1340a60519c4690c0ddc10465e6b6e",
+  "frozen_variants_sha256": "95f6793128a75b671b1c1ef92453a2bd4069befb98cee7fb6037d37a065de4f2",
+  "origin_quota": null
+}

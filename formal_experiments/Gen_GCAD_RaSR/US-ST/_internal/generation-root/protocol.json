@@ -1,0 +1,436 @@
+{
+  "version": "formal-joint-ssc-v1",
+  "seeds": [
+    2024,
+    2025,
+    2026
+  ],
+  "arms": [
+    "B0",
+    "B1",
+    "B3"
+  ],
+  "frozen_rasr_inputs": {
+    "SmartGen/rasr.py": "781fa15a3ec3c0e50d31c25fe1395c55a979e8cef7832c1fc298daee108b0222",
+    "relation_research/embeddings/rasr-raw-v1/sp_embeddings.json": "69e9692f7697a7efb9be09c3a41aa6b08a324c3eef87c044b1cec94f665f46b8",
+    "relation_research/embeddings/rasr-raw-v1/us_embeddings.json": "79a15b124b5f1d14c990b5a7ac7b5f7c3d08f76ed5a3b5d4f0d674435f52c464",
+    "rasr_research/runs/pilot-20261124/sp/prepared/relations.npz": "1ff39c56f408011391e27ad9c11d7a45452c0914047cd46a14c4192dac763321",
+    "rasr_research/runs/pilot-20261124/sp/prepared/B1_J.pkl": "d10a906dd7d0a3eab68527a905efee80a37e332c1aefcccb9c93a4bbafbea0fe",
+    "rasr_research/runs/pilot-20261124/sp/prepared/B3_J.pkl": "04e7816f26e79283700a9538fb5d87115eec459ad97bbd5b40496803336d29f0",
+    "rasr_research/runs/pilot-20261124/sp/prepared/I.pkl": "7d31cc311f7d3d49678564ef7d779646303f011be56ccc2ca8975639c2581d4b",
+    "rasr_research/runs/pilot-20261124/us/prepared/relations.npz": "e3465ddaa6596dead2024fd346a40064b6c33a31e50be694d532dad23eb7adfc",
+    "rasr_research/runs/pilot-20261124/us/prepared/B1_J.pkl": "f28349f059505e4205479c0abe7375f144e0f850403e0e387197ff6feb1ed565",
+    "rasr_research/runs/pilot-20261124/us/prepared/B3_J.pkl": "ecd79d996999ad2c17c394b1c1c2a8e9e74e0bb9d563c3e427a8daa6d34425bd",
+    "rasr_research/runs/pilot-20261124/us/prepared/I.pkl": "c0380b37672c805f491afa9ea10544f8bd718d322cfb2164befd07d4abd873a8"
+  },
+  "independent_regenerator": false,
+  "selection": "joint I+J; original train-mode SSC; no origin quota",
+  "ssc_fit": "same archived real-source-trained backbone shared by all arms and repetitions",
+  "ssc_pool_order": "original parent order, each parent followed by its frozen variants; same layout for B1/B3",
+  "budget": "historical actual Prompt category counts and per-category example counts, equal for all arms",
+  "repetition": "independent fresh Codex requests plus downstream seeds 2024/2025/2026; frozen source/SSC/relations",
+  "codex": {
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "none",
+    "sampling_seed_available": false
+  },
+  "tof": {
+    "epochs": 10,
+    "implementation_unchanged": true
+  },
+  "detector": {
+    "epochs": 15,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "train_ratio": 0.8,
+    "validation_percentile": 95,
+    "implementation_unchanged": true
+  },
+  "old_50_percent_control": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/run_experiment.py",
+  "no_test_based_tuning": true,
+  "datasets": {
+    "sp": {
+      "archive": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024",
+      "reference_config": {
+        "dataset": "sp",
+        "original_environment": "winter",
+        "target_environment": "spring",
+        "method": "SPPC",
+        "threshold": 0.915,
+        "model": "gpt-5.6-sol",
+        "run_id": "seed2024_gcad_h4_envaware",
+        "experiment_seed": 2024,
+        "gcad_seeds": [
+          2024,
+          2025,
+          2026
+        ],
+        "gcad_history": 4,
+        "gcad_epochs": 50,
+        "gcad_mode": "require",
+        "codex_reasoning_effort": "none",
+        "prompt_profile": "environment-aware",
+        "artifact_model": "gpt-5.6-sol__seed2024_gcad_h4_envaware",
+        "validation_percentile": 95.0
+      },
+      "reference_metrics": {
+        "dataset": "sp",
+        "environment": "spring",
+        "method": "SPPC",
+        "generator_model": "gpt-5.6-sol__seed2024_gcad_h4_envaware",
+        "generation_threshold": 0.915,
+        "validation_percentile": 95.0,
+        "seed": 2024,
+        "generated_sequence_count": 205,
+        "training_sequence_count": 164,
+        "validation_sequence_count": 41,
+        "normal_test_count": 728,
+        "attack_test_count": 728,
+        "detection_threshold": 1.1483060121536255,
+        "metrics": {
+          "TP": 723,
+          "TN": 690,
+          "FP": 38,
+          "FN": 5,
+          "FPR": 0.0521978021978022,
+          "FNR": 0.006868131868131868,
+          "recall": 0.9931318681318682,
+          "precision": 0.9500657030223391,
+          "accuracy": 0.970467032967033,
+          "f1_score": 0.9711215580926797
+        }
+      },
+      "categories": [
+        {
+          "category": "0_0",
+          "day": 0,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_0_0.txt",
+          "sha256": "e86c38d87378b5c225d311064431006524df7d9535a383ff670f5fc590a65308"
+        },
+        {
+          "category": "0_1",
+          "day": 0,
+          "examples": 21,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_0_1.txt",
+          "sha256": "0b1056adce5c4d2397a5898081b56968443a6a6950b25657a03c2110ef21acb2"
+        },
+        {
+          "category": "1_0",
+          "day": 1,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_1_0.txt",
+          "sha256": "dcdd9e7184aa86ab802d2e240bc2ba341957bef35a519fab1d17761ac63fc863"
+        },
+        {
+          "category": "1_1",
+          "day": 1,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_1_1.txt",
+          "sha256": "4b07ee54ccc1af6b9705cf8d4bf077cdca93eb5507c3ddd7159114ed71219647"
+        },
+        {
+          "category": "1_2",
+          "day": 1,
+          "examples": 11,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_1_2.txt",
+          "sha256": "ab7322748b2a210960624554670a972a4924c49549a839c5c18ef9a4893376e2"
+        },
+        {
+          "category": "2_0",
+          "day": 2,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_2_0.txt",
+          "sha256": "335a560c2904a9437f0b543c6bbdea870bc4bbd21284983350fcb1f06b54e68a"
+        },
+        {
+          "category": "2_1",
+          "day": 2,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_2_1.txt",
+          "sha256": "e053703cce5e6514dcb7905034aea0cd5df77c66dfa3b166b7b1e518a9813814"
+        },
+        {
+          "category": "2_2",
+          "day": 2,
+          "examples": 6,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_2_2.txt",
+          "sha256": "321d13350f293bac21fa2cc95c15055c5e8dd1b04f1e97dae9fb00075b150804"
+        },
+        {
+          "category": "3_0",
+          "day": 3,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_3_0.txt",
+          "sha256": "f13e5a884591a044353193366343eba4793993190be6b0782c37d5a1d92cac91"
+        },
+        {
+          "category": "3_1",
+          "day": 3,
+          "examples": 24,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_3_1.txt",
+          "sha256": "5e1d82aa6d16d3ea0f0ff64dc49ea5bd5fbda1cd23f2acff4510b776daab8984"
+        },
+        {
+          "category": "4_0",
+          "day": 4,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_4_0.txt",
+          "sha256": "fa026b2418082550b721eae3776ad6727bf5888c4ab9fd0a30e6a2accc0851fe"
+        },
+        {
+          "category": "4_1",
+          "day": 4,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_4_1.txt",
+          "sha256": "52d84bfd0a43455d94c45773c0f787141d2df89820dfeaf976a53b5980096b65"
+        },
+        {
+          "category": "4_2",
+          "day": 4,
+          "examples": 21,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_4_2.txt",
+          "sha256": "e146c478a93f8b5bb2aa3a7848f1354413991b3222164af5d6f74cdf0a4a2704"
+        },
+        {
+          "category": "5_0",
+          "day": 5,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_5_0.txt",
+          "sha256": "1de2d512501f4abfceeeaa914777b0330726e644ad8c87f0efee7b73dc4ffc28"
+        },
+        {
+          "category": "5_1",
+          "day": 5,
+          "examples": 18,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_5_1.txt",
+          "sha256": "523075b7d7f6e8da9fde866d1be1fbb5eeeffec79f88761c7ea76fdf1d55a437"
+        },
+        {
+          "category": "6",
+          "day": 6,
+          "examples": 28,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_6.txt",
+          "sha256": "21ef90ca76a7c2a90309f7c5afa2094abca5782cbc1e21a2751fbccc4a36e96e"
+        }
+      ],
+      "day_example_budget": {
+        "0": 51,
+        "1": 71,
+        "2": 66,
+        "3": 54,
+        "4": 81,
+        "5": 48,
+        "6": 28
+      },
+      "calls_per_run": 16,
+      "examples_per_run": 399,
+      "historical_generation": {
+        "tof": {
+          "input_count": 216,
+          "first_pass_count": 193,
+          "final_count": 205,
+          "intermediates_preserved": true
+        }
+      },
+      "source": "/home/heyang/projects/SmartGen_GCAD/SmartGen/IoT_data/sp/winter/trn.pkl",
+      "source_sha256": "89f6cab8cfd78673b36b3f22fd9c1185656a83cb46c2bf3c6a8991b0372388f2",
+      "real_tss_sha256": "2f8a94b9743986fe8d052b851ea6da1749bfec1a2c39e43684aa68b56b4df633",
+      "ssc_checkpoint": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/sp_winter_to_spring_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h4_envaware__detector-p95-seed2024/artifacts/ssc/model.pth",
+      "ssc_checkpoint_sha256": "e00c7aa604d232072ccd8e34e7574a3011c25e25d8935ab8ecb204b1c0ae704d",
+      "unchanged_core_code": {
+        "models1.py": true,
+        "sppc.py": true,
+        "find_categories.py": true,
+        "security_check.py": true,
+        "baseline1.py": true
+      },
+      "pilot_differences": {
+        "data": "same true source/target identity; isolated output paths",
+        "ssc": "pilot eval mode + prefix truncation + forced 50% J; formal original train-mode joint greedy SSC",
+        "gss": "same true-source GSS, never re-count J",
+        "gcad": "same archived true-source GCAD; SP 2 / US balanced 12 prompt edges",
+        "prompt": "SP pilot incorrectly inherited a later 4-6-event length constraint absent in historical SP; exact historical templates restored",
+        "generation": "pilot 2 calls / 8 examples -> 16 calls / 399 examples, all seven days",
+        "tof": "same 10-epoch algorithm; pilot only 8-9 inputs vs historical full-size inputs",
+        "detector": "same 15-epoch architecture, Adam, 80/20 split, seed protocol; no tiny pilot dataset cap",
+        "threshold": "same p95 of generated validation losses, not calibrated on target test labels"
+      }
+    },
+    "us": {
+      "archive": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024",
+      "reference_config": {
+        "dataset": "us",
+        "original_environment": "winter",
+        "target_environment": "spring",
+        "method": "SPPC",
+        "threshold": 0.905,
+        "model": "gpt-5.6-sol",
+        "run_id": "seed2024_gcad_balanced12_spring46_retry2",
+        "experiment_seed": 2024,
+        "gcad_seeds": [
+          2024,
+          2025,
+          2026
+        ],
+        "gcad_history": 4,
+        "gcad_epochs": 50,
+        "gcad_mode": "require",
+        "gcad_prompt_max_relationships": 12,
+        "gcad_prompt_max_per_target": 4,
+        "codex_reasoning_effort": "none",
+        "prompt_profile": "environment-aware",
+        "artifact_model": "gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2",
+        "validation_percentile": 95.0
+      },
+      "reference_metrics": {
+        "dataset": "us",
+        "environment": "spring",
+        "method": "SPPC",
+        "generator_model": "gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2",
+        "generation_threshold": 0.905,
+        "validation_percentile": 95.0,
+        "seed": 2024,
+        "generated_sequence_count": 84,
+        "training_sequence_count": 67,
+        "validation_sequence_count": 17,
+        "normal_test_count": 3016,
+        "attack_test_count": 3016,
+        "detection_threshold": 1.335315418243408,
+        "metrics": {
+          "TP": 2924,
+          "TN": 2822,
+          "FP": 194,
+          "FN": 92,
+          "FPR": 0.0643236074270557,
+          "FNR": 0.03050397877984085,
+          "recall": 0.9694960212201591,
+          "precision": 0.9377806286080821,
+          "accuracy": 0.9525862068965517,
+          "f1_score": 0.9533746331920444
+        }
+      },
+      "categories": [
+        {
+          "category": "0_0",
+          "day": 0,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_0_0.txt",
+          "sha256": "a194860d5ed6d8b9217e61933859af7bb70c599fbf647c93f65e75a868e89505"
+        },
+        {
+          "category": "0_1",
+          "day": 0,
+          "examples": 14,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_0_1.txt",
+          "sha256": "5cdbc83605cb675ade0de22dc3eef18eb8a692daa6e06c75de4c52fb26f7b067"
+        },
+        {
+          "category": "1",
+          "day": 1,
+          "examples": 14,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_1.txt",
+          "sha256": "2c5d751688f8b46376f4109b7dae0a29aad9e7e3bb174a790bc2a2e3e34c6865"
+        },
+        {
+          "category": "2",
+          "day": 2,
+          "examples": 11,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_2.txt",
+          "sha256": "fc33bc4f5524f31f5fd367daaa3d1c008d7e8d12e520cc4e79c17a289b2eba6c"
+        },
+        {
+          "category": "3_0",
+          "day": 3,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_3_0.txt",
+          "sha256": "02ee76ab399cea873283f6a31c8a3adf6b715172a0f5cff605544c468fd264f5"
+        },
+        {
+          "category": "3_1",
+          "day": 3,
+          "examples": 3,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_3_1.txt",
+          "sha256": "a0dff282fb70075a34a89f6b4d203efaf2174b2b7b07c155d6a21d2580f5d9dc"
+        },
+        {
+          "category": "4",
+          "day": 4,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_4.txt",
+          "sha256": "a950953a701bf9a44cdeaa420ab048d49d098e2e4b6c7eff609e15b819a39290"
+        },
+        {
+          "category": "5_0",
+          "day": 5,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_5_0.txt",
+          "sha256": "89eb42e4150616916df0cd2f94d450809567f8034ff7c379de7d594a24640a8c"
+        },
+        {
+          "category": "5_1",
+          "day": 5,
+          "examples": 17,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_5_1.txt",
+          "sha256": "f485bb5526c9da62af653c8ecd6a43cbd12d61f40d232314292c63ac1b2fd924"
+        },
+        {
+          "category": "6_0",
+          "day": 6,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_6_0.txt",
+          "sha256": "0156f3feba36c165577201aba16d693c11b6bb0c9addd3670be275388204c0cc"
+        },
+        {
+          "category": "6_1",
+          "day": 6,
+          "examples": 20,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/generation/run_record/prompts/category_6_1.txt",
+          "sha256": "bd9f4e2322f8cd6249e2728f3efd8f643a813e22ebc1e0fc3d76591acfa2b7b3"
+        }
+      ],
+      "day_example_budget": {
+        "0": 44,
+        "1": 14,
+        "2": 11,
+        "3": 33,
+        "4": 30,
+        "5": 47,
+        "6": 50
+      },
+      "calls_per_run": 11,
+      "examples_per_run": 229,
+      "historical_generation": {
+        "tof": {
+          "input_count": 89,
+          "first_pass_count": 80,
+          "final_count": 84,
+          "intermediates_preserved": true
+        }
+      },
+      "source": "/home/heyang/projects/SmartGen_GCAD/SmartGen/IoT_data/us/winter/trn.pkl",
+      "source_sha256": "1069591bb71b831409023f4edc419ec5565cdaa75defd87c3e289d992edf13a3",
+      "real_tss_sha256": "7363d0bd39baf96b73313e0982fcffcddaf560aabf42fcd71d1a79fedf1a2927",
+      "ssc_checkpoint": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/ssc/model.pth",
+      "ssc_checkpoint_sha256": "e45297deaee8f0c290c4ac41a73bbb69c7ec07db435277a1d15ef30f5cb2cd0d",
+      "unchanged_core_code": {
+        "models1.py": true,
+        "sppc.py": true,
+        "find_categories.py": true,
+        "security_check.py": true,
+        "baseline1.py": true
+      },
+      "pilot_differences": {
+        "data": "same true source/target identity; isolated output paths",
+        "ssc": "pilot eval mode + prefix truncation + forced 50% J; formal original train-mode joint greedy SSC",
+        "gss": "same true-source GSS, never re-count J",
+        "gcad": "same archived true-source GCAD; SP 2 / US balanced 12 prompt edges",
+        "prompt": "SP pilot incorrectly inherited a later 4-6-event length constraint absent in historical SP; exact historical templates restored",
+        "generation": "pilot 2 calls / 8 examples -> 11 calls / 229 examples, all seven days",
+        "tof": "same 10-epoch algorithm; pilot only 8-9 inputs vs historical full-size inputs",
+        "detector": "same 15-epoch architecture, Adam, 80/20 split, seed protocol; no tiny pilot dataset cap",
+        "threshold": "same p95 of generated validation losses, not calibrated on target test labels"
+      }
+    }
+  }
+}

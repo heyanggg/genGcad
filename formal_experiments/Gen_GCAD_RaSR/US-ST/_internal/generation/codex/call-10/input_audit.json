@@ -1,0 +1,62 @@
+{
+  "category": "6_1",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "bd9f4e2322f8cd6249e2728f3efd8f643a813e22ebc1e0fc3d76591acfa2b7b3",
+  "actual_examples": 1,
+  "example_upper_budget": 20,
+  "origins": {
+    "J": 1
+  },
+  "records": [
+    {
+      "id": "6719:2:J3",
+      "parent_id": "6719:2",
+      "parent_group": "0a078fde31eb2a477f7b07a6eb65a055ea3ea883349daf68b43552cdb1b66165",
+      "origin": "J",
+      "tokens": [
+        107,
+        107,
+        246
+      ],
+      "row": [
+        6,
+        1,
+        15,
+        107,
+        6,
+        1,
+        15,
+        107,
+        6,
+        1,
+        35,
+        246
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 1,
+        "old_token": 108,
+        "new_token": 107
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Sunday",
+      "(3~6)",
+      "Light",
+      "Light:switch off",
+      "Sunday",
+      "(3~6)",
+      "Light",
+      "Light:switch off",
+      "Sunday",
+      "(3~6)",
+      "Television",
+      "Television:switch on"
+    ]
+  ],
+  "prompt_sha256": "18c9457cfb5f985984210272697294426af1d9aa1f7241b78f40d7893984813f"
+}

@@ -1,0 +1,4 @@
+# Preserve archived artifact bytes and their checksums across Windows/Linux.
+* -text
+formal_experiments/** -text
+other_experiments/** -text

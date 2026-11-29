@@ -1,0 +1,11 @@
+US-MT Gen+GCAD 正式实验结果
+
+F1：94.174615%
+Precision：88.990571%
+Recall：100.000000%
+FPR：12.371455%
+FNR：0.000000%
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

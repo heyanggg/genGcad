@@ -1,0 +1,38 @@
+{
+  "category": "3_0",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "02ee76ab399cea873283f6a31c8a3adf6b715172a0f5cff605544c468fd264f5",
+  "actual_examples": 1,
+  "example_upper_budget": 30,
+  "origins": {
+    "I": 1
+  },
+  "records": [
+    {
+      "id": "2:1",
+      "parent_group": "02b84904cada167239d89796b3c716971634e4e64b0322bea1b23d455da54ca6",
+      "parent_index": 2,
+      "tokens": [
+        107
+      ],
+      "row": [
+        3,
+        4,
+        15,
+        107
+      ],
+      "valid": true,
+      "origin": "I"
+    }
+  ],
+  "text_examples": [
+    [
+      "Thursday",
+      "(12~15)",
+      "Light",
+      "Light:switch off"
+    ]
+  ],
+  "prompt_sha256": "6add853a2836e1cdf08c2a11a6c4ef1e3a539dd26c6c17b18c9baac29cbc60ee"
+}

@@ -1,0 +1,13 @@
+FR-MT Gen+GCAD 正式实验结果
+
+F1：99.447514%
+Precision：98.901099%
+Recall：100.000000%
+FPR：1.111111%
+FNR：0.000000%
+AUROC：0.9968518519
+AUPRC：0.9937728938
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

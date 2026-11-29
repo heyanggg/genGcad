@@ -1,0 +1,17 @@
+{
+  "repository": "heyanggg/genGcad",
+  "branch": "codex/smartgen-gcad-rasr",
+  "release_tag": "smartgen-formal-17-portable-20261129",
+  "archive": "smartgen-formal-17-core-20261129.zip",
+  "archives": ["smartgen-formal-17-core-20261129.zip", "smartgen-formal-17-gen-gcad-20261129.zip"],
+  "state": "prepared_locally_not_uploaded",
+  "remote_branch_existence": "confirmed_absent_2026-11-29_read_only_ls_remote",
+  "first_publication": "clean_snapshot_new_branch_no_old_history",
+  "groups": 17,
+  "Gen_GCAD_groups": 9,
+  "Gen_GCAD_RaSR_groups": 8,
+  "exclude": ["other_experiments", "legacy_code", "B1", "B2", "unused augmentation intermediates", "credentials", "installed environments"],
+  "automatic_upload": false,
+  "remote_cleanup": "only_after_successful_upload_and_separate_confirmation",
+  "branch_cleanup_now": false
+}

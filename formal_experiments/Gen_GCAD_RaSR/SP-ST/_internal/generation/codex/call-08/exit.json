@@ -1,0 +1,38 @@
+{
+  "returncode": 0,
+  "command": [
+    "C:/Users/heyang/AppData/Local/OpenAI/Codex/bin/23f7d7f110b19ac3\\codex.exe",
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--sandbox",
+    "read-only",
+    "--color",
+    "never",
+    "--model",
+    "gpt-5.6-sol",
+    "--config",
+    "model_reasoning_effort=\"none\"",
+    "--cd",
+    "C:\\Users\\heyang\\Documents\\smartgen-gcad\\rasr_research\\runs\\formal-20261124\\sp\\seed-2024\\B3",
+    "-"
+  ],
+  "protocol": {
+    "transport": "codex_cli",
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "none",
+    "ephemeral": true,
+    "ignore_user_config": true,
+    "ignore_rules": true,
+    "sandbox": "read-only",
+    "original_smartgen_sampling_request": {
+      "temperature": 0,
+      "top_p": 0,
+      "seed": 2024,
+      "max_tokens": 8040
+    },
+    "sampling_controls_applied": false,
+    "sampling_controls_reason": "Codex CLI does not recognize temperature, top_p, seed, or max_tokens as configuration fields"
+  }
+}

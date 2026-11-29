@@ -1,0 +1,40 @@
+{
+  "scenario": "US-ST",
+  "method": "Gen+GCAD",
+  "metrics": {
+    "f1_score": 0.9533746331920444,
+    "precision": 0.9377806286080821,
+    "recall": 0.9694960212201591,
+    "FPR": 0.0643236074270557,
+    "FNR": 0.03050397877984085,
+    "auroc": 0.9692301425993288,
+    "auprc": 0.9494183298962511,
+    "accuracy": 0.9525862068965517,
+    "TP": 2924,
+    "TN": 2822,
+    "FP": 194,
+    "FN": 92
+  },
+  "config": {
+    "dataset": "us",
+    "source_environment": "winter",
+    "target_environment": "spring",
+    "method": "Gen+GCAD",
+    "compression_threshold": 0.905,
+    "generator_model": "gpt-5.6-sol",
+    "detector": {
+      "epochs": 15,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "score": "mean",
+      "percentile": 95.0,
+      "seed": 2024,
+      "input_feature": "action"
+    },
+    "data_directory": "data",
+    "model_directory": "models"
+  },
+  "data_and_model_inventory": "files.json",
+  "original_record_preserved_locally": true
+}

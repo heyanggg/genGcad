@@ -1,0 +1,16 @@
+US-MT Gen+GCAD+RaSR 正式实验结果
+
+F1：95.250816%
+Precision：90.932275%
+Recall：100.000000%
+FPR：9.971954%
+FNR：0.000000%
+AUROC：0.9376878153
+AUPRC：0.8938529741
+
+对应 Gen+GCAD F1：94.174615%
+加入 RaSR 后 F1 提升：1.076201 个百分点
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

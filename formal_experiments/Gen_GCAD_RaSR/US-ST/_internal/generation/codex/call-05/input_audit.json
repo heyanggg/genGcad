@@ -1,0 +1,74 @@
+{
+  "category": "3_1",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "a0dff282fb70075a34a89f6b4d203efaf2174b2b7b07c155d6a21d2580f5d9dc",
+  "actual_examples": 1,
+  "example_upper_budget": 3,
+  "origins": {
+    "I": 1
+  },
+  "records": [
+    {
+      "id": "983:2",
+      "parent_group": "ca16d6c05effbac6a9dbfaf100bb6c77310769d9cd37ffde2eba3e1c1355a328",
+      "parent_index": 983,
+      "tokens": [
+        108,
+        245,
+        107,
+        108,
+        107
+      ],
+      "row": [
+        3,
+        1,
+        15,
+        108,
+        3,
+        2,
+        35,
+        245,
+        3,
+        3,
+        15,
+        107,
+        3,
+        3,
+        15,
+        108,
+        3,
+        3,
+        15,
+        107
+      ],
+      "valid": true,
+      "origin": "I"
+    }
+  ],
+  "text_examples": [
+    [
+      "Thursday",
+      "(3~6)",
+      "Light",
+      "Light:switch on",
+      "Thursday",
+      "(6~9)",
+      "Television",
+      "Television:switch off",
+      "Thursday",
+      "(9~12)",
+      "Light",
+      "Light:switch off",
+      "Thursday",
+      "(9~12)",
+      "Light",
+      "Light:switch on",
+      "Thursday",
+      "(9~12)",
+      "Light",
+      "Light:switch off"
+    ]
+  ],
+  "prompt_sha256": "3d546a41b75464ac217cb8d3b7cc816a7cc0225e1b23bca0f3411ce0d8ddcbff"
+}

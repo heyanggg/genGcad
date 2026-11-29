@@ -1,0 +1,143 @@
+{
+  "version": "single-US-ST-B3-historical-baseline-v1",
+  "dataset": "us",
+  "arm": "B3",
+  "seed": 2024,
+  "runs_required": 1,
+  "historical_baseline": {
+    "dataset": "us",
+    "environment": "spring",
+    "method": "SPPC",
+    "generator_model": "gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2",
+    "generation_threshold": 0.905,
+    "validation_percentile": 95.0,
+    "seed": 2024,
+    "generated_sequence_count": 84,
+    "training_sequence_count": 67,
+    "validation_sequence_count": 17,
+    "normal_test_count": 3016,
+    "attack_test_count": 3016,
+    "detection_threshold": 1.335315418243408,
+    "metrics": {
+      "TP": 2924,
+      "TN": 2822,
+      "FP": 194,
+      "FN": 92,
+      "FPR": 0.0643236074270557,
+      "FNR": 0.03050397877984085,
+      "recall": 0.9694960212201591,
+      "precision": 0.9377806286080821,
+      "accuracy": 0.9525862068965517,
+      "f1_score": 0.9533746331920444
+    }
+  },
+  "baseline_files_sha256": {
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/anomaly_detection/metrics.json": "e2e8d6ccb486fbe0882bdcd689d629730cf2ec5a89b7f253464c463e9c4250af",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/anomaly_detection/train.pkl": "7b6c52a320f67728ef5265d403cfdc3a457c2b9fe76042cd21c19ce9d6734ae7",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/anomaly_detection/validation.pkl": "55a4384559c2d6df462e38718d2c066af244fffd63914f90551ab6df22a6c14e",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/anomaly_detection/detector.pth": "ae34c087bb1554d7b0818702c92cf501f9eb51e4c1f25d077f6ad777a50fda02",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/gss/action_transitions.json": "a6e8b3b02995b3cff8cfa5712971cc77251624cb209c7360ad72c645eb3a1f41",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/gcad/gcad_hints.json": "052502a51c28dfc64ff9a750148bbba37561221f9abbae5850685e68239a1501",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/ssc/model.pth": "e45297deaee8f0c290c4ac41a73bbb69c7ec07db435277a1d15ef30f5cb2cd0d",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/tof/us_spring_generation_SPPC_th=0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2_seq.pkl": "94fc17b27d767f888e68c4bafff1889029678ec2a2c972ae0e2cc26e8def846b",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/us_winter_to_spring_SPPC_th-0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2__detector-p95-seed2024/artifacts/tof/us_spring_generation_SPPC_th=0.905_gpt-5.6-sol__seed2024_gcad_balanced12_spring46_retry2_seq_filter_true.pkl": "1f20e7660a751e57931c4543e51ffd298c1133217e210df5b6df77f342819f45"
+  },
+  "baseline_new_codex_calls": 0,
+  "planned_B3_calls": 11,
+  "repetitions": 1,
+  "baseline_selection_reason": "complete original formal archive; scenario fixed before seeing B3 results",
+  "supersedes": "protocol.json 18-run schedule; the old protocol is retained as historical evidence only",
+  "suspended": [
+    "all fresh B0",
+    "B1",
+    "B2",
+    "B4",
+    "B5",
+    "other scenarios",
+    "seeds 2025/2026",
+    "independent regenerator"
+  ],
+  "generation_policy": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/generation-policy.json",
+  "same_formal_tof": {
+    "epochs": 10,
+    "implementation_unchanged": true
+  },
+  "same_formal_detector": {
+    "epochs": 15,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "train_ratio": 0.8,
+    "validation_percentile": 95,
+    "implementation_unchanged": true
+  },
+  "prompt_checks": [
+    {
+      "category": "0_0",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "0_1",
+      "actual_examples": 14,
+      "example_upper_budget": 14,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "1",
+      "actual_examples": 14,
+      "example_upper_budget": 14,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "2",
+      "actual_examples": 11,
+      "example_upper_budget": 11,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "3_0",
+      "actual_examples": 1,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "3_1",
+      "actual_examples": 1,
+      "example_upper_budget": 3,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "4",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "5_0",
+      "actual_examples": 30,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "5_1",
+      "actual_examples": 17,
+      "example_upper_budget": 17,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "6_0",
+      "actual_examples": 10,
+      "example_upper_budget": 30,
+      "non_example_content_identical": true
+    },
+    {
+      "category": "6_1",
+      "actual_examples": 1,
+      "example_upper_budget": 20,
+      "non_example_content_identical": true
+    }
+  ],
+  "ssc": "original joint I+J selection, no forced J ratio; original source checkpoint and threshold 0.905",
+  "limits": "same protocol is not bitwise historical reproduction; Codex sampling seed unavailable; only one B3 run, no significance claim"
+}

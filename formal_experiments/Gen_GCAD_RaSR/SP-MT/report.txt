@@ -1,0 +1,16 @@
+SP-MT Gen+GCAD+RaSR 正式实验结果
+
+F1：94.047619%
+Precision：88.764045%
+Recall：100.000000%
+FPR：12.658228%
+FNR：0.000000%
+AUROC：0.9462025316
+AUPRC：0.9239766082
+
+对应 Gen+GCAD F1：91.329480%
+加入 RaSR 后 F1 提升：2.718139 个百分点
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

@@ -1,0 +1,13 @@
+US-DT Gen+GCAD 正式实验结果
+
+F1：90.358710%
+Precision：95.550576%
+Recall：85.701981%
+FPR：3.990813%
+FNR：14.298019%
+AUROC：0.9417488117
+AUPRC：0.9585462391
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

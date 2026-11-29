@@ -1,0 +1,31 @@
+{
+  "dataset": "us",
+  "source_environment": "winter",
+  "target_environment": "spring",
+  "method": "Gen+GCAD+RaSR",
+  "compression_threshold": 0.905,
+  "generator_model": "gpt-5.6-sol",
+  "detector": {
+    "epochs": 25,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "score": "max",
+    "percentile": 97.5,
+    "seed": 2024,
+    "input_feature": "action"
+  },
+  "data_directory": "data",
+  "model_directory": "models",
+  "augmentation": {
+    "relations": [
+      "C",
+      "T",
+      "S"
+    ],
+    "window": 2,
+    "temporal_decay": 0.8,
+    "semantic_attempts": 2,
+    "statistical_attempts": 2
+  }
+}

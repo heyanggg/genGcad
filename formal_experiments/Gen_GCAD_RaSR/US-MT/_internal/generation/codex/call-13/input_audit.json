@@ -1,0 +1,485 @@
+{
+  "category": "3_2",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "a842d085f47016b703d0857198adac0b0ffe0f75e382a6bc0ffcaa3b70f7ccad",
+  "actual_examples": 12,
+  "example_upper_budget": 12,
+  "origins": {
+    "J": 10,
+    "I": 2
+  },
+  "records": [
+    {
+      "id": "497:1:J3",
+      "parent_id": "497:1",
+      "parent_group": "9fff3ee8c7bb7be0f69e2f1190baed45c03765e32fc2ee23680f223e8af0e03d",
+      "origin": "J",
+      "tokens": [
+        240,
+        245,
+        240,
+        245,
+        246,
+        240,
+        245
+      ],
+      "row": [
+        3,
+        3,
+        35,
+        240,
+        3,
+        4,
+        35,
+        245,
+        3,
+        6,
+        35,
+        240,
+        3,
+        6,
+        35,
+        245,
+        3,
+        7,
+        35,
+        246,
+        3,
+        7,
+        35,
+        240,
+        4,
+        0,
+        35,
+        245
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 1,
+        "old_token": 240,
+        "new_token": 245
+      }
+    },
+    {
+      "id": "530:2:J2",
+      "parent_id": "530:2",
+      "parent_group": "cb2f6d16edd36bea7e8ac4aadd80e03886e364ac47c553152e75ecd2def70c5c",
+      "origin": "J",
+      "tokens": [
+        245
+      ],
+      "row": [
+        3,
+        0,
+        35,
+        245
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 0,
+        "old_token": 246,
+        "new_token": 245
+      }
+    },
+    {
+      "id": "531:3:J0",
+      "parent_id": "531:3",
+      "parent_group": "e1a436451e6c62e10d64f78253034405162d6f8ca69d6389cfee944e59767e7f",
+      "origin": "J",
+      "tokens": [
+        246,
+        108
+      ],
+      "row": [
+        3,
+        1,
+        35,
+        246,
+        3,
+        1,
+        15,
+        108
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 246,
+        "new_token": 108
+      }
+    },
+    {
+      "id": "532:3:J2",
+      "parent_id": "532:3",
+      "parent_group": "e54b85f1b7dedd5fb816d4f4587f04139b25f30ee1ec3c1079360678365ccad6",
+      "origin": "J",
+      "tokens": [
+        245
+      ],
+      "row": [
+        3,
+        2,
+        35,
+        245
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 0,
+        "old_token": 246,
+        "new_token": 245
+      }
+    },
+    {
+      "id": "553:1:J2",
+      "parent_id": "553:1",
+      "parent_group": "d245a8221b098ac8976ef08349f5e6c9d6c27b36477f20fda91da4a39ff51038",
+      "origin": "J",
+      "tokens": [
+        246
+      ],
+      "row": [
+        3,
+        2,
+        35,
+        246
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 0,
+        "old_token": 245,
+        "new_token": 246
+      }
+    },
+    {
+      "id": "572:6",
+      "parent_group": "66f7b5aaecd145cc36f2d0e7ac5699ffa5d66bc71eb7e6683ef20ab48dbf6fb6",
+      "parent_index": 572,
+      "tokens": [
+        246
+      ],
+      "row": [
+        3,
+        1,
+        35,
+        246
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "575:0:J1",
+      "parent_id": "575:0",
+      "parent_group": "e8c226e0bd70dcd20e22c87016e27cbb2ea32e93d9c2a6408fe48e3e5487fac2",
+      "origin": "J",
+      "tokens": [
+        67
+      ],
+      "row": [
+        3,
+        2,
+        8,
+        67
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 245,
+        "new_token": 67
+      }
+    },
+    {
+      "id": "588:0",
+      "parent_group": "12421bec7eadfafcd1631953f0e5b7f08ae2466374bdb56920810eb106673fa7",
+      "parent_index": 588,
+      "tokens": [
+        245,
+        246
+      ],
+      "row": [
+        3,
+        4,
+        35,
+        245,
+        3,
+        4,
+        35,
+        246
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "598:5:J1",
+      "parent_id": "598:5",
+      "parent_group": "237e2e80a41b49587374db18e9ec262c0a08fcd120e6266efe4e653b00338983",
+      "origin": "J",
+      "tokens": [
+        264
+      ],
+      "row": [
+        3,
+        3,
+        38,
+        264
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 245,
+        "new_token": 264
+      }
+    },
+    {
+      "id": "601:2:J0",
+      "parent_id": "601:2",
+      "parent_group": "e6ade752722b8ce212e4ed421c18ab8f9b6ca78dcce78c048fc9d5d9699ce22a",
+      "origin": "J",
+      "tokens": [
+        245,
+        207
+      ],
+      "row": [
+        3,
+        3,
+        35,
+        245,
+        3,
+        3,
+        30,
+        207
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 245,
+        "new_token": 207
+      }
+    },
+    {
+      "id": "608:1:J2",
+      "parent_id": "608:1",
+      "parent_group": "1b2d77f1447507552461b46a69c8848e023b740e0df9036eb6c42e726134e0bf",
+      "origin": "J",
+      "tokens": [
+        245,
+        245,
+        240,
+        240,
+        240,
+        245
+      ],
+      "row": [
+        3,
+        6,
+        35,
+        245,
+        3,
+        6,
+        35,
+        245,
+        3,
+        6,
+        35,
+        240,
+        4,
+        0,
+        35,
+        240,
+        4,
+        3,
+        35,
+        240,
+        4,
+        6,
+        35,
+        245
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 0,
+        "old_token": 246,
+        "new_token": 245
+      }
+    },
+    {
+      "id": "637:0:J3",
+      "parent_id": "637:0",
+      "parent_group": "93d0b74c5e097a542604e5faf8099f4ca1b85ea7a829d05d9024aaf4d13abc5b",
+      "origin": "J",
+      "tokens": [
+        245,
+        245,
+        246
+      ],
+      "row": [
+        3,
+        4,
+        35,
+        245,
+        3,
+        5,
+        35,
+        245,
+        4,
+        0,
+        35,
+        246
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "statistical_replace",
+        "position": 0,
+        "old_token": 248,
+        "new_token": 245
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Thursday",
+      "(9~12)",
+      "Television",
+      "Television:setChannel",
+      "Thursday",
+      "(12~15)",
+      "Television",
+      "Television:switch off",
+      "Thursday",
+      "(18~21)",
+      "Television",
+      "Television:setChannel",
+      "Thursday",
+      "(18~21)",
+      "Television",
+      "Television:switch off",
+      "Thursday",
+      "(21~24)",
+      "Television",
+      "Television:switch on",
+      "Thursday",
+      "(21~24)",
+      "Television",
+      "Television:setChannel",
+      "Friday",
+      "(0~3)",
+      "Television",
+      "Television:switch off"
+    ],
+    [
+      "Thursday",
+      "(0~3)",
+      "Television",
+      "Television:switch off"
+    ],
+    [
+      "Thursday",
+      "(3~6)",
+      "Television",
+      "Television:switch on",
+      "Thursday",
+      "(3~6)",
+      "Light",
+      "Light:switch on"
+    ],
+    [
+      "Thursday",
+      "(6~9)",
+      "Television",
+      "Television:switch off"
+    ],
+    [
+      "Thursday",
+      "(6~9)",
+      "Television",
+      "Television:switch on"
+    ],
+    [
+      "Thursday",
+      "(3~6)",
+      "Television",
+      "Television:switch on"
+    ],
+    [
+      "Thursday",
+      "(6~9)",
+      "Dryer",
+      "Dryer:setTimer"
+    ],
+    [
+      "Thursday",
+      "(12~15)",
+      "Television",
+      "Television:switch off",
+      "Thursday",
+      "(12~15)",
+      "Television",
+      "Television:switch on"
+    ],
+    [
+      "Thursday",
+      "(9~12)",
+      "Washer",
+      "Washer:washerOperatingState setMachineState run"
+    ],
+    [
+      "Thursday",
+      "(9~12)",
+      "Television",
+      "Television:switch off",
+      "Thursday",
+      "(9~12)",
+      "SmartLock",
+      "SmartLock:refresh refresh"
+    ],
+    [
+      "Thursday",
+      "(18~21)",
+      "Television",
+      "Television:switch off",
+      "Thursday",
+      "(18~21)",
+      "Television",
+      "Television:switch off",
+      "Thursday",
+      "(18~21)",
+      "Television",
+      "Television:setChannel",
+      "Friday",
+      "(0~3)",
+      "Television",
+      "Television:setChannel",
+      "Friday",
+      "(9~12)",
+      "Television",
+      "Television:setChannel",
+      "Friday",
+      "(18~21)",
+      "Television",
+      "Television:switch off"
+    ],
+    [
+      "Thursday",
+      "(12~15)",
+      "Television",
+      "Television:switch off",
+      "Thursday",
+      "(15~18)",
+      "Television",
+      "Television:switch off",
+      "Friday",
+      "(0~3)",
+      "Television",
+      "Television:switch on"
+    ]
+  ],
+  "prompt_sha256": "67d8b3df3f48e89eba66be1c05ffc07d18385c411147e097d64b97ff92f9a89b"
+}

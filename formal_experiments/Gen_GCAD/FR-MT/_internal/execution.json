@@ -1,0 +1,40 @@
+{
+  "scenario": "FR-MT",
+  "method": "Gen+GCAD",
+  "metrics": {
+    "f1_score": 0.994475138121547,
+    "precision": 0.989010989010989,
+    "recall": 1.0,
+    "FPR": 0.011111111111111112,
+    "FNR": 0.0,
+    "auroc": 0.9968518518518518,
+    "auprc": 0.9937728937728938,
+    "accuracy": 0.9944444444444445,
+    "TP": 90,
+    "TN": 89,
+    "FP": 1,
+    "FN": 0
+  },
+  "config": {
+    "dataset": "fr",
+    "source_environment": "single",
+    "target_environment": "multiple",
+    "method": "Gen+GCAD",
+    "compression_threshold": 0.915,
+    "generator_model": "gpt-5.6-sol",
+    "detector": {
+      "epochs": 15,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "score": "mean",
+      "percentile": 99.0,
+      "seed": 2024,
+      "input_feature": "device"
+    },
+    "data_directory": "data",
+    "model_directory": "models"
+  },
+  "data_and_model_inventory": "files.json",
+  "original_record_preserved_locally": true
+}

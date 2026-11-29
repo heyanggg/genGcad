@@ -1,0 +1,214 @@
+{
+  "category": "3",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "9bc9193b05c194d773c5aa48f333312f4dd7f323200e9d949398f8371c5ac8b5",
+  "actual_examples": 8,
+  "example_upper_budget": 8,
+  "origins": {
+    "I": 6,
+    "J": 2
+  },
+  "records": [
+    {
+      "id": "0:0",
+      "parent_group": "6e513aea0b2bc0eaeadb46c702e58d5f422a9672d95fe74b2cb464e8fbfdc57a",
+      "parent_index": 0,
+      "tokens": [
+        96
+      ],
+      "row": [
+        3,
+        2,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "2:2",
+      "parent_group": "051af5d8def0ea215bb2d295872d5f69e540f1838f60b0dfb3dee037ba8ce343",
+      "parent_index": 2,
+      "tokens": [
+        96
+      ],
+      "row": [
+        3,
+        4,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "5:0",
+      "parent_group": "cdfd447a3b6fd18dcfa3b358a4837bc0e02ed359cdddf947348bb1ec2facbe99",
+      "parent_index": 5,
+      "tokens": [
+        205
+      ],
+      "row": [
+        3,
+        2,
+        29,
+        205
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "5:0:J0",
+      "parent_id": "5:0",
+      "parent_group": "cdfd447a3b6fd18dcfa3b358a4837bc0e02ed359cdddf947348bb1ec2facbe99",
+      "origin": "J",
+      "tokens": [
+        205,
+        108
+      ],
+      "row": [
+        3,
+        2,
+        29,
+        205,
+        3,
+        2,
+        18,
+        108
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 205,
+        "new_token": 108
+      }
+    },
+    {
+      "id": "30:0",
+      "parent_group": "9e1ecb60c2f03e433716a222b55df26090983f8daa5fa824eb20597fa86db4b6",
+      "parent_index": 30,
+      "tokens": [
+        192
+      ],
+      "row": [
+        3,
+        5,
+        29,
+        192
+      ],
+      "valid": true,
+      "origin": "I"
+    },
+    {
+      "id": "30:0:J1",
+      "parent_id": "30:0",
+      "parent_group": "9e1ecb60c2f03e433716a222b55df26090983f8daa5fa824eb20597fa86db4b6",
+      "origin": "J",
+      "tokens": [
+        89
+      ],
+      "row": [
+        3,
+        5,
+        16,
+        89
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 192,
+        "new_token": 89
+      }
+    },
+    {
+      "id": "35:0",
+      "parent_group": "6f016b68ec4e572b6fbcb4de8536b55670f333914fbd8b22c8afb5b26f98e1f7",
+      "parent_index": 35,
+      "tokens": [
+        96
+      ],
+      "row": [
+        3,
+        3,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "42:0",
+      "parent_group": "f799d314db74c8bf51902afcd04a2d1d47269cbc0d1125a42ed57120b3925d70",
+      "parent_index": 42,
+      "tokens": [
+        205
+      ],
+      "row": [
+        3,
+        3,
+        29,
+        205
+      ],
+      "valid": true,
+      "origin": "I"
+    }
+  ],
+  "text_examples": [
+    [
+      "Thursday",
+      "(6~9)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Thursday",
+      "(12~15)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Thursday",
+      "(6~9)",
+      "Television",
+      "Television:volumeDown"
+    ],
+    [
+      "Thursday",
+      "(6~9)",
+      "Television",
+      "Television:volumeDown",
+      "Thursday",
+      "(6~9)",
+      "Other",
+      "Other:perfectpiano41701.boundaryIntruderAlarm setSecuritySystem"
+    ],
+    [
+      "Thursday",
+      "(15~18)",
+      "Television",
+      "Television:audioMute unmute"
+    ],
+    [
+      "Thursday",
+      "(15~18)",
+      "NetworkAudio",
+      "NetworkAudio:mute"
+    ],
+    [
+      "Thursday",
+      "(9~12)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Thursday",
+      "(9~12)",
+      "Television",
+      "Television:volumeDown"
+    ]
+  ],
+  "prompt_sha256": "91145fea607b5821f83e87e412d5ccc74474d09da1937cf7d49b66a71c9035bb"
+}

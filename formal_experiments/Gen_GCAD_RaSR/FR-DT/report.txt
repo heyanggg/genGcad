@@ -1,0 +1,16 @@
+FR-DT Gen+GCAD+RaSR 正式实验结果
+
+F1：99.166667%
+Precision：98.347107%
+Recall：100.000000%
+FPR：1.680672%
+FNR：0.000000%
+AUROC：1.0000000000
+AUPRC：1.0000000000
+
+对应 Gen+GCAD F1：97.192445%
+加入 RaSR 后 F1 提升：1.974222 个百分点
+
+数据：data/
+模型：models/
+详细运行记录：_internal/

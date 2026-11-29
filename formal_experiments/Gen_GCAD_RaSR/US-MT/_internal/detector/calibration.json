@@ -1,0 +1,9 @@
+{
+  "threshold": 5.7170675427187375e-05,
+  "recipe": "reference",
+  "normal_count": 321,
+  "in_sample_calibration": true,
+  "new_codex_calls": 0,
+  "source_checkpoint": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/stability-us-mt-20261126/B3/detector.pth",
+  "checkpoint_sha256": "46164074ff7b9861c10a79440414a00e42a3abe20be5957bfbe3383ada4e28fd"
+}

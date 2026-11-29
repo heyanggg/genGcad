@@ -1,0 +1,4 @@
+{
+  "type": "TypeError",
+  "error": "data must be str, not NoneType"
+}
