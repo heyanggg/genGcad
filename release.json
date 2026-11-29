@@ -1,34 +1,80 @@
 {
-  "archive": "smartgen-formal-17-core-20261129.zip",
+  "groups": 18,
+  "Gen_GCAD_group_count": 9,
+  "Gen_GCAD_RaSR_group_count": 9,
   "archives": [
     {
       "archive": "smartgen-formal-17-core-20261129.zip",
       "bytes": 1079134045,
       "sha256": "fa20814bf91427294d975db23ed17298d1ba489fb969a33d217d4a11a01c0609",
-      "role": "project_RaSR_8_shared_assets"
+      "role": "project_RaSR_8_shared_assets",
+      "url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-17-portable-20261129/smartgen-formal-17-core-20261129.zip"
     },
     {
       "archive": "smartgen-formal-17-gen-gcad-20261129.zip",
       "bytes": 1195992144,
       "sha256": "fb7d33c8e70ca6e25af1e4908a3e3e513c68516bec6792baf868accfea10c044",
-      "role": "Gen_GCAD_9_results"
+      "role": "Gen_GCAD_9_results",
+      "url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-17-portable-20261129/smartgen-formal-17-gen-gcad-20261129.zip"
+    },
+    {
+      "archive": "smartgen-formal-18-fr-mt-20261129.zip",
+      "bytes": 133645070,
+      "sha256": "65ee2107fedcba6d44fdba64676326150c2ba8c8452ae0e5e3a85a201663fed8",
+      "role": "FR_MT_increment",
+      "url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-18-fr-mt-20261129/smartgen-formal-18-fr-mt-20261129.zip"
     }
   ],
-  "bytes": 2275126189,
-  "uncompressed_bytes": 2503017647,
-  "bundle_set_sha256": "8954de71c2fde80d20ad4bb103fa73d771e1ad6f99d350da5b8749d5cdac25e6",
-  "groups": 17,
-  "Gen_GCAD_group_count": 9,
-  "Gen_GCAD_RaSR_group_count": 8,
-  "zip_crc_verified": true,
-  "project_code_files": 67,
-  "layout": "project_code_at_root_results_in_formal_experiments",
-  "Gen_GCAD_groups_included": true,
-  "other_experiments_included": false,
-  "files": 3135,
-  "release_tag": "smartgen-formal-17-portable-20261129",
+  "bytes": 2408771259,
+  "incremental_bytes": 133645070,
   "branch": "codex/smartgen-gcad-rasr",
-  "download_base": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-17-portable-20261129/",
-  "availability": "published",
-  "release_url": "https://github.com/heyanggg/genGcad/releases/tag/smartgen-formal-17-portable-20261129"
+  "release_tag": "smartgen-formal-18-fr-mt-20261129",
+  "availability": "uploading_FR_MT_increment",
+  "overlay_files": [
+    {
+      "path": "formal_experiments/directory.txt",
+      "base_sha256": "949a5b044384883e6c2e38a50e3c8adf57edee5bb07840c2522700ecce16f2e6",
+      "new_sha256": "b694085fa444cc7ef67c50a68c4de78210d4958f874a4c0c1f6e7bd172d4f74f"
+    },
+    {
+      "path": "formal_experiments/index.html",
+      "base_sha256": "52d415b42e10625c5c78107bc51f84d067bdbeb3088fe3be30f1be3011e4dadf",
+      "new_sha256": "293c557dbdf2e803449083444a10ce6feee6ec31eb37b64803c339397d958c0f"
+    },
+    {
+      "path": "formal_experiments/results.json",
+      "base_sha256": "e3ce09b8cf3f94f97284a6f04fc9432d9346cd59781b4ecc9e4b27f1579add67",
+      "new_sha256": "59859911a37b51c8651b24198389be4cfea8bc6d3310244238aa3b30945feb17"
+    },
+    {
+      "path": "formal_experiments/usage.txt",
+      "base_sha256": "fbe2ce279a2c55fc2501d8355e3624d67c96ac8302863f322a3489c9651709a7",
+      "new_sha256": "4fc1cc79493f24969268b07f6f6a86ca161de7fc6f1e94c8b45605c11b275d28"
+    },
+    {
+      "path": "README.md",
+      "base_sha256": "e9b8fa6fa6b8ced6e04b9fc7e48aa6977799849618f9b293f6d49f2a68dcae38",
+      "new_sha256": "bbb01768993ac32f780b2017a0fdd993143290b58f01521fc0c85c5cc96e220b"
+    },
+    {
+      "path": "configs/portable.json",
+      "base_sha256": "87ee5d0d0e9bb9614675da6fbbf5fd191302f1a30b771a3c70cd8e5c646b0dec",
+      "new_sha256": "7153f9abd812d034be38fd437c6c57a19814d044810f6ad2f5d790cff67f1188"
+    },
+    {
+      "path": "docs/MIGRATION.md",
+      "base_sha256": "36cd9002791adad6014fdbbdb58306866a14b95c68c34bf9bfc9f3ec07cb10b7",
+      "new_sha256": "a01cb898dd19c6fb42b463223ff8139cbb721555fe79bfc1f44c1c85f6340de7"
+    },
+    {
+      "path": "formal_experiments/_internal/release-manifest.json",
+      "base_sha256": "4460f13c152f5496f2184c7e69e4076edb11fea00eedd377e5d0a20492f843cd",
+      "new_sha256": "46817eccd576805348c6332be3c3e06ecdbbae9354d514178e53254482f8668e"
+    }
+  ],
+  "base_manifest": {
+    "path": "formal_experiments/_internal/base-17-release-manifest.json",
+    "sha256": "4460f13c152f5496f2184c7e69e4076edb11fea00eedd377e5d0a20492f843cd"
+  },
+  "selected_FR_MT_F1": 0.9836065573770492
 }

@@ -1,0 +1,23 @@
+{
+  "input_lengths": {
+    "10": 90
+  },
+  "batch_sizes": {
+    "1": 90
+  },
+  "first_actual_forward_sample": [
+    29,
+    29,
+    29,
+    16,
+    13,
+    29,
+    222,
+    222,
+    222,
+    222
+  ],
+  "constructed_model_classes": [
+    "models1.TransformerAutoencoder"
+  ]
+}

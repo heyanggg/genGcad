@@ -1,3 +1,2 @@
-查看 index.html 或 results.json。
-统一入口 python smartgen.py --help；迁移步骤 docs/MIGRATION.md；命令说明 docs/COMMANDS.md。
-python smartgen.py verify --full 仅校验，不运行实验。
+先看index.html或results.json。恢复18组使用tools/restore_incremental.py。
+FR-MT保存原始98.3607%结果。已有17组数据不变，后续尝试不发布。

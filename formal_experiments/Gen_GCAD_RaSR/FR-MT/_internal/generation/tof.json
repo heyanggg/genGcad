@@ -1,0 +1,13 @@
+{
+  "result": {
+    "input_count": 90,
+    "first_pass_count": 87,
+    "final_count": 90,
+    "output_path": "filter_data/fr/multiple/fr_multiple_generation_SPPC_th=0.915_formal-B3-s2024_seq_filter_true.pkl"
+  },
+  "final_path": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/runtime/filter_data/fr/multiple/fr_multiple_generation_SPPC_th=0.915_formal-B3-s2024_seq_filter_true.pkl",
+  "files_sha256": {
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/runtime/filter_data/fr/multiple/fr_multiple_generation_SPPC_th=0.915_formal-B3-s2024_seq_filter_true.pkl": "91831b53ae1f497eb8557423fd7c2d1825719939c83c49f3bd79a699a4367837",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/tof-decisions.json": "00e616717c4b3bb15ac7acd7ce813e19c55679cf9af36bcbe9f1cd5568b8a782"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "category": "4_1",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "d99651a2a20201b8bd8ead2fe859542c2ef8c636052d3fe1ffe1d3192f6cd1f2",
+  "actual_examples": 4,
+  "example_upper_budget": 4,
+  "origins": {
+    "I": 2,
+    "J": 2
+  },
+  "records": [
+    {
+      "id": "216:3",
+      "parent_group": "dc77306e0dd1d2eec408c48d8f26314e645b9548e4ca92099dba78bfe50424b6",
+      "parent_index": 216,
+      "tokens": [
+        96
+      ],
+      "row": [
+        4,
+        6,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "235:1",
+      "parent_group": "6f016b68ec4e572b6fbcb4de8536b55670f333914fbd8b22c8afb5b26f98e1f7",
+      "parent_index": 235,
+      "tokens": [
+        96
+      ],
+      "row": [
+        4,
+        2,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    },
+    {
+      "id": "269:1:J0",
+      "parent_id": "269:1",
+      "parent_group": "219b0c20df6af654ededfca17e69fc5fc51a474cb38dc8802403b6dcb7872501",
+      "origin": "J",
+      "tokens": [
+        205,
+        109
+      ],
+      "row": [
+        4,
+        3,
+        29,
+        205,
+        4,
+        3,
+        18,
+        109
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_insert",
+        "position": 0,
+        "old_token": 205,
+        "new_token": 109
+      }
+    },
+    {
+      "id": "283:0:J1",
+      "parent_id": "283:0",
+      "parent_group": "eb8a4040d646da4ded3aeaeec72f26bd50e9745def8ee5e2bf6a4f54b25aa374",
+      "origin": "J",
+      "tokens": [
+        102
+      ],
+      "row": [
+        4,
+        0,
+        18,
+        102
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 205,
+        "new_token": 102
+      }
+    }
+  ],
+  "text_examples": [
+    [
+      "Friday",
+      "(18~21)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Friday",
+      "(6~9)",
+      "Other",
+      "None:location"
+    ],
+    [
+      "Friday",
+      "(9~12)",
+      "Television",
+      "Television:volumeDown",
+      "Friday",
+      "(9~12)",
+      "Other",
+      "Other:refresh refresh"
+    ],
+    [
+      "Friday",
+      "(0~3)",
+      "Other",
+      "Other:colorTemperature setColorTemperature"
+    ]
+  ],
+  "prompt_sha256": "e046365cc51c6b4fffa1247732e7b0692f3746c13a4376f61b421e2b4a0a4723"
+}

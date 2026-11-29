@@ -1,6 +1,8 @@
 {
-  "schema_version": 2,
-  "repository": "https://github.com/heyanggg/genGcad",
+  "schema_version": 3,
+  "selected_group_count": 18,
+  "Gen_GCAD_group_count": 9,
+  "Gen_GCAD_RaSR_group_count": 9,
   "formal_groups": [
     {
       "id": "SP-ST-Gen_GCAD",
@@ -355,10 +357,28 @@
       },
       "Gen_GCAD_F1": 0.9719244512506381,
       "F1提升_百分点": 1.9742215416028608
+    },
+    {
+      "id": "FR-MT-Gen_GCAD_RaSR",
+      "scenario": "FR-MT",
+      "method": "Gen+GCAD+RaSR",
+      "status": "正式实验组",
+      "metrics": {
+        "f1_score": 0.9836065573770492,
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "FPR": 0.03333333333333333,
+        "FNR": 0.0,
+        "auroc": 0.9715432098765432,
+        "auprc": 0.9639435265320395,
+        "accuracy": 0.9833333333333333,
+        "TP": 90.0,
+        "TN": 87.0,
+        "FP": 3.0,
+        "FN": 0.0
+      },
+      "Gen_GCAD_F1": 0.994475138121547
     }
   ],
-  "selected_group_count": 17,
-  "Gen_GCAD_group_count": 9,
-  "Gen_GCAD_RaSR_group_count": 8,
   "overview": "formal_experiments/results.json"
 }

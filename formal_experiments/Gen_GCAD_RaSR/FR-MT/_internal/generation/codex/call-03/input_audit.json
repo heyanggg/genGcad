@@ -1,0 +1,67 @@
+{
+  "category": "2_1",
+  "seed": 2024,
+  "arm": "B3",
+  "source_template_sha256": "2b2b4d7214c246fad6bcafb981f9cdd8d6f97d20c52c39c3a44ad47c99fdf95c",
+  "actual_examples": 2,
+  "example_upper_budget": 2,
+  "origins": {
+    "J": 1,
+    "I": 1
+  },
+  "records": [
+    {
+      "id": "316:1:J1",
+      "parent_id": "316:1",
+      "parent_group": "9ae40a2674c87564dc9152573fd34e6d26de0236adcd486b4d1c29a6495c9024",
+      "origin": "J",
+      "tokens": [
+        12
+      ],
+      "row": [
+        2,
+        3,
+        0,
+        12
+      ],
+      "valid": true,
+      "edit": {
+        "operation": "semantic_replace",
+        "position": 0,
+        "old_token": 205,
+        "new_token": 12
+      }
+    },
+    {
+      "id": "324:1",
+      "parent_group": "cef6afaa2eecb7f9b51822d3ea134ea9a8478362ad135d7b90361463189f0e32",
+      "parent_index": 324,
+      "tokens": [
+        96
+      ],
+      "row": [
+        2,
+        0,
+        18,
+        96
+      ],
+      "valid": false,
+      "origin": "I"
+    }
+  ],
+  "text_examples": [
+    [
+      "Wednesday",
+      "(9~12)",
+      "AirConditioner",
+      "AirConditioner:temperatureDown"
+    ],
+    [
+      "Wednesday",
+      "(0~3)",
+      "Other",
+      "None:location"
+    ]
+  ],
+  "prompt_sha256": "bce31491534c5c0b59221a66703052b1de0e1ee377b09f93ee1d365811fcf4ae"
+}

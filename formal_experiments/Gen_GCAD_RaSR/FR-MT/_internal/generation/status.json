@@ -1,0 +1,9 @@
+{
+  "status": "queued",
+  "categories": 9,
+  "seed": 2024,
+  "actual_prompt_examples": 176,
+  "example_upper_budget": 176,
+  "J_prompt_examples": 95,
+  "selection_shared_frozen": true
+}

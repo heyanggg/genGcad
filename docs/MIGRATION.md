@@ -1,5 +1,14 @@
 # 换电脑恢复指南
 
+当前为18组版本。先 clone `codex/smartgen-gcad-rasr` 分支，将17组基础Release的两个ZIP和FR-MT Release的补充ZIP放在项目上一级目录，再执行：
+
+```bash
+python tools/restore_incremental.py --metadata release.json --directory ..
+python smartgen.py verify --full
+```
+
+如果已经恢复过17组，只下载FR-MT补充包，在恢复命令中添加 `--increment-only` 即可，不必重新下载旧包。具体下载位置和更新步骤见 [FR-MT补充包说明](FR_MT_RELEASE.txt)。下文保留17组基础包的环境安装与运行说明；18组版本优先使用上面的增量恢复入口。
+
 统一入口是项目根目录的 `smartgen.py`。不必恢复旧电脑的用户名、目录或 Git 历史。
 当前项目为 Gen+GCAD+RaSR；没有独立 RaSR 再生成器。
 

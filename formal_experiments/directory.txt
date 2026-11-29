@@ -1,28 +1,21 @@
-17组正式实验迁移目录
+18组正式实验
+9组Gen+GCAD、9组Gen+GCAD+RaSR
 
-9组 Gen+GCAD + 8组 Gen+GCAD+RaSR，均含完整数据、模型、报告和配置。
-
-formal_experiments/
-  results.json
-  index.html
-  Gen_GCAD/SP-ST/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD/SP-DT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD/SP-MT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD/US-ST/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD/US-DT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD/US-MT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD/FR-ST/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD/FR-DT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD/FR-MT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD_RaSR/SP-ST/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD_RaSR/SP-DT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD_RaSR/SP-MT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD_RaSR/US-ST/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD_RaSR/US-DT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD_RaSR/US-MT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD_RaSR/FR-ST/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  Gen_GCAD_RaSR/FR-DT/  report.txt  result.json  config.json  files.json  data/  models/  _internal/
-  datasets/  共用源数据、固定测试数据及关系增强数据
-  _internal/  完整执行记录与校验清单
-../SmartGen/  原项目代码，与结果目录分开
-../rasr_research/  实验运行脚本
+SP-ST Gen+GCAD F1=97.112156%
+SP-DT Gen+GCAD F1=98.442008%
+SP-MT Gen+GCAD F1=91.329480%
+US-ST Gen+GCAD F1=95.337463%
+US-DT Gen+GCAD F1=90.358710%
+US-MT Gen+GCAD F1=94.174615%
+FR-ST Gen+GCAD F1=96.174863%
+FR-DT Gen+GCAD F1=97.192445%
+FR-MT Gen+GCAD F1=99.447514%
+SP-ST Gen+GCAD+RaSR F1=98.201936%
+SP-DT Gen+GCAD+RaSR F1=99.128414%
+SP-MT Gen+GCAD+RaSR F1=94.047619%
+US-ST Gen+GCAD+RaSR F1=95.974543%
+US-DT Gen+GCAD+RaSR F1=92.300557%
+US-MT Gen+GCAD+RaSR F1=95.250816%
+FR-ST Gen+GCAD+RaSR F1=98.876404%
+FR-DT Gen+GCAD+RaSR F1=99.166667%
+FR-MT Gen+GCAD+RaSR F1=98.360656%

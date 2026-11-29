@@ -2,11 +2,11 @@
 
 在 SmartGen 的行为数据生成流程中结合 GCAD 关系建模与 RaSR 多关系增强。
 
-本项目发布17组正式实验：9组 Gen+GCAD 和8组 Gen+GCAD+RaSR，覆盖 SP、US、FR 数据集的季节、时段和人数迁移任务。全部组的报告、配置、数据和模型均随迁移版保存。
+本项目收录18组正式实验：9组 Gen+GCAD 和9组 Gen+GCAD+RaSR，覆盖 SP、US、FR 数据集的季节、时段和人数迁移任务。报告、配置、数据和模型随可迁移版保存；FR-MT 收录原始 B3 的 F1 98.3607% 结果。
 
 ## 实验结果
 
-| 场景 | Gen+GCAD F1 | Gen+GCAD+RaSR F1 | 提升（百分点） |
+| 场景 | Gen+GCAD F1 | Gen+GCAD+RaSR F1 | 变化（百分点） |
 |---|---:|---:|---:|
 | SP-ST | 97.112156% | [98.201936%](formal_experiments/Gen_GCAD_RaSR/SP-ST/report.txt) | +1.089781 |
 | SP-DT | 98.442008% | [99.128414%](formal_experiments/Gen_GCAD_RaSR/SP-DT/report.txt) | +0.686406 |
@@ -16,6 +16,7 @@
 | US-MT | 94.174615% | [95.250816%](formal_experiments/Gen_GCAD_RaSR/US-MT/report.txt) | +1.076201 |
 | FR-ST | 96.174863% | [98.876404%](formal_experiments/Gen_GCAD_RaSR/FR-ST/report.txt) | +2.701541 |
 | FR-DT | 97.192445% | [99.166667%](formal_experiments/Gen_GCAD_RaSR/FR-DT/report.txt) | +1.974222 |
+| FR-MT | 99.447514% | [98.360656%](formal_experiments/Gen_GCAD_RaSR/FR-MT/report.txt) | -1.086858 |
 
 ST：冬季→春季；DT：白天→夜间；MT：单人→多人。
 
@@ -32,16 +33,28 @@ tools/                            # 结果整理和受控上传工具
 formal_experiments/
 ├── results.json / index.html / directory.txt
 ├── Gen_GCAD/                     # 9组正式实验
-├── Gen_GCAD_RaSR/                # 8组，每组包含报告、配置、数据与模型
-├── datasets/                     # 17组所需的共用数据与语义向量
+├── Gen_GCAD_RaSR/                # 9组，每组包含报告、配置、数据与模型
+├── datasets/                     # 正式实验所需的共用数据与语义向量
 └── _internal/                    # 运行记录及文件校验清单
 ```
 
 ## 数据与模型
 
-GitHub 仓库保存代码、报告、指标和配置。同版本 Release 的两个互补ZIP共同保存17组所需数据、模型及代码：`smartgen-formal-17-core-20261129.zip`（代码、共享资源及8组RaSR）和 `smartgen-formal-17-gen-gcad-20261129.zip`（9组Gen+GCAD）。两个包均需下载并恢复到同一目录。代码与结果分开，不复制第二套代码；其他实验和未采用消融不上传。本轮仅本地准备，尚未上传。
+GitHub 仓库保存代码、报告、指标和配置。已有17组基础包保持不变，FR-MT 使用新增补充包保存：
 
-计划仓库 `heyanggg/genGcad`，发布分支 `codex/smartgen-gcad-rasr`。只 clone 不含大文件，须下载同版本 Release 的两个ZIP；也可将两者依次解压到同一全新空目录，不必先 clone。
+- 基础 Release `smartgen-formal-17-portable-20261129`：下载 `smartgen-formal-17-core-20261129.zip` 和 `smartgen-formal-17-gen-gcad-20261129.zip`。
+- FR-MT Release `smartgen-formal-18-fr-mt-20261129`：下载 `smartgen-formal-18-fr-mt-20261129.zip`。
+
+新电脑需要三个包；已恢复17组的电脑只需补充第三个包。完整文件清单、下载地址及SHA256见根目录 `release.json`。本次只上传指定的FR-MT原始结果，不包含后续尝试。项目代码与结果分开保存。
+
+仓库 `heyanggg/genGcad`，发布分支 `codex/smartgen-gcad-rasr`。只 clone 不含大文件。将三个ZIP放到项目上一级目录，在项目根目录执行：
+
+```bash
+python tools/restore_incremental.py --metadata release.json --directory ..
+python smartgen.py verify --full
+```
+
+恢复器会先校验三个包，只更新清单中明确记录的旧版文件；不覆盖无法识别的本地修改。已经恢复17组的电脑可添加 `--increment-only`，只校验现有数据并读取新补充包，不需要保留或重新下载两个旧ZIP，详见 [FR-MT补充包说明](docs/FR_MT_RELEASE.txt)。
 
 ## 使用
 
@@ -72,6 +85,6 @@ python smartgen.py evaluate --scenario SP-ST --limit 32 --output runs/restore-ch
 
 - [换电脑恢复指南](docs/MIGRATION.md)：下载、安装、恢复、检查、故障处理及可选离线环境搬迁。
 - [完整命令手册](docs/COMMANDS.md)：复用数据继续训练、完整 B3、预算、输出目录。
-- [待上传安排](docs/PUBLICATION.md)：分支、附件、上传范围与后续清理。
+- [17组基础包发布安排](docs/PUBLICATION.md)：保留基础包的分支与附件记录；当前18组增量恢复见上述补充包说明。
 
 基础流程与命名参考 [SmartGen](https://github.com/horizonsinzqs/SmartGen)。

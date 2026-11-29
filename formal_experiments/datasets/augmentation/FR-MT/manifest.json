@@ -1,0 +1,42 @@
+{
+  "dataset": "fr",
+  "source_environment": "single",
+  "config": {
+    "window": 2,
+    "decay": 0.8,
+    "max_events": 10,
+    "semantic_variants": 2,
+    "statistical_variants": 2,
+    "seed": 2024,
+    "validation_ratio": 0.1
+  },
+  "source_count": 1993,
+  "train_count": 1811,
+  "validation_count": 182,
+  "B3_J_count": 2693,
+  "operation_counts": {
+    "semantic_insert": 903,
+    "semantic_replace": 903,
+    "statistical_replace": 887
+  },
+  "skipped": {
+    "duplicate_or_unchanged_variant": 737,
+    "invalid_or_overlength_parent": 908,
+    "no_positive_relation": 182
+  },
+  "input_sha256": {
+    "/home/heyang/projects/SmartGen_GCAD/SmartGen/IoT_data/fr/single/trn.pkl": "e9cc00ae510b531dfd087801ae1ab5138235469f5aad421fad422f0a9ea83b5f",
+    "/home/heyang/projects/SmartGen_GCAD/SmartGen/IoT_data/fr/single/split_trn.pkl": "c96a010506017224c575d79dd43b0ec5d09ceb4a7cd8fd377f817a9d558a38fd",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/relation_research/embeddings/rasr-raw-v1/fr_embeddings.json": "de39081b4e1cb1e25c35e2980ee79f0ea512c220e2a1dd97ebc307b5abf8f537",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/SmartGen/rasr.py": "781fa15a3ec3c0e50d31c25fe1395c55a979e8cef7832c1fc298daee108b0222"
+  },
+  "output_sha256": {
+    "I.pkl": "c863505f40db65390bda8c9ba0e0418403e7d3f3a62b884934158c66b660d3c3",
+    "B3_J.pkl": "6c1554a2c961ed23e63456ba8572a01a7d16835c67f3f83359cccb55cfde3091",
+    "relations.npz": "e9cbe8730ef7ca1fd6f92fb1388fd76c63be329df538a356bf2120af11ca448e",
+    "split.json": "a03bd145b13c98f024b632d1f95c414048f7a15752bc8b39594d0fc2dd4e7992"
+  },
+  "adaptation": "Only B3 is requested: keep its valid existing-algorithm variants, no downsampling to unrun B1/B2 arms. No RaSR algorithm or parameters changed.",
+  "test_or_target_data_used": false,
+  "new_codex_calls": 0
+}

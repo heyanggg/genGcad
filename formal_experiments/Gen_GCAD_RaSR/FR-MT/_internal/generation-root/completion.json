@@ -1,0 +1,40 @@
+{
+  "completed": true,
+  "above_historical": false,
+  "metrics": {
+    "TP": 90.0,
+    "TN": 87.0,
+    "FP": 3.0,
+    "FN": 0.0,
+    "FPR": 0.03333333333333333,
+    "FNR": 0.0,
+    "recall": 1.0,
+    "precision": 0.967741935483871,
+    "accuracy": 0.9833333333333333,
+    "f1_score": 0.9836065573770492,
+    "auroc": 0.9715432098765432,
+    "auprc": 0.9639435265320395
+  },
+  "new_baseline_Codex_calls": 0,
+  "actual_B3_calls": 9,
+  "new_detector_fits": 1,
+  "parameter_search": false,
+  "RaSR_changed": false,
+  "new_environment_or_download": false,
+  "github_uploaded": false,
+  "original_source_project_read_only": true,
+  "files_sha256": {
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/protocol.json": "9c523414cabcd7028cf592b97ddc5a946690a3f286098068a46eece154477342",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/generation-lock.json": "419c750b97620675cd82531b175b3bf41560bfcb67151bd3599a58e0f0765af2",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/prompt-proof.json": "19434909a73d0878f228960e269f31fa26d5361e03ab2b5d18155522e57078dc",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/detector-lock.json": "5d7ecfab056a0dd8fd932d59f5ef7b5808c2d424e212676fea843bea6254db78",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/saved-entry.json": "0ee10051175f51767711c19d630dd13f8d85c4a8f112af1d3b020e2e61a815d5",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/result.json": "8b511b17e45e04b7ea9a980aeadfb02e03722ae54911986caf7b9e57b2956efd",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/tof.json": "c23be60fe6b21366cc85af09b282bb46b745b9979056d357be0a723c95226da9",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/tof-decisions.json": "00e616717c4b3bb15ac7acd7ce813e19c55679cf9af36bcbe9f1cd5568b8a782",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/detector/calibration.json": "4c6f4a7a38aadde6d58f570e6f84eb942242c2605063d86359f329bb0f2ffa1e",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/detector/training-trace.json": "cb9b337aec2c3aa1675ed4ed143de289f9f542e8a8e2c2779189f02d8b553863",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/detector/calibration-trace.json": "93707062ea383af8f976b4c5b5904264562642355deed0656e9e395ba4dd9295"
+  },
+  "limitations": "One generation/seed only, target previously exposed during cross-dataset audit. Historical model reused, same training/calibration recipe not bitwise old runtime reproduction. Full-pool p99 is in-sample, not independent validation. Device-input ambiguity ceiling already equals historical F1; do not force improvement or tune on target. No independent regenerator, CBRT, new model, source-calibration or float tolerance. No uploads unless strictly above historical."
+}

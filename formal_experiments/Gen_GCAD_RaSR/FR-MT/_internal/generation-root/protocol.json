@@ -1,0 +1,261 @@
+{
+  "version": "FR-MT-single-B3-historical-full-pool-p99-v1",
+  "source_environment": "single",
+  "authority": "Human approved final FR-MT B3 under original formal protocol, no promise of exceeding99.45%, retain failures locally.",
+  "datasets": {
+    "fr": {
+      "archive": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024",
+      "reference_config": {
+        "dataset": "fr",
+        "original_environment": "single",
+        "target_environment": "multiple",
+        "method": "SPPC",
+        "threshold": 0.915,
+        "model": "gpt-5.6-sol",
+        "run_id": "seed2024_gcad_h2_original",
+        "experiment_seed": 2024,
+        "gcad_seeds": [
+          2024,
+          2025,
+          2026
+        ],
+        "gcad_history": 2,
+        "gcad_epochs": 50,
+        "gcad_mode": "require",
+        "codex_reasoning_effort": "none",
+        "prompt_profile": "original",
+        "artifact_model": "gpt-5.6-sol__seed2024_gcad_h2_original",
+        "validation_percentile": 99.0
+      },
+      "reference_metrics": {
+        "dataset": "fr",
+        "environment": "multiple",
+        "method": "SPPC",
+        "generator_model": "gpt-5.6-sol__seed2024_gcad_h2_original",
+        "generation_threshold": 0.915,
+        "validation_percentile": 99.0,
+        "seed": 2024,
+        "generated_sequence_count": 107,
+        "training_sequence_count": 107,
+        "validation_sequence_count": 107,
+        "normal_test_count": 90,
+        "attack_test_count": 90,
+        "detection_threshold": 0.00020209409500239416,
+        "metrics": {
+          "TP": 90,
+          "TN": 89,
+          "FP": 1,
+          "FN": 0,
+          "FPR": 0.011111111111111112,
+          "FNR": 0.0,
+          "recall": 1.0,
+          "precision": 0.989010989010989,
+          "accuracy": 0.9944444444444445,
+          "f1_score": 0.994475138121547
+        }
+      },
+      "categories": [
+        {
+          "category": "0",
+          "day": 0,
+          "examples": 18,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_0.txt",
+          "sha256": "eb8ee3031c042ad0f6f5a61c816b8ebf35499b44f3dd5fb72e00f650ecd5bf52"
+        },
+        {
+          "category": "1",
+          "day": 1,
+          "examples": 21,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_1.txt",
+          "sha256": "e7625c9ded6a598b60e2a20088eecde2a2175d676bf9ee5dbe1abdc83805f116"
+        },
+        {
+          "category": "2_0",
+          "day": 2,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_2_0.txt",
+          "sha256": "54dd87cf2062ecdc946e37415630f91a48a88670fbecab352af801f0f9406506"
+        },
+        {
+          "category": "2_1",
+          "day": 2,
+          "examples": 2,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_2_1.txt",
+          "sha256": "2b2b4d7214c246fad6bcafb981f9cdd8d6f97d20c52c39c3a44ad47c99fdf95c"
+        },
+        {
+          "category": "3",
+          "day": 3,
+          "examples": 24,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_3.txt",
+          "sha256": "87288d4f6f074adb8fadeb8a9b758ea49bab2ec49c339211a49bac09c885284b"
+        },
+        {
+          "category": "4_0",
+          "day": 4,
+          "examples": 30,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_4_0.txt",
+          "sha256": "d2ed09aca38b9587ea46dc8aa40cfad89557433902580fb0b8c32529c1be73b6"
+        },
+        {
+          "category": "4_1",
+          "day": 4,
+          "examples": 4,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_4_1.txt",
+          "sha256": "d99651a2a20201b8bd8ead2fe859542c2ef8c636052d3fe1ffe1d3192f6cd1f2"
+        },
+        {
+          "category": "5",
+          "day": 5,
+          "examples": 19,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_5.txt",
+          "sha256": "b707704edf0e66fbe033fb2a77c02a35aa569099f604098cc86977f69fc8b527"
+        },
+        {
+          "category": "6",
+          "day": 6,
+          "examples": 28,
+          "path": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/generation/run_record/prompts/category_6.txt",
+          "sha256": "bf7fa39c6ed3836a1fd7fa8a96d4cdc1b36b15ce9a6f646f3eec52b0cb0c0bc9"
+        }
+      ],
+      "day_example_budget": {
+        "0": 18,
+        "1": 21,
+        "2": 32,
+        "3": 24,
+        "4": 34,
+        "5": 19,
+        "6": 28
+      },
+      "calls_per_run": 9,
+      "examples_per_run": 176,
+      "prepared_source": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/b3-source-20261126/fr-single/prepared",
+      "ssc_checkpoint": "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/ssc/model.pth",
+      "ssc_checkpoint_sha256": "52f5567b0e6253d3cfd74c774286b533b46892232b77c97e108600cc86e1b909",
+      "historical_generation": {
+        "tof": {
+          "input_count": 111,
+          "first_pass_count": 94,
+          "final_count": 107,
+          "intermediates_preserved": true
+        }
+      },
+      "historical_gcad": {
+        "status": "ready",
+        "artifact_fingerprint": "12d72438232cd701ac229a3fe40d160523451ad2b7020a6103a31262fc4bf22b",
+        "relationship_count": 1,
+        "path": "artifacts/gcad/fr/single/preflight_history2.json",
+        "mode": "require",
+        "guidance_enabled": true
+      },
+      "gcad_comparison_state": {
+        "guidance_enabled": true,
+        "archived_mode": "require",
+        "interpretation": "Original enabled GCAD guidance preserved"
+      },
+      "detector_validation_percentile": 99
+    }
+  },
+  "seeds": [
+    2024
+  ],
+  "arms": [
+    "B3"
+  ],
+  "detector": {
+    "epochs": 15,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "seed": 2024,
+    "input_field": 2,
+    "input_width": 10,
+    "vocabulary_size": 223,
+    "percentile": 99,
+    "train_on_complete_final_TOF_pool": true,
+    "calibrate_on_same_complete_pool": true,
+    "independent_calibration": false,
+    "score": "original mean valid-token reconstruction CE",
+    "prediction": "score>=threshold",
+    "rtol": 0.0,
+    "atol": 0.0,
+    "shuffle": false,
+    "US_source_calibration": false,
+    "US_boundary_tolerance": false,
+    "parameter_search": false
+  },
+  "tof": {
+    "epochs": 10,
+    "seed": 2024,
+    "paired_restoration_seed": null,
+    "algorithm": "Original IQR and add-one restoration, unchanged legacy RNG semantics"
+  },
+  "selection": "Original archived source-trained train-mode joint I+J greedy SSC, no origin quota; actual SSC samples, no refill",
+  "GSS_GCAD": "Original real-source archived prompt blocks unchanged outside examples; GCAD h2 and1 relationship, no recount from J",
+  "codex": {
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "none",
+    "sampling_seed_available": false
+  },
+  "repetitions": 1,
+  "new_baseline_generation_calls": 0,
+  "new_B3_generation_calls": 9,
+  "baseline_cached_scores": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/cross-mt-audit-20261126/fr/historical-continuous-scores.npz",
+  "baseline_cached_scores_sha256": "a3a7fa81f23f83bde1669eb129d92f45d7bcdf6380f52b9c62163a97bf50b7af",
+  "baseline_metrics": {
+    "TP": 90,
+    "TN": 89,
+    "FP": 1,
+    "FN": 0,
+    "FPR": 0.011111111111111112,
+    "FNR": 0.0,
+    "recall": 1.0,
+    "precision": 0.989010989010989,
+    "accuracy": 0.9944444444444445,
+    "f1_score": 0.994475138121547,
+    "auroc": 0.9968518518518518,
+    "auprc": 0.9937728937728938
+  },
+  "baseline_checkpoint_sha256": "719fe5a28310f030dd0beef8a1652935d3f13d9cf804a692fddc34f8ed8d0e95",
+  "baseline_calibration_previously_reproduced": true,
+  "target_hashes": {
+    "normal": "50360b3d5c90d35fa8b1760f09bac8cbbfc77e669d4a6a3f8cf476f8bf2a4c7a",
+    "attack": "d2282e1fdf38c06cd7aa6f57dcd3bd91971ef88b95ccbbef5a9d7ac4f03dcb3e"
+  },
+  "frozen_source_files": {
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/gss/action_transitions.json": "0dc79b1f1bb56dd667a6b5992b3816daaf792e19cedfa27112a02af35d4b7cc2",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/gcad/gcad_hints.json": "7cc3a72f23fece90829e95f3d39f935f3ec0a458497039960b662801820c674c",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/ssc/model.pth": "52f5567b0e6253d3cfd74c774286b533b46892232b77c97e108600cc86e1b909",
+    "/home/heyang/projects/SmartGen_GCAD/experiment_archive/formal/fr_single_to_multiple_SPPC_th-0.915_gpt-5.6-sol__seed2024_gcad_h2_original__detector-p99-seed2024/artifacts/tof/fr_multiple_generation_SPPC_th=0.915_gpt-5.6-sol__seed2024_gcad_h2_original_seq_filter_true.pkl": "2013118783fadb4315c25ae56bc0c7b90636d079a7a1a8b22a083f23d8269291",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/b3-source-20261126/fr-single/prepared/manifest.json": "50545ad6e63f749adc31dda935a6e4dc059be7f213ec5435b0d53b3cb44c5e31",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/b3-source-20261126/fr-single/prepared/I.pkl": "c863505f40db65390bda8c9ba0e0418403e7d3f3a62b884934158c66b660d3c3",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/b3-source-20261126/fr-single/prepared/B3_J.pkl": "6c1554a2c961ed23e63456ba8572a01a7d16835c67f3f83359cccb55cfde3091",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/b3-source-20261126/fr-single/prepared/relations.npz": "e9cbe8730ef7ca1fd6f92fb1388fd76c63be329df538a356bf2120af11ca448e",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/b3-source-20261126/fr-single/prepared/split.json": "a03bd145b13c98f024b632d1f95c414048f7a15752bc8b39594d0fc2dd4e7992"
+  },
+  "source_sha256": {
+    "rasr_research/run_fr_mt.py": "f32f35f92862bc400b2d5fb8ead28f907f42d434e784c293fe90715118a361de",
+    "tests/test_fr_mt_protocol.py": "a8ac8f00fd97f5e8dd57529e99aeaa434ba69555bbcbc961e74d71388824d415",
+    "rasr_research/formal_experiment.py": "dddf9e872f6f2e30b2b542e11120ea6a82c3acb8c13ab56572131ecf3f76cb28",
+    "rasr_research/codex_worker.py": "e11f5a5de01a849612c959a5895629ee93b24a3e4fbf5b31b8d58e275edde677",
+    "rasr_research/prepare_b3_source.py": "04dca0fb68f759d62cbc6b5877fca171dca223e84c966455811f632c9ed8f8e0",
+    "SmartGen/rasr.py": "781fa15a3ec3c0e50d31c25fe1395c55a979e8cef7832c1fc298daee108b0222",
+    "SmartGen/models1.py": "205c42dcd620187d033ba6cd4044cc8b9a06b7eec5e56b59e90225d70f2b7cd7",
+    "SmartGen/baseline1.py": "e7b6e6e0a2738bac0a5ae875f143b4f3bdc2ba4d524a0a8ee18697dd5cf71f86",
+    "SmartGen/security_check.py": "d21c2819a240fab764faf2177baa461acde251683453638fc87ea0e6a842ec7c",
+    "SmartGen/sppc.py": "f589609cb198cf927dab1e86a49f5e87b0024b70785621c835d30d2a86734679",
+    "SmartGen/codex_backend.py": "0ab9f74e46aa8a5bc742976bf39ac4dc65491aa5986ecb5abf136eb73f76cf06",
+    "SmartGen/extract.py": "cf2180e29b6c9ff0fc48edcc9e67577b1d0d0f21ecc6321f4e167419ea41ea72",
+    "SmartGen/transnumber.py": "b05a86c0b2d666fa3bf5f74bcac3c7183674d1702b69dc232121d84346420135"
+  },
+  "runtime": {
+    "python": "/home/heyang/miniconda3/envs/smartguard_env/bin/python",
+    "torch": "2.2.0",
+    "cuda": "11.8",
+    "device": "NVIDIA GeForce GTX 1660 Ti",
+    "threads": 2,
+    "new_downloads_or_installations": 0
+  },
+  "limitations": "One generation/seed only, target previously exposed during cross-dataset audit. Historical model reused, same training/calibration recipe not bitwise old runtime reproduction. Full-pool p99 is in-sample, not independent validation. Device-input ambiguity ceiling already equals historical F1; do not force improvement or tune on target. No independent regenerator, CBRT, new model, source-calibration or float tolerance. No uploads unless strictly above historical."
+}

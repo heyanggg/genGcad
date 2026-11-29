@@ -1,0 +1,16 @@
+FR-MT Gen+GCAD+RaSR 正式实验结果
+
+F1：98.360656%
+Precision：96.774194%
+Recall：100.000000%
+FPR：3.333333%
+FNR：0.000000%
+AUROC：0.9715432099
+AUPRC：0.9639435265
+TP / TN / FP / FN：90 / 87 / 3 / 0
+
+真实生成调用9次；最终数据90条；Prompt示例176条，其中增强示例95条。
+数据：data/
+模型：models/
+配置：config.json
+完整原始记录：_internal/

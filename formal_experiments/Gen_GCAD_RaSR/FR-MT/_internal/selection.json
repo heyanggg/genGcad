@@ -1,0 +1,15 @@
+{
+  "authorization": {
+    "authority": "Human instruction: stop experiments and upload the original FR-MT B3 result 98.3607 percent",
+    "selected_run": "rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3",
+    "selected_f1": 0.9836065573770492,
+    "allow_this_result_below_reference": true,
+    "other_new_attempts_allowed_for_upload": false,
+    "experiments_stopped": true
+  },
+  "selected_original_run": "rasr_research\\runs\\formal-fr-mt-20261126\\fr\\seed-2024\\B3",
+  "subsequent_trials_included": false,
+  "source_result_sha256": "8b511b17e45e04b7ea9a980aeadfb02e03722ae54911986caf7b9e57b2956efd",
+  "new_generation_calls": 0,
+  "new_training_runs": 0
+}

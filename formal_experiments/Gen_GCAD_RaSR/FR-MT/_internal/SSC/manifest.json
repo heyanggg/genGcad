@@ -1,0 +1,81 @@
+{
+  "mode": "original SSC on full joint I+J; fixed calls and example upper budget",
+  "origin_quota": null,
+  "source_checkpoint_sha256": "52f5567b0e6253d3cfd74c774286b533b46892232b77c97e108600cc86e1b909",
+  "J_input": 2693,
+  "J_selected_for_prompts": 95,
+  "days": [
+    {
+      "day": 0,
+      "input": 611,
+      "all_retained": 34,
+      "prompt_budget": 18,
+      "actual_prompt_examples": 18,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 20,
+      "prompt_J": 9
+    },
+    {
+      "day": 1,
+      "input": 854,
+      "all_retained": 67,
+      "prompt_budget": 21,
+      "actual_prompt_examples": 21,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 40,
+      "prompt_J": 12
+    },
+    {
+      "day": 2,
+      "input": 679,
+      "all_retained": 54,
+      "prompt_budget": 32,
+      "actual_prompt_examples": 32,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 31,
+      "prompt_J": 16
+    },
+    {
+      "day": 3,
+      "input": 756,
+      "all_retained": 61,
+      "prompt_budget": 24,
+      "actual_prompt_examples": 24,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 36,
+      "prompt_J": 13
+    },
+    {
+      "day": 4,
+      "input": 910,
+      "all_retained": 69,
+      "prompt_budget": 34,
+      "actual_prompt_examples": 34,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 45,
+      "prompt_J": 18
+    },
+    {
+      "day": 5,
+      "input": 454,
+      "all_retained": 30,
+      "prompt_budget": 19,
+      "actual_prompt_examples": 19,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 16,
+      "prompt_J": 10
+    },
+    {
+      "day": 6,
+      "input": 422,
+      "all_retained": 51,
+      "prompt_budget": 28,
+      "actual_prompt_examples": 28,
+      "unfilled_example_budget": 0,
+      "all_retained_J": 31,
+      "prompt_J": 17
+    }
+  ],
+  "actual_examples": 176,
+  "semantics": "memory-only optimization: no_grad and row-wise greedy cosine; no algorithm/threshold change"
+}

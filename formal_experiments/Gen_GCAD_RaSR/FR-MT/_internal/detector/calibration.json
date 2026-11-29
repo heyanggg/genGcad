@@ -1,0 +1,19 @@
+{
+  "threshold": 0.0005119233924779107,
+  "generated_count": 90,
+  "training_count": 90,
+  "calibration_count": 90,
+  "train_file": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/runtime/filter_data/fr/multiple/fr_multiple_generation_SPPC_th=0.915_formal-B3-s2024_seq_filter_true.pkl",
+  "validation_file": "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/runtime/filter_data/fr/multiple/fr_multiple_generation_SPPC_th=0.915_formal-B3-s2024_seq_filter_true.pkl",
+  "independent_calibration": false,
+  "state_tensors": 63,
+  "scalar_parameters": 14941407,
+  "protocol_sha256": "9c523414cabcd7028cf592b97ddc5a946690a3f286098068a46eece154477342",
+  "files_sha256": {
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/detector/detector.pth": "703513ebca0a4fe6f9fbd09fa379b8654050db04c7ebcec529a9e30ef3494099",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/detector/calibration-scores.npz": "f6e5b8f720aa603b0aa36e320690070f5b647530a6a5a6d8424c94109032438b",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/detector/training-trace.json": "cb9b337aec2c3aa1675ed4ed143de289f9f542e8a8e2c2779189f02d8b553863",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/detector/calibration-trace.json": "93707062ea383af8f976b4c5b5904264562642355deed0656e9e395ba4dd9295",
+    "/mnt/c/Users/heyang/Documents/smartgen-gcad/rasr_research/runs/formal-fr-mt-20261126/fr/seed-2024/B3/detector/training-calibration.log": "47e0b35a6926553248e89b7b410b2f244668bae656fb99cb995d5369c639d262"
+  }
+}

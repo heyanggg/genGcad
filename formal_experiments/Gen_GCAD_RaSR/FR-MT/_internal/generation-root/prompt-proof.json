@@ -1,0 +1,73 @@
+{
+  "calls": 9,
+  "checks": [
+    {
+      "category": "0",
+      "actual_examples": 18,
+      "J_examples": 9,
+      "upper_budget": 18,
+      "non_example_prompt_identical": true
+    },
+    {
+      "category": "1",
+      "actual_examples": 21,
+      "J_examples": 12,
+      "upper_budget": 21,
+      "non_example_prompt_identical": true
+    },
+    {
+      "category": "2_0",
+      "actual_examples": 30,
+      "J_examples": 15,
+      "upper_budget": 30,
+      "non_example_prompt_identical": true
+    },
+    {
+      "category": "2_1",
+      "actual_examples": 2,
+      "J_examples": 1,
+      "upper_budget": 2,
+      "non_example_prompt_identical": true
+    },
+    {
+      "category": "3",
+      "actual_examples": 24,
+      "J_examples": 13,
+      "upper_budget": 24,
+      "non_example_prompt_identical": true
+    },
+    {
+      "category": "4_0",
+      "actual_examples": 30,
+      "J_examples": 16,
+      "upper_budget": 30,
+      "non_example_prompt_identical": true
+    },
+    {
+      "category": "4_1",
+      "actual_examples": 4,
+      "J_examples": 2,
+      "upper_budget": 4,
+      "non_example_prompt_identical": true
+    },
+    {
+      "category": "5",
+      "actual_examples": 19,
+      "J_examples": 10,
+      "upper_budget": 19,
+      "non_example_prompt_identical": true
+    },
+    {
+      "category": "6",
+      "actual_examples": 28,
+      "J_examples": 17,
+      "upper_budget": 28,
+      "non_example_prompt_identical": true
+    }
+  ],
+  "actual_examples": 176,
+  "actual_J_examples": 95,
+  "baseline_new_calls": 0,
+  "generation_calls_started": 0,
+  "forced_J_quota": null
+}
