@@ -1,0 +1,18 @@
+FR-MT（FR-NT）Gen+GCAD 正式备用参数组
+
+参数组：p85；原99.4475%组保留。
+F1：97.826087%
+precision：95.744681%
+recall：100.000000%
+FPR：4.444444%
+FNR：0.000000%
+AUROC：0.9968518519
+AUPRC：0.9937728938
+TP / TN / FP / FN：90 / 86 / 4 / 0
+
+原Gen参考：93.26%（用户提供）；RaSR组：98.360656%。
+复用原107条生成数据和检测器；仅更改阈值百分位，无新增生成或训练。
+阈值百分位：85.0；阈值：3.5053289320785541e-05
+配置：config.json；结果：result.json；分数：data/scores.npz。
+复算命令：python tools/fr_mt_parameter_variant.py verify --variant p85
+数据和模型复用原18组Release，不重复打包。

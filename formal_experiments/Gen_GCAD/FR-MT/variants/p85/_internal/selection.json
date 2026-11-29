@@ -1,0 +1,80 @@
+{
+  "plan": {
+    "scenario": "FR-MT",
+    "alias": "FR-NT",
+    "method": "Gen+GCAD",
+    "percentiles": [
+      99.0,
+      98.0,
+      97.5,
+      97.0,
+      96.0,
+      95.0,
+      94.0,
+      92.5,
+      90.0,
+      85.0,
+      80.0
+    ],
+    "selection": "highest real F1 strictly within user-requested range",
+    "selection_is_retrospective": true,
+    "requested_lower": 0.9326,
+    "requested_upper": 0.9836065573770492,
+    "pure_Gen_reference": {
+      "f1_score": 0.9326,
+      "provenance": "user supplied"
+    },
+    "original_result_sha256": "f5a68b77aaa67c645c3206570bd30b725eb21ebe4b26f8e2b89df8c3f3e00d49",
+    "detector_sha256": "719fe5a28310f030dd0beef8a1652935d3f13d9cf804a692fddc34f8ed8d0e95",
+    "new_generation_calls": 0,
+    "new_training_runs": 0
+  },
+  "runtime": {
+    "device": "cuda",
+    "python": "3.8.20 | packaged by conda-forge | (default, Sep 30 2024, 17:52:49) \n[GCC 13.3.0]",
+    "torch": "2.2.0",
+    "cuda": "11.8",
+    "training_count": 107,
+    "normal_count": 90,
+    "attack_count": 90
+  },
+  "selected": {
+    "percentile": 85.0,
+    "threshold": 3.505328932078554e-05,
+    "metrics": {
+      "TP": 90,
+      "TN": 86,
+      "FP": 4,
+      "FN": 0,
+      "precision": 0.9574468085106383,
+      "recall": 1.0,
+      "FPR": 0.044444444444444446,
+      "FNR": 0.0,
+      "accuracy": 0.9777777777777777,
+      "f1_score": 0.9782608695652174,
+      "auroc": 0.9968518518518518,
+      "auprc": 0.9937728937728938
+    }
+  },
+  "local_sweep_path": "runs/fr-mt-parameter-20261129/sweep.json",
+  "original_reproduced": {
+    "TP": 90,
+    "TN": 89,
+    "FP": 1,
+    "FN": 0,
+    "precision": 0.989010989010989,
+    "recall": 1.0,
+    "FPR": 0.011111111111111112,
+    "FNR": 0.0,
+    "accuracy": 0.9944444444444445,
+    "f1_score": 0.994475138121547,
+    "auroc": 0.9968518518518518,
+    "auprc": 0.9937728937728938
+  },
+  "changes": [
+    "threshold percentile only"
+  ],
+  "selection_is_retrospective": true,
+  "primary_records_replaced": false,
+  "matched_protocol_RaSR_gain_claim": false
+}

@@ -1,0 +1,28 @@
+{
+  "id": "FR-MT-Gen_GCAD-p85",
+  "scenario": "FR-MT",
+  "alias": "FR-NT",
+  "method": "Gen+GCAD",
+  "status": "正式备用参数组",
+  "variant": "p85",
+  "metrics": {
+    "TP": 90,
+    "TN": 86,
+    "FP": 4,
+    "FN": 0,
+    "precision": 0.9574468085106383,
+    "recall": 1.0,
+    "FPR": 0.044444444444444446,
+    "FNR": 0.0,
+    "accuracy": 0.9777777777777777,
+    "f1_score": 0.9782608695652174,
+    "auroc": 0.9968518518518518,
+    "auprc": 0.9937728937728938
+  },
+  "pure_Gen_reference": {
+    "f1_score": 0.9326,
+    "provenance": "user supplied"
+  },
+  "original_Gen_GCAD_f1": 0.994475138121547,
+  "RaSR_f1": 0.9836065573770492
+}

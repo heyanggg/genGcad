@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "path": "_internal/selection.json",
+      "bytes": 2033,
+      "sha256": "558fb249cfd010227c97af6d88d7d1b8bf5be3153eea06a29885460328eb7324"
+    },
+    {
+      "path": "config.json",
+      "bytes": 3187,
+      "sha256": "86b3165aef72971cb4477d8ea5e148ec7bda8fdff59ec8c66138ea65c3134332"
+    },
+    {
+      "path": "data/scores.npz",
+      "bytes": 2016,
+      "sha256": "e271803b7b56aff183a0fe44288dc67819b3c021f366b7e581c2ccce3e9de589"
+    },
+    {
+      "path": "report.txt",
+      "bytes": 689,
+      "sha256": "43ecd90ea92f07614d73822c8a0c64a581910b68a299a63ca487e5637a6690f5"
+    },
+    {
+      "path": "result.json",
+      "bytes": 640,
+      "sha256": "7f420fc2ae754c97ef10baaabe1d862cf03644ac068b7f10726f92682a05a93e"
+    }
+  ]
+}
