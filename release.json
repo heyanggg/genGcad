@@ -29,5 +29,6 @@
   "release_tag": "smartgen-formal-17-portable-20261129",
   "branch": "codex/smartgen-gcad-rasr",
   "download_base": "https://github.com/heyanggg/genGcad/releases/download/smartgen-formal-17-portable-20261129/",
-  "availability": "pending_explicit_upload"
+  "availability": "published",
+  "release_url": "https://github.com/heyanggg/genGcad/releases/tag/smartgen-formal-17-portable-20261129"
 }
