@@ -31,6 +31,17 @@ def destination(root, name):
 def restore(metadata, directory, root, check_only=False, increment_only=False):
     root, directory = Path(root).resolve(), Path(directory).resolve()
     overlays = {item['path']: item for item in metadata.get('overlay_files', [])}
+    # Later repository-only documentation updates need not repack immutable data ZIPs.
+    # Recognize exact published bytes only; unknown local changes remain forbidden.
+    repository_updates = {}
+    for item in metadata.get('repository_file_updates', []):
+        relative = destination(root, item['path']).relative_to(root).as_posix()
+        if relative in repository_updates:
+            raise ValueError('Duplicate repository file update')
+        hashes = [item['sha256']] + list(item['previous_sha256'])
+        if not all(re.fullmatch(r'[0-9a-f]{64}', value) for value in hashes):
+            raise ValueError('Invalid repository update checksum')
+        repository_updates[relative] = item
     archives = metadata['archives']
     if increment_only:
         baseline = metadata['base_manifest']
@@ -45,6 +56,8 @@ def restore(metadata, directory, root, check_only=False, increment_only=False):
             allowed = {record['sha256']}
             if relative in overlays:
                 allowed.add(overlays[relative]['new_sha256'])
+            if relative in repository_updates:
+                allowed.add(repository_updates[relative]['sha256'])
             if not path.is_file() or sha(path) not in allowed:
                 raise ValueError('Existing 17-group base differs or is incomplete: ' + relative)
         archives = [a for a in archives if a.get('role') == 'FR_MT_increment']
@@ -85,6 +98,10 @@ def restore(metadata, directory, root, check_only=False, increment_only=False):
                 current = simulated[relative]
                 if current == incoming:
                     continue
+                update = repository_updates.get(relative)
+                if (update and current == update['sha256']
+                        and incoming in update['previous_sha256']):
+                    continue  # Preserve exact newer Git files over old archived copies.
                 overlay = overlays.get(relative)
                 if current is not None:
                     if not overlay:

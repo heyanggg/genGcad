@@ -19188,8 +19188,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5254,
-      "sha256": "bbb01768993ac32f780b2017a0fdd993143290b58f01521fc0c85c5cc96e220b"
+      "bytes": 5638,
+      "sha256": "d2842e67deeb624029c74b72fc261e8fec9f06cff9000b96e01b2c14d72ce6af"
     },
     {
       "path": "SmartGen/archiving.py",
@@ -19337,6 +19337,11 @@
       "sha256": "a01cb898dd19c6fb42b463223ff8139cbb721555fe79bfc1f44c1c85f6340de7"
     },
     {
+      "path": "docs/PAPER_WRITING_GUIDE.md",
+      "bytes": 6717,
+      "sha256": "3710462951bf770560c402c8887c34a879925d191506b10d3ec1279c7a047616"
+    },
+    {
       "path": "docs/PUBLICATION.md",
       "bytes": 1895,
       "sha256": "5e6de65f8920b3ff76e400232cfda4dbe82bf7f117c06458710188455b50b1f3"
@@ -19472,6 +19477,11 @@
       "sha256": "3b0e9043eaf0efc0a4e8388ebbd5461c7511abe9e89beb57b61861067fc2cc46"
     },
     {
+      "path": "tests/test_paper_docs_restore.py",
+      "bytes": 3912,
+      "sha256": "ec8f4452776610eba47c9019ddf3f72e7f71af272f32a931948248ae41f24180"
+    },
+    {
       "path": "tests/test_portable_project.py",
       "bytes": 5276,
       "sha256": "af4fa14c6c7c03c4597f7690a789a6b5b7c79976b1abdc11d2b987281a7cb30f"
@@ -19518,8 +19528,8 @@
     },
     {
       "path": "tools/restore_incremental.py",
-      "bytes": 6465,
-      "sha256": "3ff88b20afa48f57007b861fea614760bddb61f162a9296646651064a35a89fb"
+      "bytes": 7557,
+      "sha256": "ff61aaeef92f38f5e0978b0079aefcaeb7b9ce0ca351e45c39bee1c2a8497f96"
     }
   ],
   "layout": "project_code_at_root_results_in_formal_experiments",

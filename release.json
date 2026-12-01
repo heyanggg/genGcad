@@ -77,5 +77,37 @@
     "sha256": "4460f13c152f5496f2184c7e69e4076edb11fea00eedd377e5d0a20492f843cd"
   },
   "selected_FR_MT_F1": 0.9836065573770492,
-  "release_url": "https://github.com/heyanggg/genGcad/releases/tag/smartgen-formal-18-fr-mt-20261129"
+  "release_url": "https://github.com/heyanggg/genGcad/releases/tag/smartgen-formal-18-fr-mt-20261129",
+  "repository_file_updates": [
+    {
+      "path": "README.md",
+      "sha256": "d2842e67deeb624029c74b72fc261e8fec9f06cff9000b96e01b2c14d72ce6af",
+      "previous_sha256": [
+        "bbb01768993ac32f780b2017a0fdd993143290b58f01521fc0c85c5cc96e220b",
+        "e9b8fa6fa6b8ced6e04b9fc7e48aa6977799849618f9b293f6d49f2a68dcae38"
+      ]
+    },
+    {
+      "path": "formal_experiments/_internal/release-manifest.json",
+      "sha256": "41849c86fcacdb972bd3894d3bc1184186170b97e3da30baf8a172306a45d024",
+      "previous_sha256": [
+        "4460f13c152f5496f2184c7e69e4076edb11fea00eedd377e5d0a20492f843cd",
+        "46817eccd576805348c6332be3c3e06ecdbbae9354d514178e53254482f8668e"
+      ]
+    },
+    {
+      "path": "tools/restore_incremental.py",
+      "sha256": "ff61aaeef92f38f5e0978b0079aefcaeb7b9ce0ca351e45c39bee1c2a8497f96",
+      "previous_sha256": [
+        "3ff88b20afa48f57007b861fea614760bddb61f162a9296646651064a35a89fb"
+      ]
+    }
+  ],
+  "documentation_revision": {
+    "date": "2026-12-01",
+    "guide": "docs/PAPER_WRITING_GUIDE.md",
+    "distribution": "ordinary_files_on_project_branch",
+    "immutable_archives_unchanged": true,
+    "algorithms_and_experiment_records_unchanged": true
+  }
 }
