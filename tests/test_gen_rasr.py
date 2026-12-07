@@ -91,6 +91,14 @@ def test_absence_permission_does_not_accept_malformed_guidance():
         portable.remove_gcad_prompt_guidance('directional_relationships malformed', True)
 
 
+def test_generated_pool_calibration_restores_observed_normal_support_without_test_reads():
+    training=[[0,1,2,3],[0,7,2,4]]
+    validation=[[1,6,3,5]]
+    spec={'detector':{'split':'random80','calibration_source':'generated_pool'},'assets':{}}
+    assert portable.calibration_rows(spec,training,validation)==training+validation
+    assert len(training)==2 and len(validation)==1
+
+
 @pytest.mark.parametrize('index', range(26))
 def test_us_mt_removes_gcad_only_and_keeps_own_outputs(index):
     spec = portable.recipe('US-MT', 'Gen_RaSR')

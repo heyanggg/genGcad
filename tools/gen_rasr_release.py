@@ -28,6 +28,7 @@ SOURCES={
  'SP-MT':('gen-rasr-sp-mt-fullpool-20261204','gen-rasr-sp-mt-20261204'),
  'US-MT':('gen-rasr-us-mt-20261204','gen-rasr-us-mt-20261204'),
  'FR-MT':('gen-rasr-fr-mt-rerun-20261207','gen-rasr-fr-mt-rerun-20261207'),
+ 'SP-DT':('gen-rasr-sp-dt-pool-calibration-20261207','gen-rasr-sp-dt-20261207'),
 }
 
 def ref(path):
@@ -101,6 +102,10 @@ def prepare():
         for name in ['lineage.json','generation-summary.json','selection.json','tof.json','tof.log',
             'generation-authorization.json','history-review.json','format-repair-authorization.json','attempt-authorization.json']:
             if (gen/name).is_file():add(gen/name,folder/'_internal/generation'/name)
+        if scenario.endswith('-DT'):
+            for name in ['run.json','calibration-declaration.json','confirmation-lock.json','history-review.json',
+                         'summary.json','code-fingerprints.json','tests.xml','verification.json','seal.json','files.json']:
+                if (own/name).is_file():add(own/name,folder/'_internal/selected'/name)
         # Required raw receipts of approved retry/format repair are provenance,
         # not extra experimental groups or alternative models.
         if scenario=='US-MT':
@@ -279,6 +284,9 @@ def verify():
     count=0
     for scenario in SOURCES:
         folder=FAMILY/scenario
+        for item in p.read(folder/'seal.json')['files']:
+            path=p.inside(ROOT,item['path'])
+            assert path.stat().st_size==item['bytes'] and p.digest(path)==item['sha256']
         for item in p.read(folder/'bundle-manifest.json')['files']:
             path=p.inside(ROOT,item['path'])
             assert path.stat().st_size==item['bytes'] and p.digest(path)==item['sha256']
@@ -324,6 +332,18 @@ def refresh():
 def restore(directory,check_only=False):
     from restore_incremental import restore as original_restore
     original_restore(p.read(FAMILY/'release.json'),directory,ROOT,check_only=check_only)
+    if not check_only:
+        for scenario in SOURCES:
+            restore_prediction_alias(FAMILY/scenario)
+
+def restore_prediction_alias(folder):
+    """Keep the original tiny prediction record beside its immutable seal."""
+    source=folder/'data/predictions.npz';target=folder/'predictions.npz'
+    expected=p.read(folder/'portable.json')['assets']['cached_scores']['sha256']
+    assert p.digest(source)==expected
+    if target.exists():
+        if p.digest(target)!=expected:raise ValueError('Refusing changed original predictions: '+str(target))
+    else:shutil.copy2(source,target)
 
 def replay(scenario,output,device):
     import numpy as np

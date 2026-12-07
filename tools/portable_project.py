@@ -635,6 +635,11 @@ def postprocess(args):
 def calibration_rows(spec, training, validation):
     """Resolve normal-only calibration, including the archived source split."""
     det = spec['detector']
+    if det.get('calibration_source') == 'generated_pool':
+        # A small random holdout can omit an otherwise observed normal time slot.
+        # This explicit option reuses only this run's generated normal rows;
+        # training remains unchanged and no real target-test rows are included.
+        return list(training) + list(validation)
     if det['split'] != 'all':
         if det['calibration_views']:
             from rasr_research.evaluation.tune_detector import normal_views

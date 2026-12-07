@@ -1,0 +1,25 @@
+{
+  "threshold": 0.0015086547238752218,
+  "parameters": {
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "score": "mean",
+    "percentile": 95.0,
+    "seed": 2024,
+    "input_feature": "hour",
+    "scoring_batch_size": 1,
+    "split": "random80",
+    "calibration_views": false,
+    "calibration_source": "generated_pool"
+  },
+  "train_count": 39,
+  "validation_count": 10,
+  "calibration_count": 49,
+  "input_sha256": "ae71ae10880d157d0e7c3f2e5ed64bfd5354beecb7c5979d30221840f3f2ee8c",
+  "checkpoint_sha256": "8767eaa612101108ea60afb5f3cdfe4efb871d225d38b0c2601567861e8f8ab1",
+  "target_test_read": false,
+  "new_training_runs": 0,
+  "source": "Own training39 + own heldout10; no target-test rows"
+}

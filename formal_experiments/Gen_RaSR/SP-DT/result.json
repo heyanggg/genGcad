@@ -1,0 +1,23 @@
+{
+  "scenario": "SP-DT",
+  "method": "Gen_RaSR",
+  "count": 3412,
+  "device": "cuda",
+  "threshold": 0.0015086547238752218,
+  "checkpoint_sha256": "8767eaa612101108ea60afb5f3cdfe4efb871d225d38b0c2601567861e8f8ab1",
+  "generation_calls": 0,
+  "metrics": {
+    "TP": 1706,
+    "TN": 1589,
+    "FP": 117,
+    "FN": 0,
+    "precision": 0.9358200767964893,
+    "recall": 1.0,
+    "FPR": 0.06858147713950762,
+    "FNR": 0.0,
+    "accuracy": 0.9657092614302462,
+    "f1_score": 0.966846132048739,
+    "auroc": 1.0,
+    "auprc": 1.0
+  }
+}

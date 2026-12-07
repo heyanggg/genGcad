@@ -6,8 +6,8 @@ import pytest
 from tools import gen_rasr_release as release
 
 def test_publication_scope_only_selected_scenarios():
-    assert set(release.SOURCES)=={'SP-ST','US-ST','FR-ST','SP-MT','US-MT','FR-MT'}
-    assert not any(scene.endswith('-DT') for scene in release.SOURCES)
+    assert set(release.SOURCES)=={'SP-ST','US-ST','FR-ST','SP-MT','US-MT','FR-MT','SP-DT'}
+    assert not {'US-DT','FR-DT'} & set(release.SOURCES)
 
 @pytest.mark.parametrize('scenario',list(release.SOURCES))
 def test_portable_selected_recipe_matches_canonical_parameters(scenario):
@@ -43,7 +43,7 @@ def test_publication_requires_replay_for_every_selected_group():
     release.validate_publication()
 
 def test_previous_replay_cannot_cover_newly_added_group(monkeypatch):
-    monkeypatch.setattr(release,'SOURCES',dict(release.SOURCES,**{'SP-DT':('unconfirmed','unconfirmed')}))
+    monkeypatch.setattr(release,'SOURCES',dict(release.SOURCES,**{'US-DT':('unconfirmed','unconfirmed')}))
     with pytest.raises(AssertionError):
         release.validate_publication()
 
@@ -76,3 +76,13 @@ def test_publication_preserves_sealed_crlf_bytes(tmp_path):
     source=tmp_path/'record.json'
     source.write_bytes(b'{\r\n  "sealed": true\r\n}\r\n')
     assert release.exact_text(source).encode('utf-8')==source.read_bytes()
+
+def test_restore_recovers_original_prediction_record_without_unknown_overwrite(tmp_path):
+    (tmp_path/'data').mkdir()
+    original=tmp_path/'data/predictions.npz';original.write_bytes(b'sealed-predictions')
+    release.p.write(tmp_path/'portable.json',dict(assets={'cached_scores':{'sha256':release.p.digest(original)}}))
+    release.restore_prediction_alias(tmp_path)
+    assert (tmp_path/'predictions.npz').read_bytes()==original.read_bytes()
+    (tmp_path/'predictions.npz').write_bytes(b'user-local-change')
+    with pytest.raises(ValueError,match='Refusing changed'):
+        release.restore_prediction_alias(tmp_path)

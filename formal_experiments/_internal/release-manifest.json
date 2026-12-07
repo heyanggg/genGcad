@@ -19194,7 +19194,7 @@
     {
       "path": "README.md",
       "bytes": 5990,
-      "sha256": "07a20d91e29ea3890c082878112d283458b0fdeaf966c9f1730b209b062adaf4"
+      "sha256": "7cb6e7697db4583d6b8ff6aae7f80558e2e2171bdefcfe6d6598c211719c7b1c"
     },
     {
       "path": "SmartGen/archiving.py",
@@ -19493,8 +19493,8 @@
     },
     {
       "path": "tests/test_gen_rasr.py",
-      "bytes": 25736,
-      "sha256": "b3222ff534c846cbba20b5379197c0f8d9b5c7fcc1e3fee0f0581e8f2156b278"
+      "bytes": 26119,
+      "sha256": "accb11af1e8108f3e021e8a7052950ae0ce0b6dc1798406c4a171ca47e837afd"
     },
     {
       "path": "tests/test_paper_docs_restore.py",
@@ -19543,8 +19543,8 @@
     },
     {
       "path": "tools/portable_project.py",
-      "bytes": 43957,
-      "sha256": "bb23a021c78f15192d2b616236ed63b688bf309678011a39703b52254c118332"
+      "bytes": 44303,
+      "sha256": "12d8bfdc0c6854d5e1cfbb09089eb7aedd8d2dd5da767b5759c0fa4fc7e6b6b7"
     },
     {
       "path": "tools/publish_formal_suite.py",

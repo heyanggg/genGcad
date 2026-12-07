@@ -126,6 +126,27 @@
         "auroc": 0.9617901234567902,
         "auprc": 0.9364572779466397
       }
+    },
+    {
+      "id": "SP-DT-Gen_RaSR",
+      "scenario": "SP-DT",
+      "method": "Gen_RaSR",
+      "status": "正式消融实验组",
+      "path": "formal_experiments/Gen_RaSR/SP-DT",
+      "metrics": {
+        "TP": 1706,
+        "TN": 1589,
+        "FP": 117,
+        "FN": 0,
+        "precision": 0.9358200767964893,
+        "recall": 1.0,
+        "FPR": 0.06858147713950762,
+        "FNR": 0.0,
+        "accuracy": 0.9657092614302462,
+        "f1_score": 0.966846132048739,
+        "auroc": 1.0,
+        "auprc": 1.0
+      }
     }
   ],
   "release": "formal_experiments/Gen_RaSR/release.json"

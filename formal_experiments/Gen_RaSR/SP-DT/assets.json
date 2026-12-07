@@ -1,0 +1,20 @@
+{
+  "path_base": "repository root",
+  "files": [
+    {
+      "path": "runs/gen-rasr-sp-dt-pool-calibration-20261207/detector/detector.pth",
+      "bytes": 59837980,
+      "sha256": "8767eaa612101108ea60afb5f3cdfe4efb871d225d38b0c2601567861e8f8ab1"
+    },
+    {
+      "path": "runs/gen-rasr-sp-dt-pool-calibration-20261207/detector/train.pkl",
+      "bytes": 2220,
+      "sha256": "cdf008d33eb1f6879cec261b550876ab287980f48c124534201cd4090a4cbd52"
+    },
+    {
+      "path": "runs/gen-rasr-sp-dt-pool-calibration-20261207/detector/validation.pkl",
+      "bytes": 592,
+      "sha256": "14ce399e4497cb8320a94b18a558dcd34e4ac5a00a0e5daec4fbd5f6429521c1"
+    }
+  ]
+}

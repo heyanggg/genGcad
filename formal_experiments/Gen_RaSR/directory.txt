@@ -6,5 +6,6 @@ US-MT：92.199397% → US-MT/report.txt
 SP-ST：96.483826% → SP-ST/report.txt
 US-ST：95.746032% → US-ST/report.txt
 FR-MT：97.826087% → FR-MT/report.txt
+SP-DT：96.684613% → SP-DT/report.txt
 
 完整数据与所选模型见本目录release.json；用法见docs/GEN_RASR.md。
