@@ -1,0 +1,22 @@
+{
+  "scenario": "FR-ST",
+  "method": "Gen_RaSR",
+  "status": "正式实验组",
+  "count": 176,
+  "threshold": 0.0014036574866622686,
+  "checkpoint_sha256": "7b477e897c411fc1d4a18d358e489ff81bfbbc27368f7d79e580b277ff6a3a03",
+  "metrics": {
+    "TP": 88,
+    "TN": 81,
+    "FP": 7,
+    "FN": 0,
+    "precision": 0.9263157894736842,
+    "recall": 1.0,
+    "FPR": 0.07954545454545454,
+    "FNR": 0.0,
+    "accuracy": 0.9602272727272727,
+    "f1_score": 0.9617486338797814,
+    "auroc": 1.0,
+    "auprc": 0.9999999999999999
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "scenario": "SP-MT",
+  "method": "Gen_RaSR",
+  "profile": "source-p99",
+  "count": 316,
+  "threshold": 0.0008661571773700416,
+  "checkpoint_sha256": "448c896298f520ca6d3300f487a29d7ab0f5db759e7b017c4ad373eca0a9dc6b",
+  "metrics": {
+    "TP": 158,
+    "TN": 136,
+    "FP": 22,
+    "FN": 0,
+    "precision": 0.8777777777777778,
+    "recall": 1.0,
+    "FPR": 0.13924050632911392,
+    "FNR": 0.0,
+    "accuracy": 0.930379746835443,
+    "f1_score": 0.9349112426035503,
+    "auroc": 0.8944680339689153,
+    "auprc": 0.8433996383363472
+  },
+  "status": "正式实验组"
+}

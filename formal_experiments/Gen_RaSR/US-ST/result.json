@@ -1,0 +1,23 @@
+{
+  "scenario": "US-ST",
+  "method": "Gen_RaSR",
+  "count": 6032,
+  "device": "cuda",
+  "threshold": 0.0034009924856945872,
+  "checkpoint_sha256": "8dba04ca9581e5f5a1896de90205d11a0723687ae486df6044bf8dc3e74b79d6",
+  "generation_calls": 0,
+  "metrics": {
+    "TP": 3016,
+    "TN": 2748,
+    "FP": 268,
+    "FN": 0,
+    "precision": 0.9183922046285018,
+    "recall": 1.0,
+    "FPR": 0.08885941644562334,
+    "FNR": 0.0,
+    "accuracy": 0.9555702917771883,
+    "f1_score": 0.9574603174603175,
+    "auroc": 0.9835061260369101,
+    "auprc": 0.9715363117362736
+  }
+}

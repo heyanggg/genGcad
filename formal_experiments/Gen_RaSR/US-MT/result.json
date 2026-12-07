@@ -1,0 +1,24 @@
+{
+  "scenario": "US-MT",
+  "method": "Gen_RaSR",
+  "count": 6418,
+  "device": "cuda",
+  "threshold": 6.532455881824717e-05,
+  "checkpoint_sha256": "d8604581babb76b6fbfc54ab022e549dd8a02d452eddaae78ff13f932ae09b2f",
+  "generation_calls": 0,
+  "metrics": {
+    "TP": 3209,
+    "TN": 2666,
+    "FP": 543,
+    "FN": 0,
+    "precision": 0.8552771855010661,
+    "recall": 1.0,
+    "FPR": 0.16921159239638517,
+    "FNR": 0.0,
+    "accuracy": 0.9153942038018075,
+    "f1_score": 0.9219939663841402,
+    "auroc": 0.8770645060766594,
+    "auprc": 0.8552771855010661
+  },
+  "status": "正式消融实验组"
+}

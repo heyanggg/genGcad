@@ -1,0 +1,22 @@
+{
+  "threshold": 0.0034009924856945872,
+  "parameters": {
+    "epochs": 25,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "score": "max",
+    "percentile": 97.5,
+    "seed": 2024,
+    "input_feature": "action",
+    "scoring_batch_size": 64,
+    "split": "coverage",
+    "calibration_views": true
+  },
+  "train_count": 70,
+  "validation_count": 17,
+  "calibration_count": 171,
+  "input_sha256": "cb35a2e669d03591e9eb5bdd4e9f0b5f950d667376dfa44263b9aa2577c60db3",
+  "checkpoint_sha256": "8dba04ca9581e5f5a1896de90205d11a0723687ae486df6044bf8dc3e74b79d6",
+  "target_test_read": false
+}

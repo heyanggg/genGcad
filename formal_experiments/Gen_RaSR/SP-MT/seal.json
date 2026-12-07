@@ -1,0 +1,53 @@
+{
+  "scenario": "SP-MT",
+  "method": "Gen_RaSR",
+  "status": "正式实验组",
+  "f1_score": 0.9349112426035503,
+  "files": [
+    {
+      "path": "formal_experiments/Gen_RaSR/SP-MT/assets.json",
+      "bytes": 38753,
+      "sha256": "7bf3f28e09a9389a3e3e34aa1341930e34e2e14b69b8f71b965923c56a2dc1cf"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/SP-MT/calibration.json",
+      "bytes": 899,
+      "sha256": "3daced794df4f4b628d88a5c621143da90c43544ace8e8bcda5ec0f97447b131"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/SP-MT/calibration_scores.npz",
+      "bytes": 3028,
+      "sha256": "9bb50f9a5651df3bfb1502ee6541a7aefc7f49dd5c9bf7b25055daad8711f8d5"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/SP-MT/predictions.npz",
+      "bytes": 1369,
+      "sha256": "7091a655265a17093cb4a00e9be7d972e1b063229985524df1df82815d2b363a"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/SP-MT/recipe.json",
+      "bytes": 4876,
+      "sha256": "d3d35e0f1f403637b5b8a68e4b872abe3ed55cfdeab2cd2ed2d3b4c9b4c4d64f"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/SP-MT/report.txt",
+      "bytes": 1192,
+      "sha256": "612c66442546e4ecdddcc0dea74faf74a5a42a107fedc6ea3716cad4d1413e55"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/SP-MT/result.json",
+      "bytes": 593,
+      "sha256": "f3de270a7b6f9659b67879ef0b7c0b7623141e2855b390e97628a32c84985fff"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/SP-MT/selection.json",
+      "bytes": 969,
+      "sha256": "3119dfe5a46af22f9b91e171f2f2625296eeadbeb2701a8140df342d78251c13"
+    }
+  ],
+  "exact_replay_confirmed": true,
+  "previous_formal_records_unchanged": true,
+  "existing_18_group_registry_unchanged": true,
+  "release_manifest_unchanged": true,
+  "github_modified": false
+}

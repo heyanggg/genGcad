@@ -1,0 +1,102 @@
+{
+  "scenario": "SP-ST",
+  "method": "Gen+RaSR",
+  "metrics": {
+    "TP": 686,
+    "TN": 720,
+    "FP": 8,
+    "FN": 42,
+    "precision": 0.9884726224783862,
+    "recall": 0.9423076923076923,
+    "FPR": 0.01098901098901099,
+    "FNR": 0.057692307692307696,
+    "accuracy": 0.9656593406593407,
+    "f1_score": 0.9648382559774965,
+    "auroc": 0.9911223735056153,
+    "auprc": 0.9865202359430756
+  },
+  "original_Gen": {
+    "f1_score": 0.9191,
+    "source": "https://arxiv.org/html/2508.03484v1#S5.T2"
+  },
+  "Gen_GCAD_F1": 0.9711215580926797,
+  "Gen_GCAD_RaSR_F1": 0.9820193637621024,
+  "difference_from_Gen_percentage_points": 4.573825597749648,
+  "difference_from_full_percentage_points": -1.718110778460591,
+  "within_requested_comparison_range": true,
+  "generation": {
+    "completed_calls": 16,
+    "failed_calls": 0,
+    "raw_text_sequences": 224,
+    "sequences_per_call": [
+      14,
+      12,
+      14,
+      12,
+      11,
+      15,
+      12,
+      6,
+      12,
+      13,
+      25,
+      15,
+      21,
+      16,
+      11,
+      15
+    ],
+    "actual_cli_calls": 16,
+    "new_model": "none",
+    "actual_model": "gpt-5.6-sol",
+    "reused_full_model_responses": false,
+    "all_prompts_only_removed_GCAD": true,
+    "all_SSC_example_records_unchanged": true
+  },
+  "selection": {
+    "mode": "I+J joint original SSC",
+    "forced_origin_quota": null,
+    "reused_archived_selection": true,
+    "original_count": 6283,
+    "augmentation_count": 9196,
+    "calls": 16,
+    "actual_prompt_examples": 399,
+    "actual_J_prompt_examples": 233,
+    "new_generation_calls": 0
+  },
+  "tof": {
+    "input_count": 224,
+    "first_pass_count": 202,
+    "final_count": 222,
+    "output_path": "filter_data/sp/spring/sp_spring_generation_SPPC_th=0.915_portable-B3-s2024_seq_filter_true.pkl",
+    "data": "runtime/filter_data/sp/spring/sp_spring_generation_SPPC_th=0.915_portable-B3-s2024_seq_filter_true.pkl",
+    "sha256": "ac681deabfcbbf586023efd7b61fd48e5a9f1c2c1b46ecb48cc813d728021e67"
+  },
+  "calibration": {
+    "threshold": 1.323660588264465,
+    "parameters": {
+      "epochs": 15,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "score": "mean",
+      "percentile": 95.0,
+      "seed": 2024,
+      "input_feature": "action",
+      "scoring_batch_size": 1,
+      "split": "random80",
+      "calibration_views": false
+    },
+    "train_count": 177,
+    "validation_count": 45,
+    "calibration_count": 45,
+    "input_sha256": "ac681deabfcbbf586023efd7b61fd48e5a9f1c2c1b46ecb48cc813d728021e67",
+    "checkpoint_sha256": "b3c06177766077c084d7e8a070ff2ccce76bf3ca1940b7deeb376c68ef76eb79",
+    "target_test_read": false
+  },
+  "test_used_for_parameter_selection": false,
+  "parameter_searches": 0,
+  "new_scenarios_run": 1,
+  "github_modified": false,
+  "existing_formal_records_overwritten": false
+}

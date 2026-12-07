@@ -1,0 +1,23 @@
+FR-ST / Gen+RaSR / 正式实验组
+
+F1：96.174863%
+Precision：92.631579%
+Recall：100.000000%
+FPR：7.954545%
+FNR：0.000000%
+AUROC：1.000000
+AUPRC：1.000000
+TP=88，TN=81，FP=7，FN=0；测试序列176条。
+
+实际配置：检测器25 epoch，正常验证分数p95，阈值0.0014036574866622686。
+生成16次、原始生成176条、TOF保留174条；训练139条，验证35条。
+本次登记不新增生成或训练。
+
+recipe.json：本正式结果配置；calibration.json：对应阈值配置。
+result.json和predictions.npz：完整指标及实际逐条预测。
+selection.json：正式选择记录；assets.json：模型、数据及生成记录位置与校验值。
+大文件仍保存在assets.json引用的原目录，不额外复制，不删除对应runs目录。
+
+98.876404%的Gen+RaSR原配置及20 epoch对照均为非正式记录，保留原始文件。
+原Gen+GCAD+RaSR的FR-ST正式结果98.876404%不变。
+本地归档，尚未上传GitHub。

@@ -1,0 +1,63 @@
+{
+  "scenario": "US-MT",
+  "method": "Gen_RaSR",
+  "status": "正式消融实验组",
+  "f1_score": 0.9219939663841402,
+  "files": [
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/assets.json",
+      "bytes": 82017,
+      "sha256": "07c8c93c119a4ead2a80dab8af68f2d496d55c1c27891414d8965f1178fcc2f9"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/calibration.json",
+      "bytes": 747,
+      "sha256": "fa3cc7b791ccf8dafb7ca9c45d63e46c66ab63df5c413afd81328204bdd1e418"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/generation-summary.json",
+      "bytes": 528,
+      "sha256": "d025ed8cbb0a59032dad854921cc3a9b18384974110a7fca42e880ed1e2e0442"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/predictions.npz",
+      "bytes": 9667,
+      "sha256": "4eb10ee84556d714fe7cd6c252023b23747d030dd563b47c84c78bd6876a906f"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/recipe.json",
+      "bytes": 10379,
+      "sha256": "12b08e8fd18a9e7e6520fddbb4c4af2a4a334cc55fe01c195ac2bd2f7774d4e5"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/report.txt",
+      "bytes": 1500,
+      "sha256": "b747913c0e33cc1c93ab58341c2b86ce120756b49f15caba8cbc684f4e9aebca"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/result.json",
+      "bytes": 623,
+      "sha256": "07f9572d5d6cdf95e3ccf64583fedca1fa875f751f3c06dc5e7a09eb928d4196"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/score-audit.json",
+      "bytes": 631,
+      "sha256": "f64895e4cd0533e94a4c5b443b768122952ed1dab980fc4c265a0f7300f2f7eb"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/selection.json",
+      "bytes": 674,
+      "sha256": "a98625540cd94e3fe0ebc283a3e821564569251c91627bdca3e5d18079676679"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-MT/summary.json",
+      "bytes": 3173,
+      "sha256": "6ce1b77e08129efb99d7caed9b60a5c6c752ebdcd9e9d7c724beaa8ac9707aaa"
+    }
+  ],
+  "metrics_match_saved_predictions": true,
+  "previous_formal_selections_unchanged": true,
+  "existing_18_group_registry_unchanged": true,
+  "release_manifest_unchanged": true,
+  "github_modified": false
+}

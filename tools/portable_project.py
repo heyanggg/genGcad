@@ -68,11 +68,58 @@ def inside(root, relative):
 
 
 def recipe_file(method='Gen_GCAD_RaSR'):
-    return ROOT/'configs'/('gen_gcad.json' if method=='Gen_GCAD' else 'portable.json')
+    names = {'Gen_GCAD': 'gen_gcad.json', 'Gen_GCAD_RaSR': 'portable.json', 'Gen_RaSR': 'gen_rasr.json'}
+    if method not in names:
+        raise ValueError('Unknown method: ' + method)
+    return ROOT / 'configs' / names[method]
 
 
 def recipe(scenario, method='Gen_GCAD_RaSR'):
-    return read(recipe_file(method))['scenarios'][scenario]
+    config = read(recipe_file(method))
+    if scenario not in config['scenarios']:
+        raise ValueError('Scenario not configured for ' + method + ': ' + scenario)
+    if method != 'Gen_RaSR':
+        return config['scenarios'][scenario]
+    base = inside(ROOT, config['reference_recipe'])
+    if digest(base) != config['reference_recipe_sha256']:
+        raise ValueError('Reference recipe changed; review the Gen_RaSR configuration before resuming')
+    spec = read(base)['scenarios'][scenario]
+    if spec['calls'] != config['scenarios'][scenario]['maximum_generation_calls']:
+        raise ValueError('Scenario call budget differs from its explicit configuration')
+    spec['method'] = method
+    spec.pop('metrics', None)
+    spec['detector'].pop('threshold', None)
+    # A removed-guidance experiment must never borrow the full model's outputs.
+    for name in ('detector', 'tof_generated', 'raw_generated', 'cached_scores',
+                 'saved_training', 'saved_validation', 'tof_model'):
+        spec['assets'].pop(name, None)
+    return spec
+
+
+def remove_gcad_prompt_guidance(prompt):
+    """Remove exactly the archived GCAD paragraph and JSON, not GSS or examples."""
+    marker = 'Directional behavior relationship guidance: '
+    if prompt.count(marker) != 1:
+        raise ValueError('Expected exactly one GCAD guidance block; no generation authorized')
+    start = prompt.index(marker)
+    json_start = prompt.find('{"lag_unit":', start)
+    task = prompt.find('Your task:', start)
+    if json_start < 0 or task < 0 or json_start >= task:
+        raise ValueError('Unrecognized GCAD guidance boundary')
+    value, size = json.JSONDecoder().raw_decode(prompt[json_start:])
+    if set(value) != {'lag_unit', 'directional_relationships'} or not value['directional_relationships']:
+        raise ValueError('Malformed or empty GCAD guidance')
+    end = json_start + size
+    if end > task:
+        raise ValueError('GCAD JSON overlaps task instructions')
+    result = prompt[:start] + prompt[end:]
+    if marker in result:
+        raise ValueError('GCAD guidance remains after removal')
+    removed = prompt[start:end]
+    return result, dict(start=start, end=end, removed_characters=len(removed),
+        removed_sha256=hashlib.sha256(removed.encode('utf-8')).hexdigest(),
+        removed_relationships=len(value['directional_relationships']),
+        unchanged_prefix_and_suffix=True)
 
 
 def asset(spec, key, check=False):
@@ -95,9 +142,25 @@ def run_spec(name):
     folder = run_folder(name)
     saved = read(folder / 'run.json')
     method=saved.get('method','Gen_GCAD_RaSR')
-    spec = recipe(saved['scenario'],method)
-    if saved['recipe_sha256'] != digest(recipe_file(method)):
-        raise ValueError('Recipes changed after this run was created; retain the original recipe file')
+    snapshot = saved.get('recipe_snapshot') if method == 'Gen_RaSR' else None
+    if method == 'Gen_RaSR' and snapshot is None and (folder / 'files.json').is_file():
+        # The first sealed ablation predates snapshots in run.json. Its existing
+        # file manifest already authenticates effective_recipe.json; do not edit it.
+        matches = [r for r in read(folder / 'files.json')['files'] if r['path'] == 'effective_recipe.json']
+        if len(matches) != 1:
+            raise ValueError('Sealed Gen_RaSR run has no unique effective recipe')
+        snapshot = matches[0]
+    if snapshot is not None:
+        path = inside(folder, snapshot['path'])
+        if digest(path) != snapshot['sha256']:
+            raise ValueError('Frozen run recipe checksum mismatch')
+        spec = read(path)
+        if spec.get('method') != method or spec['calls'] != saved['calls'] or spec['seed'] != saved['seed']:
+            raise ValueError('Frozen recipe belongs to another run protocol')
+    else:
+        spec = recipe(saved['scenario'],method)
+        if saved['recipe_sha256'] != digest(recipe_file(method)):
+            raise ValueError('Recipes changed after this run was created; retain the original recipe file')
     spec['assets'].update(saved.get('augmentation_assets', {}))
     return folder, saved, spec
 
@@ -219,6 +282,29 @@ def scores(model, rows, spec, device):
     import torch
     from rasr_research.evaluation.tune_detector import score, arrays
     det = spec['detector']
+    if det['input_feature'] == 'full_quadruple':
+        # Existing baseline1 full_quadruple adapter: retain every original field.
+        vocab = {'sp': 235, 'us': 269, 'fr': 223}[spec['dataset']]
+        model.eval()
+        values = []
+        for start in range(0, len(rows), det['scoring_batch_size']):
+            batch = rows[start:start + det['scoring_batch_size']]
+            padded = np.asarray([(list(row) + [vocab - 1] * 40)[:40] for row in batch], dtype=np.int64)
+            src = torch.as_tensor(padded, device=device)
+            valid = src.ne(vocab - 1)
+            logits = model(src, src_key_padding_mask=~valid)
+            losses = torch.nn.functional.cross_entropy(logits.transpose(1, 2), src, reduction='none')
+            if det['score'] == 'mean':
+                result = (losses * valid).sum(1) / valid.sum(1)
+            elif det['score'] == 'max':
+                result = losses.masked_fill(~valid, -torch.inf).max(1).values
+            elif det['score'] == 'top2':
+                top = losses.masked_fill(~valid, -torch.inf).topk(2, dim=1).values
+                result = torch.where(torch.isfinite(top), top, torch.zeros_like(top)).sum(1) / valid.sum(1).clamp(max=2)
+            else:
+                raise ValueError('Unknown full-quadruple scoring mode')
+            values.extend(result.detach().cpu().numpy().astype(np.float64).tolist())
+        return np.asarray(values, dtype=np.float64)
     field = {'action': 3, 'hour': 1, 'device': 2}[det['input_feature']]
     vocab = {'sp': 235, 'us': 269, 'fr': 223}[spec['dataset']]
     if det['scoring_batch_size'] == 64:
@@ -260,7 +346,22 @@ def evaluate(args):
     import torch
     from baseline1 import setup_seed
     from rasr_research.evaluation.tune_detector import model_for, vocabulary_size
-    spec = recipe(args.scenario,args.method)
+    if args.method == 'Gen_RaSR' and not args.run:
+        raise ValueError('Gen_RaSR has no borrowed checkpoint; evaluate requires its own trained --run')
+    if args.run:
+        folder, saved, spec = run_spec(args.run)
+        if not args.output and not args.limit and (folder / 'files.json').exists():
+            raise ValueError('Run is sealed; use --output with a fresh file to reproduce without overwriting it')
+        if saved['scenario'] != args.scenario:
+            raise ValueError('Run and scenario differ')
+        if saved.get('method','Gen_GCAD_RaSR')!=args.method:
+            raise ValueError('Run and method differ')
+        checkpoint = folder / 'detector/detector.pth'
+        threshold = read(folder / 'detector/calibration.json')['threshold']
+    else:
+        spec = recipe(args.scenario,args.method)
+        checkpoint = asset(spec, 'detector', True)
+        threshold = spec['detector']['threshold']
     setup_seed(spec['seed'])
     device = torch.device(args.device or ('cuda' if torch.cuda.is_available() else 'cpu'))
     rows, labels = test_rows(spec)
@@ -270,16 +371,6 @@ def evaluate(args):
         rows, labels = [rows[i] for i in indices], labels[indices]
     else:
         indices = np.arange(len(rows))
-    checkpoint = asset(spec, 'detector', True)
-    threshold = spec['detector']['threshold']
-    if args.run:
-        folder, saved, run_recipe = run_spec(args.run)
-        if saved['scenario'] != args.scenario:
-            raise ValueError('Run and scenario differ')
-        if saved.get('method','Gen_GCAD_RaSR')!=args.method:
-            raise ValueError('Run and method differ')
-        checkpoint = folder / 'detector/detector.pth'
-        threshold = read(folder / 'detector/calibration.json')['threshold']
     model = model_for(vocabulary_size(spec['dataset']), device)
     model.load_state_dict(torch.load(checkpoint, map_location=device))
     values = scores(model, rows, spec, device)
@@ -298,7 +389,7 @@ def evaluate(args):
                           score_arrays_close=bool(np.allclose(values, reference, rtol=2e-4, atol=2e-6)))
     if args.output:
         write(Path(args.output), result)
-    if args.run and not args.limit:
+    if args.run and not args.limit and not args.output:
         np.savez_compressed(folder / 'detector/continuous_scores.npz', labels=labels, scores=values,
                             predictions=pred, threshold=np.asarray([threshold]))
         write(folder / 'result.json', result)
@@ -308,6 +399,8 @@ def evaluate(args):
 
 
 def prepare(args):
+    if args.method == 'Gen_RaSR' and args.reuse_responses:
+        raise ValueError('Gen_RaSR requires new responses to its changed prompts; cannot reuse full-model responses')
     if args.method=='Gen_GCAD':
         if args.rerun_ssc or args.reuse_responses or args.augmentation_run:
             raise ValueError('Gen_GCAD preparation restores detector inputs only; no new generation is scheduled')
@@ -322,7 +415,7 @@ def prepare(args):
               recipe_sha256=digest(recipe_file(args.method)),selection='archived-detector-data',calls=0))
         print('Prepared archived Gen+GCAD detector inputs; no generation: '+str(folder))
         return
-    spec = recipe(args.scenario)
+    spec = recipe(args.scenario,args.method)
     if args.reuse_responses and (args.rerun_ssc or args.augmentation_run):
         raise ValueError('Archived responses can only accompany the identical archived SSC prompts')
     overrides = {}
@@ -345,9 +438,13 @@ def prepare(args):
     for key in spec['assets']:
         asset(spec, key, True)
     folder.mkdir(parents=True)
-    write(folder / 'run.json', dict(scenario=args.scenario, seed=spec['seed'], calls=spec['calls'],
-        recipe_sha256=digest(ROOT / 'configs/portable.json'), selection='rerun-ssc' if args.rerun_ssc else 'archived-ssc',
-        generation_requires_explicit_opt_in=True, augmentation_assets=overrides))
+    frozen_recipe = {}
+    if args.method == 'Gen_RaSR':
+        write(folder / 'recipe.json', spec)
+        frozen_recipe['recipe_snapshot'] = dict(path='recipe.json', sha256=digest(folder / 'recipe.json'))
+    write(folder / 'run.json', dict(scenario=args.scenario, method=args.method, seed=spec['seed'], calls=spec['calls'],
+        recipe_sha256=digest(recipe_file(args.method)), selection='rerun-ssc' if args.rerun_ssc else 'archived-ssc',
+        generation_requires_explicit_opt_in=True, augmentation_assets=overrides, **frozen_recipe))
     if args.rerun_ssc:
         from rasr_research.pipeline.formal_experiment import queue
         templates = [dict(t, path=str(inside(ROOT, t['prompt'])), sha256=digest(inside(ROOT, t['prompt']))) for t in spec['templates']]
@@ -375,6 +472,27 @@ def prepare(args):
                     if (archived / filename).exists():
                         shutil.copy2(archived / filename, call / filename)
                 verify_response_receipt(call)
+    if args.method == 'Gen_RaSR':
+        changes = []
+        for call in sorted((folder / 'calls').glob('call-*')):
+            original = (call / 'prompt.txt').read_text(encoding='utf-8')
+            changed, evidence = remove_gcad_prompt_guidance(original)
+            source_hash = digest(call / 'prompt.txt')
+            (call / 'prompt.txt').write_text(changed, encoding='utf-8')
+            current_hash = digest(call / 'prompt.txt')
+            audit = read(call / 'input_audit.json')
+            audit.update(method='Gen_RaSR', source_full_prompt_sha256=source_hash,
+                         prompt_sha256=current_hash, gcad_prompt_removal=evidence)
+            write(call / 'input_audit.json', audit)
+            request = read(call / 'request.json')
+            request.update(prompt_sha256=current_hash, method='Gen_RaSR')
+            write(call / 'request.json', request)
+            changes.append(dict(call=call.name, source_prompt_sha256=source_hash,
+                                prompt_sha256=current_hash, **evidence))
+        write(folder / 'ablation.json', dict(method='Gen_RaSR', scenario=args.scenario,
+              reference_method='Gen_GCAD_RaSR', only_change='remove GCAD directional prompt guidance',
+              reused_ssc_examples=not args.rerun_ssc, forced_origin_quota=None,
+              reused_generated_responses=False, new_generation_calls=0, changes=changes))
     audits = [read(p / 'input_audit.json') for p in sorted((folder / 'calls').glob('call-*'))]
     write(folder / 'selection.json', dict(mode='I+J joint original SSC', forced_origin_quota=None,
         reused_archived_selection=not args.rerun_ssc, original_count=len(load(asset(spec, 'originals'))),
@@ -492,7 +610,7 @@ def postprocess(args):
         raise ValueError('Response conversion evidence differs from original Transnum output')
     write(folder/'lineage.json', dict(calls=lineage, raw_count=len(rows), tof_count=len(final_rows), convert_only=args.convert_only))
     if args.convert_only:
-        matches = rows == load(asset(spec, 'raw_generated', True))
+        matches = rows == load(asset(spec, 'raw_generated', True)) if 'raw_generated' in spec['assets'] else None
         write(folder/'conversion.json', dict(raw_count=len(rows), archived_raw_rows_equal=matches,
               generation_calls=0, training_runs=0))
         print('Conversion completed without TOF/training: ' + str(raw))
@@ -502,8 +620,34 @@ def postprocess(args):
     print('TOF completed: ' + str(final))
 
 
+def calibration_rows(spec, training, validation):
+    """Resolve normal-only calibration, including the archived source split."""
+    det = spec['detector']
+    if det['split'] != 'all':
+        if det['calibration_views']:
+            from rasr_research.evaluation.tune_detector import normal_views
+            return normal_views(validation)
+        return validation
+    if det.get('calibration_source') == 'training':
+        return training
+    records = load(asset(spec, 'originals', True))
+    if det.get('calibration_source') == 'source_validation':
+        split = read(asset(spec, 'parent_split', True))
+        ids = set(split['validation_ids'])
+        train_ids = set(split['train_ids'])
+        if not ids or ids & train_ids or len(ids) != len(split['validation_ids']):
+            raise ValueError('Invalid source calibration split')
+        selected = [r for r in records if r['id'] in ids]
+        if len(selected) != len(ids) or len({r['id'] for r in selected}) != len(ids):
+            raise ValueError('Source calibration IDs do not match original records')
+        return [r['row'] for r in selected]
+    return [r['row'] for r in records]
+
+
 def train(args):
     folder, saved, spec = run_spec(args.run)
+    if saved.get('method') == 'Gen_RaSR' and args.archived_data:
+        raise ValueError('Gen_RaSR must train on its own generated/TOF data, not full-model archived data')
     out = folder / 'detector'
     if out.exists():
         raise ValueError('Detector directory already exists; partial/completed training is never silently overwritten')
@@ -527,7 +671,7 @@ def train(args):
     elif det['split'] == 'random80':
         training, validation = baseline1.split_random(path, out/'train.pkl', out/'validation.pkl', seed=seed)
     elif det['split'] == 'coverage':
-        field = {'action':3, 'hour':1, 'device':2}[det['input_feature']]
+        field = {'action':3, 'hour':1, 'device':2, 'full_quadruple':3}[det['input_feature']]
         training, validation = coverage_split(rows, seed, feature_index=field)
     else:
         training, validation = rows, []
@@ -536,9 +680,37 @@ def train(args):
     baseline1.setup_seed(seed)
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     vocab = vocabulary_size(spec['dataset'])
-    field = {'action':3, 'hour':1, 'device':2}[det['input_feature']]
+    field = {'action':3, 'hour':1, 'device':2, 'full_quadruple':3}[det['input_feature']]
     with (out/'train.log').open('w', encoding='utf-8') as log:
-        if det['split'] != 'coverage':
+        if det['input_feature'] == 'full_quadruple':
+            model = model_for(vocab, device)
+            optimizer = torch.optim.Adam(model.parameters(), lr=det['learning_rate'], weight_decay=det['weight_decay'])
+            loader = baseline1.make_data(spec['target'], vocab, out/'train.pkl',
+                                        batch_size=det['batch_size'], input_view='full_quadruple')
+            scheme = det.get('batch_scheme', 'ordered')
+            if scheme == 'balanced_shuffled':
+                import math
+                from torch.utils.data import DataLoader
+                from rasr_research.evaluation.tune_mt_stability import BalancedBatches
+                loader = DataLoader(loader.dataset, batch_sampler=BalancedBatches(
+                    len(training), math.ceil(len(training)/det['batch_size']), seed, True))
+            elif scheme != 'ordered':
+                raise ValueError('Unknown full-quadruple batch scheme')
+            criterion = torch.nn.CrossEntropyLoss(reduction='none')
+            for epoch in range(det['epochs']):
+                model.train()
+                losses = []
+                for src, padding, valid in loader:
+                    src, padding, valid = src.to(device), padding.to(device), valid.to(device)
+                    logits = model(src, src_key_padding_mask=padding)
+                    element = criterion(logits.reshape(-1, vocab), src.long().reshape(-1))
+                    loss = (element.reshape(-1, 40)*valid).sum()/valid.sum()
+                    optimizer.zero_grad(); loss.backward(); optimizer.step()
+                    losses.append(float(loss))
+                log.write(json.dumps(dict(epoch=epoch+1, loss=float(np.mean(losses))))+'\n')
+                log.flush()
+            torch.save(model.state_dict(), out/'detector.pth')
+        elif det['split'] != 'coverage':
             # Preserve original DataLoader RNG behavior, including its per-epoch base seed.
             with redirect_stdout(log):
                 baseline1.train(spec['target'], vocab, det['epochs'], out/'train.pkl', out/'detector.pth', 10)
@@ -551,18 +723,14 @@ def train(args):
                 log.write(json.dumps(dict(epoch=epoch, loss=loss))+'\n')
                 log.flush()
             torch.save(model.state_dict(), out/'detector.pth')
-    if det['split'] == 'all':
-        # Selected US-MT calibration uses real source TSS, not target test data.
-        calibration = training if det.get('calibration_source')=='training' else [r['row'] for r in load(asset(spec, 'originals', True))]
-    else:
-        calibration = normal_views(validation) if det['calibration_views'] else validation
+    calibration = calibration_rows(spec, training, validation)
     values = scores(model, calibration, spec, device)
     threshold = float(np.percentile(values, det['percentile']))
     np.savez_compressed(out/'validation_scores.npz', scores=values, threshold=np.asarray([threshold]))
     write(out/'calibration.json', dict(threshold=threshold, parameters=det, train_count=len(training),
         validation_count=len(validation), calibration_count=len(calibration), input_sha256=digest(path),
         checkpoint_sha256=digest(out/'detector.pth'), target_test_read=False))
-    method_flag=' --method Gen_GCAD' if saved.get('method')=='Gen_GCAD' else ''
+    method_flag=' --method '+saved['method'] if saved.get('method','Gen_GCAD_RaSR')!='Gen_GCAD_RaSR' else ''
     print('Training/calibration completed; evaluate separately: python smartgen.py evaluate'+method_flag+' --scenario '+saved['scenario']+' --run '+args.run)
 
 
@@ -582,14 +750,14 @@ def main(argv=None):
     scenarios = sorted(read(ROOT/'configs/portable.json')['scenarios']) if (ROOT/'configs/portable.json').exists() else None
     p = sub.add_parser('evaluate', help='Forward existing weights; no training or generation')
     p.add_argument('--scenario', choices=sorted(set(scenarios or [])|{'FR-MT'}), required=True)
-    p.add_argument('--method', choices=['Gen_GCAD','Gen_GCAD_RaSR'], default='Gen_GCAD_RaSR')
+    p.add_argument('--method', choices=['Gen_GCAD','Gen_GCAD_RaSR','Gen_RaSR'], default='Gen_GCAD_RaSR')
     p.add_argument('--device', choices=['cpu','cuda'])
     p.add_argument('--limit', type=int, default=0, help='0=all; >0=evenly sampled restoration smoke check')
     p.add_argument('--output')
     p.add_argument('--run', help='Evaluate this new run instead of frozen formal checkpoint')
     p = sub.add_parser('prepare', help='Create a paused B3 run; default reuses selected SSC prompts')
     p.add_argument('--scenario', choices=sorted(set(scenarios or [])|{'FR-MT'}), required=True)
-    p.add_argument('--method', choices=['Gen_GCAD','Gen_GCAD_RaSR'], default='Gen_GCAD_RaSR')
+    p.add_argument('--method', choices=['Gen_GCAD','Gen_GCAD_RaSR','Gen_RaSR'], default='Gen_GCAD_RaSR')
     p.add_argument('--run', required=True)
     p.add_argument('--rerun-ssc', action='store_true', help='Recompute original joint I+J SSC; no generation calls')
     p.add_argument('--augmentation-run', help='Use the source-only output from augment instead of frozen I/J')

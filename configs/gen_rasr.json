@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "method": "Gen_RaSR",
+  "reference_recipe": "configs/portable.json",
+  "reference_recipe_sha256": "7153f9abd812d034be38fd437c6c57a19814d044810f6ad2f5d790cff67f1188",
+  "recovery_workflow": {
+    "reference_formal_method": "Gen_GCAD_RaSR",
+    "inspect_prior_attempts_before_changes": true,
+    "reuse_own_generated_data_before_regeneration": true,
+    "compare_actual_training_and_calibration_protocol": true,
+    "keep_existing_runtime_and_RaSR": true,
+    "one_scenario_at_a_time": true,
+    "regenerate_only_after_history_review_and_bounded_repairs": true,
+    "declare_finite_generation_budget_before_each_regeneration": true,
+    "retain_all_actual_results": true,
+    "known_local_recoveries": {
+      "SP-MT": {
+        "run": "runs/gen-rasr-sp-mt-fullpool-20261204",
+        "profile": "profiles/source-p99",
+        "f1_score": 0.9349112426035503,
+        "settings": "own full TOF pool training, original device detector15epochs, real source TSS p99 with existing US-MT numeric comparison rule",
+        "automatic_default_override": false,
+        "new_generation_calls": 0
+      }
+    }
+  },
+  "scenarios": {
+    "SP-ST": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "remove GCAD directional guidance only",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "maximum_generation_calls": 16
+    },
+    "US-ST": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "remove GCAD directional guidance only",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "maximum_generation_calls": 11
+    },
+    "FR-ST": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "remove GCAD directional guidance only",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "maximum_generation_calls": 16
+    },
+    "FR-MT": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "remove GCAD directional guidance only",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "maximum_generation_calls": 9
+    },
+    "US-MT": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "remove GCAD directional guidance only",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "maximum_generation_calls": 26
+    },
+    "SP-MT": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "remove GCAD directional guidance only",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "maximum_generation_calls": 8
+    }
+  }
+}

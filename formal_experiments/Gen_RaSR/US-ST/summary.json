@@ -1,0 +1,97 @@
+{
+  "scenario": "US-ST",
+  "method": "Gen+RaSR",
+  "metrics": {
+    "TP": 3016,
+    "TN": 2748,
+    "FP": 268,
+    "FN": 0,
+    "precision": 0.9183922046285018,
+    "recall": 1.0,
+    "FPR": 0.08885941644562334,
+    "FNR": 0.0,
+    "accuracy": 0.9555702917771883,
+    "f1_score": 0.9574603174603175,
+    "auroc": 0.9835061260369101,
+    "auprc": 0.9715363117362736
+  },
+  "original_Gen": {
+    "f1_score": 0.9303,
+    "source": "https://arxiv.org/html/2508.03484v1#S5.T2",
+    "description": "Table 2 US-ST SmartGen reported F1; not a new local rerun"
+  },
+  "Gen_GCAD_F1": 0.9533746331920444,
+  "Gen_GCAD_RaSR_F1": 0.9597454256165473,
+  "difference_from_Gen_percentage_points": 2.716031746031744,
+  "difference_from_full_percentage_points": -0.22851081562298425,
+  "within_requested_comparison_range": true,
+  "generation": {
+    "completed_calls": 11,
+    "failed_calls": 0,
+    "actual_cli_calls": 11,
+    "raw_text_sequences": 97,
+    "sequences_per_call": [
+      12,
+      10,
+      10,
+      11,
+      3,
+      3,
+      12,
+      10,
+      17,
+      6,
+      3
+    ],
+    "actual_model": "gpt-5.6-sol",
+    "reused_full_model_responses": false,
+    "all_prompts_only_removed_GCAD": true,
+    "all_SSC_example_records_unchanged": true
+  },
+  "selection": {
+    "mode": "I+J joint original SSC",
+    "forced_origin_quota": null,
+    "reused_archived_selection": true,
+    "original_count": 30105,
+    "augmentation_count": 52291,
+    "calls": 11,
+    "actual_prompt_examples": 159,
+    "actual_J_prompt_examples": 95,
+    "new_generation_calls": 0
+  },
+  "tof": {
+    "input_count": 97,
+    "first_pass_count": 84,
+    "final_count": 87,
+    "output_path": "filter_data/us/spring/us_spring_generation_SPPC_th=0.905_portable-B3-s2024_seq_filter_true.pkl",
+    "data": "runtime/filter_data/us/spring/us_spring_generation_SPPC_th=0.905_portable-B3-s2024_seq_filter_true.pkl",
+    "sha256": "cb35a2e669d03591e9eb5bdd4e9f0b5f950d667376dfa44263b9aa2577c60db3"
+  },
+  "calibration": {
+    "threshold": 0.0034009924856945872,
+    "parameters": {
+      "epochs": 25,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 32,
+      "score": "max",
+      "percentile": 97.5,
+      "seed": 2024,
+      "input_feature": "action",
+      "scoring_batch_size": 64,
+      "split": "coverage",
+      "calibration_views": true
+    },
+    "train_count": 70,
+    "validation_count": 17,
+    "calibration_count": 171,
+    "input_sha256": "cb35a2e669d03591e9eb5bdd4e9f0b5f950d667376dfa44263b9aa2577c60db3",
+    "checkpoint_sha256": "8dba04ca9581e5f5a1896de90205d11a0723687ae486df6044bf8dc3e74b79d6",
+    "target_test_read": false
+  },
+  "test_used_for_parameter_selection": false,
+  "parameter_searches": 0,
+  "new_scenarios_run": 1,
+  "github_modified": false,
+  "existing_formal_records_overwritten": false
+}

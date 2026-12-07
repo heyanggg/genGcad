@@ -1,0 +1,22 @@
+SP-MT / Gen+RaSR / 正式实验组
+
+F1：93.491124%
+Precision：87.777778%
+Recall：100.000000%
+FPR：13.924051%
+FNR：0.000000%
+AUROC：0.894468034
+AUPRC：0.843399638
+TP=158，TN=136，FP=22，FN=0；测试序列316条。
+
+本组保留RaSR C/T/S、SSC、GSS，生成Prompt已移除GCAD方向关系提示。
+独立生成8次、原始生成96条、TOF保留87条；本模型只用本组87条训练。
+检测器设备输入、15 epoch、Adam0.001、batch32、seed2024；无新增生成调用。
+真实源TSS全部5643条作p99校准，保留既有float32相对容差判定；实际设置见recipe.json。
+原Gen：79.400000%；对应Gen+GCAD：91.329480%；完整组：94.047619%。
+同模型全池p99配置84.946237%另行保留；所有旧尝试不覆盖。
+
+复评命令（在已有运行环境中；输出文件必须为新文件）：
+python tools/gen_rasr_experiment.py replay-profile --run gen-rasr-sp-mt-fullpool-20261204 --profile source-p99 --device cuda --output runs/sp-mt-source-p99-replay.json
+配置、阈值、逐条预测在本目录；数据与模型位置和校验值见assets.json，勿删除引用目录。
+本地正式归档，尚未上传GitHub。

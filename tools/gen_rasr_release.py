@@ -1,0 +1,265 @@
+"""Selected Gen+RaSR records: incremental packaging, restoration and replay.
+
+No training, generation, test-based parameter selection or environment changes.
+Original sealed records and the eighteen-group release remain unchanged.
+"""
+import argparse
+import base64
+import copy
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import sys
+import time
+import urllib.error
+import zipfile
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT));sys.path.insert(0,str(ROOT/'tools'))
+from tools import portable_project as p
+FAMILY=ROOT/'formal_experiments/Gen_RaSR'
+STATE=ROOT/'runs/continuation-20261207'
+BRANCH='codex/smartgen-gcad-rasr'
+TAG='gen-rasr-formal-20261207'
+SOURCES={
+ 'SP-ST':('gen-rasr-sp-st-20261204','gen-rasr-sp-st-20261204'),
+ 'US-ST':('gen-rasr-us-st-20261204','gen-rasr-us-st-20261204'),
+ 'FR-ST':('gen-rasr-fr-st-20261204','gen-rasr-fr-st-20261204'),
+ 'SP-MT':('gen-rasr-sp-mt-fullpool-20261204','gen-rasr-sp-mt-20261204'),
+ 'US-MT':('gen-rasr-us-mt-20261204','gen-rasr-us-mt-20261204'),
+}
+
+def ref(path):
+    return dict(path=path.relative_to(ROOT).as_posix(),bytes=path.stat().st_size,sha256=p.digest(path))
+
+def register_st():
+    registry=p.read(FAMILY/'registry.json')
+    for scenario in ['SP-ST','US-ST']:
+        folder=FAMILY/scenario
+        if (folder/'seal.json').exists():continue
+        source=ROOT/'runs'/SOURCES[scenario][0]
+        seal=p.read(source/'seal.json'); assert seal['completed']
+        for item in p.read(source/'files.json')['files']:
+            assert p.digest(p.inside(source,item['path']))==item['sha256']
+        summary=p.read(source/'summary.json');assert summary['within_requested_comparison_range']
+        folder.mkdir(exist_ok=True)
+        for target,origin in [('recipe.json','recipe.json'),('calibration.json','detector/calibration.json'),
+            ('result.json','result.json'),('predictions.npz','detector/continuous_scores.npz'),
+            ('report.txt','report.txt'),('summary.json','summary.json'),('generation-summary.json','generation-summary.json')]:
+            original=source/origin
+            if origin=='recipe.json' and not original.exists():original=source/'effective_recipe.json'
+            shutil.copy2(original,folder/target)
+        p.write(folder/'selection.json',dict(scenario=scenario,method='Gen_RaSR',
+            status='正式消融实验组',source_run=source.relative_to(ROOT).as_posix(),
+            authority='Human 2026-12-07: upload previously completed selected formal Gen+RaSR groups',
+            source_records_preserved=True,new_generation_calls=0,new_training_runs=0))
+        p.write(folder/'assets.json',dict(path_base='repository root',
+            files=[ref(source/'detector'/name) for name in ['detector.pth','train.pkl','validation.pkl']]))
+        p.write(folder/'seal.json',dict(scenario=scenario,method='Gen_RaSR',
+            f1_score=summary['metrics']['f1_score'],files=[ref(f) for f in sorted(folder.iterdir()) if f.is_file()],
+            source_files_unchanged=True,new_generation_calls=0,new_training_runs=0))
+        registry['formal_groups'].append(dict(id=scenario+'-Gen_RaSR',scenario=scenario,
+            method='Gen_RaSR',status='正式消融实验组',path=folder.relative_to(ROOT).as_posix(),metrics=summary['metrics']))
+    registry['scope']='Gen_RaSR formal selections; original eighteen-group registry unchanged'
+    p.write(FAMILY/'registry.json',registry)
+
+def prepare():
+    register_st()
+    archives=[]
+    for scenario,(model_run,generation_run) in SOURCES.items():
+        folder=FAMILY/scenario
+        for item in p.read(folder/'seal.json')['files']:
+            assert p.digest(p.inside(ROOT,item['path']))==item['sha256']
+        own=ROOT/'runs'/model_run;gen=ROOT/'runs'/generation_run
+        spec=copy.deepcopy(p.read(folder/'recipe.json'))
+        spec['detector']['threshold']=p.read(folder/'calibration.json')['threshold']
+        plan={}
+        def add(source,destination):
+            assert source.is_file()
+            name=destination.relative_to(ROOT).as_posix()
+            if name in plan:assert plan[name]==ref(source)
+            plan[name]=ref(source)
+        add(own/'detector/detector.pth',folder/'models/detector.pth')
+        assert p.digest(own/'detector/detector.pth')==p.read(folder/'calibration.json')['checkpoint_sha256']
+        for name in ['train.pkl','validation.pkl']:
+            add(own/'detector'/name,folder/'data/detector'/name)
+        add(folder/'predictions.npz',folder/'data/predictions.npz')
+        tof=p.read(gen/'tof.json')
+        add(p.inside(gen,tof['data']),folder/'data/tof.pkl')
+        raw=p.inside(gen,tof['data'].replace('_seq_filter_true.pkl','_seq.pkl'))
+        add(raw,folder/'data/generated.pkl')
+        for base,target in [(gen/'calls',folder/'_internal/generation/calls'),
+                            (gen/'runtime/check_model',folder/'models/tof')]:
+            for source in sorted(base.rglob('*')):
+                if source.is_file() and '__pycache__' not in source.parts:
+                    add(source,target/source.relative_to(base))
+        for name in ['lineage.json','generation-summary.json','selection.json','tof.json','tof.log',
+            'generation-authorization.json','history-review.json','format-repair-authorization.json','attempt-authorization.json']:
+            if (gen/name).is_file():add(gen/name,folder/'_internal/generation'/name)
+        # Required raw receipts of approved retry/format repair are provenance,
+        # not extra experimental groups or alternative models.
+        if scenario=='US-MT':
+            assets=p.read(folder/'assets.json')['files']
+            for item in assets:
+                if item['path'].startswith(('runs/us-mt-format-repair-20261205/original-call-18/',
+                                           'runs/us-mt-resume-20261204/failed-attempt-call-07/')):
+                    add(p.inside(ROOT,item['path']),folder/'_internal/provenance'/item['path'])
+        for key,name in [('detector','models/detector.pth'),('tof_generated','data/tof.pkl'),
+                         ('raw_generated','data/generated.pkl'),('cached_scores','data/predictions.npz')]:
+            dest=folder/name
+            spec['assets'][key]=dict(path=dest.relative_to(ROOT).as_posix(),sha256=plan[dest.relative_to(ROOT).as_posix()]['sha256'])
+        p.write(folder/'portable.json',spec)
+        records=[dict(path=dest,bytes=item['bytes'],sha256=item['sha256'],original_source=item['path']) for dest,item in sorted(plan.items())]
+        p.write(folder/'bundle-manifest.json',dict(scenario=scenario,files=records,
+            includes_only_selected_model=True,alternative_experiment_models_included=False))
+        archive=ROOT/'rasr_research/backups'/('gen-rasr-'+scenario.lower()+'-formal-20261207.zip')
+        if not archive.exists():
+            with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=1) as bundle:
+                for dest,item in plan.items():bundle.write(p.inside(ROOT,item['path']),dest)
+        # All ZIP members must match this exact immutable mapping; no trial data.
+        with zipfile.ZipFile(archive) as bundle:
+            assert set(bundle.namelist())==set(plan)
+            for member in bundle.infolist():
+                item=plan[member.filename]
+                assert member.file_size==item['bytes']
+                with bundle.open(member) as stream:
+                    h=hashlib.sha256()
+                    for block in iter(lambda:stream.read(1024*1024),b''):h.update(block)
+                    assert h.hexdigest()==item['sha256']
+        archives.append(dict(archive=archive.name,bytes=archive.stat().st_size,sha256=p.digest(archive),
+            scenario=scenario,url='https://github.com/heyanggg/genGcad/releases/download/'+TAG+'/'+archive.name))
+        print('PACKED '+scenario+' '+str(archive.stat().st_size),flush=True)
+    groups=p.read(FAMILY/'registry.json')['formal_groups']
+    p.write(FAMILY/'release.json',dict(schema_version=1,method='Gen_RaSR',branch=BRANCH,release_tag=TAG,
+        groups=[g['scenario'] for g in groups],archives=archives,bytes=sum(a['bytes'] for a in archives),
+        requires_base_release='release.json at repository root',availability='prepared'))
+    p.write(FAMILY/'results.json',dict(method='Gen+RaSR',groups=groups))
+    (FAMILY/'directory.txt').write_text('Gen+RaSR 正式消融实验\n\n'+
+        '\n'.join(g['scenario']+'：'+format(g['metrics']['f1_score']*100,'.6f')+'% → '+g['scenario']+'/report.txt' for g in groups)+
+        '\n\n完整数据与所选模型见本目录release.json；用法见docs/GEN_RASR.md。\n',encoding='utf-8')
+    p.write(STATE/'package-receipt.json',dict(archives=archives,bytes=sum(a['bytes'] for a in archives),
+        selected_groups=list(SOURCES),other_experiment_groups_included=False))
+
+def publish():
+    from publish_formal_suite import GitHub,BASE
+    client=GitHub();metadata=p.read(FAMILY/'release.json')
+    before=p.read(STATE/'remote-before.json')
+    head=client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']
+    progress=STATE/'publication-progress.json'
+    expected=p.read(progress)['head'] if progress.exists() else before['head']
+    assert head==expected,'Remote changed; inspect before retrying'
+    try:release=client.api('GET',BASE+'/releases/tags/'+TAG)
+    except urllib.error.HTTPError as error:
+        if error.code!=404:raise
+        release=client.api('POST',BASE+'/releases',dict(tag_name=TAG,target_commitish=head,
+            name='Gen+RaSR 五组正式消融实验',body='SP-ST、US-ST、FR-ST、SP-MT、US-MT。仅收录所选结果、独立生成原件和对应模型，不含其他实验组。',draft=True,prerelease=False))
+    for item in metadata['archives']:
+        path=ROOT/'rasr_research/backups'/item['archive']
+        assert p.digest(path)==item['sha256']
+        asset=client.upload_asset(release,item,path)
+        item['url']=asset['browser_download_url']
+        p.write(STATE/(item['scenario']+'-upload.json'),dict(name=item['archive'],bytes=asset['size'],
+            digest=asset['digest'],url=asset['browser_download_url']))
+    metadata.update(availability='published',release_url=release['html_url'])
+    p.write(FAMILY/'release.json',metadata)
+    deadline=time.time()+600
+    while not (STATE/'replay-verification.json').exists():
+        if time.time()>deadline:raise RuntimeError('Replay verification not ready; draft assets retained, branch not changed')
+        print('Waiting for five selected-model replay verification.',flush=True)
+        time.sleep(10)
+    assert p.read(STATE/'replay-verification.json')['verified']
+    contents={}
+    for scenario in SOURCES:
+        for f in (FAMILY/scenario).iterdir():
+            if f.is_file() and f.suffix in ('.json','.txt','.md'):
+                contents[f.relative_to(ROOT).as_posix()]=f.read_text(encoding='utf-8')
+    for name in ['release.json','results.json','directory.txt']:
+        contents['formal_experiments/Gen_RaSR/'+name]=(FAMILY/name).read_text(encoding='utf-8')
+    # The public registry contains only selected groups; original local history
+    # remains intact in the local registry and original sealed records.
+    contents['formal_experiments/Gen_RaSR/registry.json']=json.dumps(dict(
+        schema_version=1,formal_groups=p.read(FAMILY/'registry.json')['formal_groups'],
+        release='formal_experiments/Gen_RaSR/release.json'),ensure_ascii=False,indent=2)+'\n'
+    for name in ['tools/gen_rasr_release.py','tools/gen_rasr_experiment.py','tools/portable_project.py',
+                 'configs/gen_rasr.json','tests/test_gen_rasr.py','tests/test_gen_rasr_release.py','docs/GEN_RASR.md']:
+        contents[name]=(ROOT/name).read_text(encoding='utf-8')
+    remote=client.api('GET',BASE+'/contents/README.md?ref='+head)
+    readme=base64.b64decode(remote['content']).decode('utf-8')
+    marker='<!-- GEN_RASR_FORMAL -->'
+    if marker not in readme:
+        readme+=('\n\n'+marker+'\n## Gen+RaSR 正式消融实验\n\n'+
+            '新增5组Gen+RaSR所选正式实验，见[结果汇总](formal_experiments/Gen_RaSR/results.json)及[恢复与复评说明](docs/GEN_RASR.md)。'+
+            '报告、配置和代码可直接阅读；数据与所选模型按组存放于本目录release.json列出的Release附件。原18组记录不变。\n')
+    contents['README.md']=readme
+    tree_sha=client.api('GET',BASE+'/git/commits/'+head)['tree']['sha']
+    tree=client.api('POST',BASE+'/git/trees',dict(base_tree=tree_sha,
+        tree=[dict(path=name,mode='100644',type='blob',content=text) for name,text in contents.items()]))
+    commit=client.api('POST',BASE+'/git/commits',dict(message='Add five selected Gen+RaSR formal experiments and verified portable assets',
+        tree=tree['sha'],parents=[head]))
+    assert client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']==head
+    client.api('PATCH',BASE+'/git/refs/heads/'+BRANCH,dict(sha=commit['sha'],force=False))
+    p.write(progress,dict(head=commit['sha'],parent=head,branch=BRANCH))
+    assert client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']==commit['sha']
+    client.api('PATCH',BASE+'/releases/'+str(release['id']),dict(draft=False,target_commitish=commit['sha']))
+    for scenario in SOURCES:
+        remote=client.api('GET',BASE+'/contents/formal_experiments/Gen_RaSR/'+scenario+'/result.json?ref='+commit['sha'])
+        assert json.loads(base64.b64decode(remote['content']))==p.read(FAMILY/scenario/'result.json')
+    receipt=dict(github_uploaded=True,branch=BRANCH,commit=commit['sha'],parent=head,
+        release=release['html_url'],groups=list(SOURCES),archives=metadata['archives'],
+        nonformal_groups_uploaded=False,original18_records_unchanged=True,main_branch_changed=False)
+    p.write(STATE/'publication.json',receipt)
+    print(json.dumps(receipt,ensure_ascii=False,indent=2),flush=True)
+
+def verify():
+    count=0
+    for scenario in SOURCES:
+        folder=FAMILY/scenario
+        for item in p.read(folder/'bundle-manifest.json')['files']:
+            path=p.inside(ROOT,item['path'])
+            assert path.stat().st_size==item['bytes'] and p.digest(path)==item['sha256']
+            count+=1
+        spec=p.read(folder/'portable.json')
+        for key in spec['assets']:p.asset(spec,key,True)
+    print(json.dumps(dict(verified=True,files=count,groups=list(SOURCES))))
+
+def restore(directory,check_only=False):
+    from restore_incremental import restore as original_restore
+    original_restore(p.read(FAMILY/'release.json'),directory,ROOT,check_only=check_only)
+
+def replay(scenario,output,device):
+    import numpy as np
+    import torch
+    from baseline1 import setup_seed
+    from rasr_research.evaluation.tune_detector import model_for,vocabulary_size
+    folder=FAMILY/scenario;spec=p.read(folder/'portable.json')
+    target=p.inside(ROOT,output)
+    assert ROOT/'runs' in target.parents and not target.exists()
+    setup_seed(spec['seed']);dev=torch.device(device)
+    model=model_for(vocabulary_size(spec['dataset']),dev)
+    model.load_state_dict(torch.load(p.asset(spec,'detector',True),map_location=dev))
+    rows,labels=p.test_rows(spec);values=p.scores(model,rows,spec,dev)
+    predictions=p.decide(values,spec)
+    with np.load(p.asset(spec,'cached_scores',True)) as saved:
+        assert np.array_equal(labels,saved['labels'])
+        assert np.allclose(values,saved['scores'],rtol=2e-4,atol=2e-6)
+        assert np.array_equal(predictions,saved['predictions'])
+    result=dict(scenario=scenario,method='Gen_RaSR',metrics=p.metrics(labels,values,predictions),
+        generation_calls=0,training_runs=0,cached_predictions_equal=True)
+    assert result['metrics']['f1_score']==p.read(folder/'result.json')['metrics']['f1_score']
+    p.write(target,result);print(json.dumps(result,indent=2))
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('action',choices=['prepare','publish','restore','verify','replay'])
+    parser.add_argument('--allow-upload',action='store_true')
+    parser.add_argument('--directory',default='..');parser.add_argument('--check-only',action='store_true')
+    parser.add_argument('--scenario',choices=list(SOURCES));parser.add_argument('--output')
+    parser.add_argument('--device',choices=['cpu','cuda'],default='cuda')
+    args=parser.parse_args()
+    if args.action=='publish':
+        if not args.allow_upload:parser.error('Explicit upload authorization required')
+        publish()
+    elif args.action=='restore':restore(args.directory,args.check_only)
+    elif args.action=='replay':replay(args.scenario,args.output,args.device)
+    else:globals()[args.action]()

@@ -1,0 +1,55 @@
+{
+  "scenario": "US-ST",
+  "method": "Gen_RaSR",
+  "f1_score": 0.9574603174603175,
+  "files": [
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/assets.json",
+      "bytes": 631,
+      "sha256": "57d0b12fed0035be918b57a0016fb8efe7f34ec34365f8e387ab04f652dc7e8d"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/calibration.json",
+      "bytes": 619,
+      "sha256": "34d7656fd247de5525866411d8fd03f616f0fae31972fa2381e9f9a51add25de"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/generation-summary.json",
+      "bytes": 376,
+      "sha256": "0e5c4c005b42c4b5aa460f0f474359100a047cb1076e14e80c089a12e975d920"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/predictions.npz",
+      "bytes": 12845,
+      "sha256": "cd703d5f4f86d3c4b8a4c3ae6fc2da2f9378fe9438e3d5d46bff0b6ac181ddc4"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/recipe.json",
+      "bytes": 5655,
+      "sha256": "6da6650af7899c88ac7392b27d747615d7060d3a4edd686984f44bb9344a0ee0"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/report.txt",
+      "bytes": 865,
+      "sha256": "ead2ad83a88cb2d623f52a3eaac1ce81da03bcd85157b5a2f6132dc43bb24324"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/result.json",
+      "bytes": 562,
+      "sha256": "70b38d5d79ed2cca975f5f35c0aee1f8cfb9556c00e3d0e906388bc3829ee1c8"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/selection.json",
+      "bytes": 332,
+      "sha256": "b2ce7c658b2efa54420b786dbee55f9f14e4ab78ec4833296514b7c4bf79aa34"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-ST/summary.json",
+      "bytes": 2819,
+      "sha256": "046da7fd2d610627074d0a8144529cd653fffe6ca7a373c4e91581e30188b3aa"
+    }
+  ],
+  "source_files_unchanged": true,
+  "new_generation_calls": 0,
+  "new_training_runs": 0
+}

@@ -1,0 +1,23 @@
+{
+  "scenario": "SP-MT",
+  "method": "Gen_RaSR",
+  "status": "正式实验组",
+  "registered_at": "2026-12-04T15:32:20.676176+00:00",
+  "authority": "User: 保存好了吗，好了就开始下一组; standing instruction to preserve successful groups",
+  "selected_source": {
+    "path": "runs/gen-rasr-sp-mt-fullpool-20261204/profiles/source-p99/result.json",
+    "bytes": 539,
+    "sha256": "7efd09fd3cecaf99697c56b33f43f3663696d0dd3876848efe2ef2942e6de058"
+  },
+  "selected_predictions": {
+    "path": "runs/gen-rasr-sp-mt-fullpool-20261204/profiles/source-p99/continuous_scores.npz",
+    "bytes": 1369,
+    "sha256": "7091a655265a17093cb4a00e9be7d972e1b063229985524df1df82815d2b363a"
+  },
+  "generation_parent": "runs/gen-rasr-sp-mt-20261204",
+  "own_model_run": "runs/gen-rasr-sp-mt-fullpool-20261204",
+  "selected_profile": "source-p99",
+  "actual_new_generation_calls": 0,
+  "source_records_preserved": true,
+  "github_modified": false
+}

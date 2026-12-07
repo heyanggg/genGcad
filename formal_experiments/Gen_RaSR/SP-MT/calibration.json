@@ -1,0 +1,30 @@
+{
+  "threshold": 0.0008661571773700416,
+  "parameters": {
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "score": "mean",
+    "percentile": 99.0,
+    "seed": 2024,
+    "input_feature": "device",
+    "scoring_batch_size": 1,
+    "split": "all",
+    "calibration_views": false,
+    "calibration_source": "source_tss",
+    "rtol": 1.1920928955078125e-07,
+    "atol": 0.0
+  },
+  "train_count": 87,
+  "validation_count": 0,
+  "calibration_count": 5643,
+  "calibration_source": "complete real source TSS I in original order",
+  "source_asset": {
+    "path": "formal_experiments/datasets/augmentation/SP-MT/I.pkl",
+    "sha256": "045695c28003a999d30386fffdcc6532b218bc326267dde348fce8c63021bb22"
+  },
+  "checkpoint_sha256": "448c896298f520ca6d3300f487a29d7ab0f5db759e7b017c4ad373eca0a9dc6b",
+  "in_sample_calibration": false,
+  "target_test_read": false
+}

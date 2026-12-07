@@ -1,0 +1,1937 @@
+{
+  "path_base": "repository root",
+  "storage": "references to existing immutable data/models; no project-code copy",
+  "keep_referenced_runs": true,
+  "files": [
+    {
+      "path": "formal_experiments/datasets/augmentation/US-MT/B3_J.pkl",
+      "bytes": 6665068,
+      "sha256": "486422d5546e59cf10dfd4180a4abc4c46d00e91c777e27d99541f78cf6370f2"
+    },
+    {
+      "path": "formal_experiments/datasets/augmentation/US-MT/I.pkl",
+      "bytes": 1764102,
+      "sha256": "38b99f5c8dbe6cf157f64cb896b6357602df615a37c9d9941fa5337504431bf5"
+    },
+    {
+      "path": "formal_experiments/datasets/augmentation/US-MT/relations.npz",
+      "bytes": 630302,
+      "sha256": "209e0594758f28177c640a37df835d558484c9e706a637be6524353bdc40097c"
+    },
+    {
+      "path": "formal_experiments/datasets/augmentation/US-MT/split.json",
+      "bytes": 677386,
+      "sha256": "d01eafc4fa55843cdc27372401f5e0e3152ae6cb8f366700a14780cb9e1081b1"
+    },
+    {
+      "path": "formal_experiments/datasets/semantic_embeddings/us_embeddings.json",
+      "bytes": 2905581,
+      "sha256": "79a15b124b5f1d14c990b5a7ac7b5f7c3d08f76ed5a3b5d4f0d674435f52c464"
+    },
+    {
+      "path": "formal_experiments/datasets/source/us/single/split_trn.pkl",
+      "bytes": 420258,
+      "sha256": "7b412ed3763aa80aa2c9b484e1f8a27e061743aeb5dfc05bd04fe58f197ff75e"
+    },
+    {
+      "path": "formal_experiments/datasets/source/us/single/trn.pkl",
+      "bytes": 348281,
+      "sha256": "25151136a1816404a00e018ce68b18d09e7f9d4228183ce448650b1c6cff48d3"
+    },
+    {
+      "path": "formal_experiments/datasets/test/us/multiple/attack.pkl",
+      "bytes": 121607,
+      "sha256": "cd0d5f8a0ea2a1d3f6ed77cd1e16a764fdabe81ac23c3ff7e4802cc1c3722628"
+    },
+    {
+      "path": "formal_experiments/datasets/test/us/multiple/normal.pkl",
+      "bytes": 108851,
+      "sha256": "e77b413f676c5eb1b3c1731f8f3dcbaf0a3bb93c0b258392ca6b4a5351d5f884"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-MT/models/ssc/model.pth",
+      "bytes": 23727259,
+      "sha256": "cdd99d4480c64673233d3801df72b29dad2a12b25577edf498ddfdb9d919a4ae"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/ablation.json",
+      "bytes": 12570,
+      "sha256": "c388fd09bc95aaea563e5d60d2952a5b83ca9011ddc95d1bd4a628f7a7df3f5e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/input_audit.json",
+      "bytes": 19349,
+      "sha256": "efa4acceb2bdb56524988d19141312dece356c9bebbd7e079610da194b3396eb"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/prompt.txt",
+      "bytes": 23294,
+      "sha256": "ce501224298eef90d727ac9d700b3d3fa6c47f6ed4429f5c15ee633beabe0a54"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/request.json",
+      "bytes": 170,
+      "sha256": "f00a4ebf8b6e85471accde30589b49e2796467c39ad7da076ae33a36bc5a6862"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/response.txt",
+      "bytes": 5478,
+      "sha256": "73dced6805aea232533076c8496e89df050f5354e262e9ecc2ed6ea0dde0a13f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/stderr.txt",
+      "bytes": 30733,
+      "sha256": "c3671b9ee8795b3670ac6bdb0dfdd1864189453feb884065010b880918ef6a54"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/stdout.txt",
+      "bytes": 5480,
+      "sha256": "2b0ed6e66b496a945310e22845e71a72e0e0128336bb1a7d80665a25bf8e6faa"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/worker-claim.json",
+      "bytes": 63,
+      "sha256": "3a960dac3b035128c7bc4a400c190335540bd1e493f36d816d2d6fbddcb1c585"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-00/worker-timing.json",
+      "bytes": 37,
+      "sha256": "56a34644f08e2c7eb1e53513f8e164702227eb5541219edad4030f5ecef8c382"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/input_audit.json",
+      "bytes": 23995,
+      "sha256": "6ca52758c17d89494b1abac66bd15e729abeb1d043b51d492c63ee620c3f707c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/prompt.txt",
+      "bytes": 24924,
+      "sha256": "a83431dadf533c80ac9ed93b5b7c7c16e84640d3962a861c291da8510f0937bb"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/request.json",
+      "bytes": 170,
+      "sha256": "2674d5a109f99460e6d456503179fe67563dbd4780cb865a3f78481e00ca776e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/response.txt",
+      "bytes": 6343,
+      "sha256": "97eb5609400c6b1b2a2d9d6210555e4edf87a5cf106aaa685e0a96066ec728e6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/stderr.txt",
+      "bytes": 33228,
+      "sha256": "c0fedb9c4154c72efac119f2a0fe260b0c84958f99c8055583d525c7260fa914"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/stdout.txt",
+      "bytes": 6345,
+      "sha256": "78c31cbe65cf678a6cd58862052a5e4ea3134069116e904c38fa500fef853f44"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/worker-claim.json",
+      "bytes": 62,
+      "sha256": "0b11160c3d1cdcf9d52b8ec6d5bca7e59352284c9a639749f54c9530bd608ae4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-01/worker-timing.json",
+      "bytes": 38,
+      "sha256": "26eb261bc2265dd25329073c70f9e84d265c9e9975efb095f551cc1eb7ab012c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/input_audit.json",
+      "bytes": 22985,
+      "sha256": "3a2bc69160ef5fe86525d80905825cb71472dcb19f0f2eb5c842225e2eb73afd"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/prompt.txt",
+      "bytes": 24354,
+      "sha256": "a58377f34ee0b9a78ea31a0ad7a18ed1a271ae993e26d9e169c0a375ae9b2ab8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/request.json",
+      "bytes": 170,
+      "sha256": "f8162f7f9ff92bd15130841941a863da1d3bd21eef317cc335ffe8c97ea8cc8d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/response.txt",
+      "bytes": 6057,
+      "sha256": "9462bba7ff2878bbdccc8774f8302e474ecfc3a7e9022070699ea55513948323"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/stderr.txt",
+      "bytes": 32372,
+      "sha256": "9034266d858a31ff99229720ece6e9301411ad4c85deba03466f2a5e580c7289"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/stdout.txt",
+      "bytes": 6059,
+      "sha256": "a63abd9da3c775793019d10a176e519ff6f507544843d7f99c4b3a8aa94bdd1b"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/worker-claim.json",
+      "bytes": 63,
+      "sha256": "c595eccb85638f38393f7d1c21cc00f443cfb0987c992027ee5b561d557819c6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-02/worker-timing.json",
+      "bytes": 39,
+      "sha256": "c48695d62c54c3ca2746e3648ad35850618092a34e455e88fe14af9448fab86e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/input_audit.json",
+      "bytes": 3907,
+      "sha256": "59bc3d816bf3fa5655db843f019fe50c33c5c94df7ee87c23725cab68e8b2fe4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/prompt.txt",
+      "bytes": 20539,
+      "sha256": "d624346e04f027176b992d91343c25a451565181aa85db983e492d1fea7f811b"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/request.json",
+      "bytes": 170,
+      "sha256": "341ac8b98f1927f94df16d7d085be8a3b1eb3d1e144352b12662716ff098e59c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/response.txt",
+      "bytes": 4164,
+      "sha256": "5593b0cf07652574ee9cdab546bfed645decba37b769d626ecf9b85e54060ffb"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/stderr.txt",
+      "bytes": 26663,
+      "sha256": "dfdffef159dde42571b4d48e2ac9dd02583c13b3b3d96e4bc68fc2b46a2fc177"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/stdout.txt",
+      "bytes": 4166,
+      "sha256": "25e294b4adeff17a19a4c3f5d93657c88d46ac58b8ec683b88a134f946455d12"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/worker-claim.json",
+      "bytes": 63,
+      "sha256": "2e23ca036815f272d58d3003e5b391bb15068eea5a28ef2b7fcb49780e60cf83"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-03/worker-timing.json",
+      "bytes": 39,
+      "sha256": "4d5fdb1a8c0d20b3a527d5a7722b387bd20a2da572b3d66570a5afe42e145db4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/input_audit.json",
+      "bytes": 20089,
+      "sha256": "22d5eb924dcece9ca0c437aa271d39be69a7ea2107e6eac0c5acf49344940c01"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/prompt.txt",
+      "bytes": 23292,
+      "sha256": "e30ea3bff6c5e9ca47bb74cd4e3cfbc17198ee17b2cff213abef0b7eecf0fef5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/request.json",
+      "bytes": 170,
+      "sha256": "ea806fd950c63d72c5128eb5565baeb68cb4a12d266e3d4b196237d8b4e949cf"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/response.txt",
+      "bytes": 7199,
+      "sha256": "215d148d179f4a2a2f25afb1d905abd0cee26f4e413ca89746e1ab31901a0c8d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/stderr.txt",
+      "bytes": 32452,
+      "sha256": "c77563c6f20133c42aff805e614d685d492a33cfc256529087644537c910056d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/stdout.txt",
+      "bytes": 7201,
+      "sha256": "e3c65c4d6bf06e19d88842652cc4907767b2b342a5fd906b36e72776c2ca98fc"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/worker-claim.json",
+      "bytes": 63,
+      "sha256": "f6cfe5c87a6ff047966a16d07ca9f98f0d3511cbaabf8856a44b273c3105c484"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-04/worker-timing.json",
+      "bytes": 38,
+      "sha256": "b079055d82d080bf0602acf9106e2e763a95c35fcbca7abf922cb9040c65abe5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/input_audit.json",
+      "bytes": 23106,
+      "sha256": "f5946bd1f62c9fb0159f5c8c7e66e38c31eef5033183a5f08dd3394bfbe3100f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/prompt.txt",
+      "bytes": 24595,
+      "sha256": "f58af98564abec56ef5f150adc0cf0c9d05e9cd91c50adeff8045995fc059976"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/request.json",
+      "bytes": 170,
+      "sha256": "8410bf8fa38743d36bb655ca0fab3b11527e7bb2c9f1fb114f01775c8ab55ee8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/response.txt",
+      "bytes": 6984,
+      "sha256": "e74586b9edca0caa33e79c7a4526f0bd218c507477d059a9e1f9ff7e8a7cc622"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/stderr.txt",
+      "bytes": 33540,
+      "sha256": "31e956859355781f34e6d03e2fbe427ed54676063dc199bc70d3b1b623e8ea32"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/stdout.txt",
+      "bytes": 6986,
+      "sha256": "bb059897fc4370dbe7ba114d7e6181906d552f612e76bcff4f54359e44d77e8f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/worker-claim.json",
+      "bytes": 62,
+      "sha256": "36c72d2fb3c647d561bc48f415c98ea13d0dd6488ab98d88c1c7e8a86e4dd1ff"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-05/worker-timing.json",
+      "bytes": 39,
+      "sha256": "92af6bd6fc76e09b331d48f5890eac622b4a6ae8b23dc1ead3a740fb0072e9e9"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/input_audit.json",
+      "bytes": 21313,
+      "sha256": "fb9caf013ae88f00a745e0b8459b450145970f056a7543b73aed4f2b594f9f9e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/prompt.txt",
+      "bytes": 23813,
+      "sha256": "9fa8f52017ebf72fa168d3dbfaddbaef8835ea9171aa5112f4cfa1806ba9a0c9"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/request.json",
+      "bytes": 170,
+      "sha256": "d4164bf2b57bfd8cb130dcbb28331353e5a81bd1dc3a8eeb6cc5c6977e662eaf"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/response.txt",
+      "bytes": 8135,
+      "sha256": "46300930c1c93c3f8f6a9f8d0a95c2ad48f48b9f8ae725615fdd8f8481bae28c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/stderr.txt",
+      "bytes": 33909,
+      "sha256": "5e91b061fbdad57cc414a3574f1e871734cb97f5175a6c7141a13e1beb5d053d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/stdout.txt",
+      "bytes": 8137,
+      "sha256": "f384b1df3cc90ca5dadb87b261500641b98c6e3c3d313776ade67ff5d35943ca"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/worker-claim.json",
+      "bytes": 63,
+      "sha256": "b741fe22dfec8a9ff8b7c307a3113edfbdc562e624d28c7d1e76248c244644f7"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-06/worker-timing.json",
+      "bytes": 39,
+      "sha256": "2cc564206e15e242a1d36389f29c015f78117f0fa7198554d31f7375ae7f9708"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/input_audit.json",
+      "bytes": 15714,
+      "sha256": "6dfe5b7ab45230a73e7873a8e59a006cc1de23794b3611031b112db9fb0d8917"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/prompt.txt",
+      "bytes": 22634,
+      "sha256": "74fc5945de941d6d6c5c6aaa9fdc1cfdedb268b4c233dca1a5c6b2420eee9e37"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/request.json",
+      "bytes": 170,
+      "sha256": "5008e1a38a827a3d8615b89fff91ae486f9a37ab961772760351d5329c5ea1f7"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/response.txt",
+      "bytes": 8616,
+      "sha256": "5f968bb6640ddfe53d503a4fadc91c16806303ef078114ea2384e11654aa3e24"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/stderr.txt",
+      "bytes": 34321,
+      "sha256": "d18a91aee77c726b85f3c39b20bbca7a8680f595635bd701408df8a7637c6f27"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/stdout.txt",
+      "bytes": 8618,
+      "sha256": "e035dff48552adac72ae8bbb16279fab1f34400fcbe30e88c0a0a87378458b7a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/worker-claim.json",
+      "bytes": 61,
+      "sha256": "6f9031c82385925e0b8bad71b3b77a34786ff4806ba71f7efe324e86e4b3d868"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-07/worker-timing.json",
+      "bytes": 39,
+      "sha256": "9baa394d4039e20d81f9216326db221316ef1b43f7fa076d6afab8edebd1f593"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/input_audit.json",
+      "bytes": 22817,
+      "sha256": "4091ac764e723856825412c153de292c0bb628272f964bb92f2412247b3f1e11"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/prompt.txt",
+      "bytes": 24582,
+      "sha256": "160aad4995c5850cc49f9dc5a05a4cf834c14786bdbb48ca0ebd64a100e11021"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/request.json",
+      "bytes": 170,
+      "sha256": "9da6b7a527c4c0a32d6e2ad1cb234db96846e613d6426767aa94612dd072e9b2"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/response.txt",
+      "bytes": 4951,
+      "sha256": "4f9c756070d513ea6c4b1da37d2ef5184a9ff74618a8bdfb4da9819f434e8210"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/stderr.txt",
+      "bytes": 32883,
+      "sha256": "3a203ef94daff089dd7b23983fa1cad5c991dd1947760b55e2da1d3c7dbbd66f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/stdout.txt",
+      "bytes": 4953,
+      "sha256": "590b9bce06c257ff05e4ed25d2e2016c74a8e5f0f03c30d9c6b6ad1d09eed143"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/worker-claim.json",
+      "bytes": 62,
+      "sha256": "eb8750322ca3cd93b774d77604bcd2d9c440d638222c9735c0f393045d3eb7fb"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-08/worker-timing.json",
+      "bytes": 38,
+      "sha256": "7d8f4e68aba679bfe3c5e93dc573fa0921bdff110b7a2bc9605e27a14abb88f8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/input_audit.json",
+      "bytes": 20220,
+      "sha256": "79b9b1169e153144cbc223a5f5a360e714f52f5f64fb6d7bc848fc617f985549"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/prompt.txt",
+      "bytes": 23608,
+      "sha256": "8c9c8079ae18fd86455959050219f1eb03ee909994413aec780c95dc75dfe448"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/request.json",
+      "bytes": 170,
+      "sha256": "34e5e7e565d0e00086c4878a1fd9bbb61a1a9a91aac099b26434070e08eba1a6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/response.txt",
+      "bytes": 7393,
+      "sha256": "c36385cbfde36b472a3e22426980f7793d5ceba8c260b9bcdd56a3d95dbe3ea2"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/stderr.txt",
+      "bytes": 33238,
+      "sha256": "2f5a953ba9f338b67c96c4dedffeab2c3c2fd73e256b12336465c771dd2d75a4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/stdout.txt",
+      "bytes": 7395,
+      "sha256": "c2c4063e115a35f47b7242c610e7f858203beafee5eea48568ec32f5c980ff53"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/worker-claim.json",
+      "bytes": 62,
+      "sha256": "9cc272b7d500549662158ffe21ada6b88f9b0e4e18f6c937f170114fec3b8b94"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-09/worker-timing.json",
+      "bytes": 39,
+      "sha256": "c4aadff51f16fdb84c7fa4d5a331cc32e26e790531917a68463ecfe0ebcd029a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/input_audit.json",
+      "bytes": 20009,
+      "sha256": "c3ce89761ffe473f303b8fe1c6094e20e7823496b9a577fee14744dc8b8f20dc"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/prompt.txt",
+      "bytes": 23389,
+      "sha256": "2b1c4b313e85b8f1090266230835cddae9b688534ee713f7de48dbb42cc78249"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/request.json",
+      "bytes": 170,
+      "sha256": "fa9a6e43e0f215cf2eef23290186f5dc3c48199fba2ba5c8d461989243629a6e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/response.txt",
+      "bytes": 7533,
+      "sha256": "0be15bfab5256bb96ab57f1d18e2748037f6748d14b3c1d92f864fe3eef4c869"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/stderr.txt",
+      "bytes": 33281,
+      "sha256": "1b8ffc38805749fca5dc2aa15b0259636f08fabbc2c963e6663d6da67a50dcdc"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/stdout.txt",
+      "bytes": 7535,
+      "sha256": "3257d3372ff171c3584dbe9cafe71a5bc29541542c660f8a337b7bd3c2d7c2a9"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/worker-claim.json",
+      "bytes": 62,
+      "sha256": "f2ff2d46949feef9dbdc8c68470d0ffda397127bacbc2a3007dcf7dd94ae635c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-10/worker-timing.json",
+      "bytes": 39,
+      "sha256": "e9d08acf52a3a45968f21c2f329631c9f73f74ccc4dbb3b050841fa11290f401"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/input_audit.json",
+      "bytes": 21101,
+      "sha256": "00c70e938688626f9869e9e783626029c2abf88c1b2e2119e25a243bf6a50ec7"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/prompt.txt",
+      "bytes": 23942,
+      "sha256": "903af6eb373c49767cfc4214946b02eb61e69a2c9f7e115cdac56c4392219733"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/request.json",
+      "bytes": 170,
+      "sha256": "e77e70766720ae09020e95aa26450e0b59eb8bc1d4cf4e372b9ecb16e2506295"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/response.txt",
+      "bytes": 5839,
+      "sha256": "32016b0dae170e1feb8d4a5d1d2c09f94c9d5b3a9eb8cca8ccd1e1c5a2f164d1"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/stderr.txt",
+      "bytes": 32852,
+      "sha256": "17a1578fc655071ec634d658af6b46410761358c01bf945eecd13824b7447f2c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/stdout.txt",
+      "bytes": 5841,
+      "sha256": "93d8998203bb5df799e76b791ff26c9e8858bc139eaf9d051d0959388c5d8ee5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/worker-claim.json",
+      "bytes": 61,
+      "sha256": "052ab26a30741404bea8f72cf6322e7237937e4b18de6fb723a2367d42cb6b2a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-11/worker-timing.json",
+      "bytes": 39,
+      "sha256": "f4442cbccddbc2e3789d0fae070da3ed399579b3845fd27bfdd100ecbe6e0b96"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/input_audit.json",
+      "bytes": 21372,
+      "sha256": "3df709e64ff76af5324a18e4850baf7a1a1ca054f7b860bc9847b3c081de67fe"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/prompt.txt",
+      "bytes": 24054,
+      "sha256": "5b79e9094902dd8a830f58ff728ac38f5d14811650cddf8bf7d47506b84b161b"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/request.json",
+      "bytes": 170,
+      "sha256": "c57a2b0e7c54e936deea8d6cc42edcde9800678aaabb84fdcd602b1bc133b478"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/response.txt",
+      "bytes": 7138,
+      "sha256": "07ca20e248d05adfb05663d6e1049312f758441ea314c6959a9c7be77693e42f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/stderr.txt",
+      "bytes": 34337,
+      "sha256": "83613e214b5610870b6bdb265965cc3ffd5f6158a0ace1d296736f537da419b6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/stdout.txt",
+      "bytes": 7140,
+      "sha256": "50f66eba6e332669faaaf0c5d349c1495d47f71ceaa9576f019f75e5e2fb7177"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/worker-claim.json",
+      "bytes": 62,
+      "sha256": "f8b42139a7b88d70f49dcfd5d46f4f5a5e2030e11e204a761ee9103d27462433"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-12/worker-timing.json",
+      "bytes": 39,
+      "sha256": "18019094daa8c86dec91debb53b640a4c8c8fed07ad92dd7943b3d42da14ffbd"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/input_audit.json",
+      "bytes": 9306,
+      "sha256": "e8814858fc90681cc46db41706a9b523875602e07d99e9cc364ce905d07e7a8e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/prompt.txt",
+      "bytes": 21584,
+      "sha256": "007de2fe8072d7c97dc701529db7b082f460ce0e3590bf83e392785e57aeddf6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/request.json",
+      "bytes": 170,
+      "sha256": "2af69797504024b332aac184b636e35e6005284524c499313052aef325b24bf3"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/response.txt",
+      "bytes": 7586,
+      "sha256": "f1a0e51294aa2ce7ac208c5e9707fc47608c341edfa50bbe7d06e896322549af"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/stderr.txt",
+      "bytes": 32241,
+      "sha256": "6730ff7b680a3fcf9503d7f653703a0edd3e08b9bf7e966f010c698de36721d3"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/stdout.txt",
+      "bytes": 7588,
+      "sha256": "253f90e489cc9f64c626c5fa303b32d0d909a3c2071165ce85dcc5528fbc34a3"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/worker-claim.json",
+      "bytes": 61,
+      "sha256": "f34bb770a8516ee305dc52416fc728343cb44962d896cdc52e3c446f284e9bf8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-13/worker-timing.json",
+      "bytes": 39,
+      "sha256": "344c71f12e5f2af624b1f2e9b14c44ff48acc57c7083304a2ec448850e72c13b"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/input_audit.json",
+      "bytes": 20074,
+      "sha256": "dd000018dae6ba617a3d29fbb40bb0d209e2e7f40817eb349569b7d5d56a57f6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/prompt.txt",
+      "bytes": 23437,
+      "sha256": "dd1635843716ebbb75b472c5072a3adacf4fe12e77d3ff4627b6d4b4bcb8eb97"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/request.json",
+      "bytes": 170,
+      "sha256": "38a1bc11587a49fbaa0feb3d1103112d49066bd7dfbd32ecaaa1bcff17bac13e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/response.txt",
+      "bytes": 7197,
+      "sha256": "eb4a3abb3c663faba17937bd3796c97c1ffb5e5f2311c96f51c09d12fd0a327c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/stderr.txt",
+      "bytes": 33375,
+      "sha256": "c2e5438b50f5834c1dc0c325b37aa5806c9dd972b395b9beb590adbc3d4fc547"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/stdout.txt",
+      "bytes": 7199,
+      "sha256": "401a98d6f0366fcf7a8ca759cdb861fb0edd22cc91609e6047cb2f31222d8244"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/worker-claim.json",
+      "bytes": 62,
+      "sha256": "70d7ff1fede3331a57eedc97f3e80bb37e66aca88daba8a21d153720e41a5807"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-14/worker-timing.json",
+      "bytes": 39,
+      "sha256": "a7e8f687d6e4be37ca0b33888b6a756bc292454b372eea491759b9450e5acc87"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/input_audit.json",
+      "bytes": 21157,
+      "sha256": "a763b9586bc70314c3055b3a94c46069f933c7adbc45c3e1fc612e74a046aa84"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/prompt.txt",
+      "bytes": 23890,
+      "sha256": "1fb1aea545bf1ae8c7e0e4a108640f44d00f0ae454b3da950f35836b7b9fc03a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/request.json",
+      "bytes": 170,
+      "sha256": "73e2521e21b969316240266027c559e71cef8c5ef69f0f0c115d589266645994"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/response.txt",
+      "bytes": 6362,
+      "sha256": "1069b559e08238a54bc2e4d3dea769bb282c39a4527a8dffa0d71150abff786d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/stderr.txt",
+      "bytes": 32333,
+      "sha256": "c843fad4782592105e8c04f929eead3e1ef141b369f2a26091bef0fa4669c383"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/stdout.txt",
+      "bytes": 6364,
+      "sha256": "596767355859d2818f691923bdbb83db8e5c462c59c18d035521412a01b66a2b"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/worker-claim.json",
+      "bytes": 60,
+      "sha256": "25b1180043aa27328d2ba7e25eacf4855b31ae2cdfd121935ab421c938e97057"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-15/worker-timing.json",
+      "bytes": 38,
+      "sha256": "285c6a423cc6fdba699cdc5b3898a2ae540eef5fe79a08db670ed3984f419f1c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/input_audit.json",
+      "bytes": 23612,
+      "sha256": "dc728734192f035d32a1484541851c4fe58dd6cfacc752c432fe14078d9a4606"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/prompt.txt",
+      "bytes": 24659,
+      "sha256": "d8fe3ce0f87cdcfdd3e2846b2cdacb0007164b24c4b45734ae905513310dd018"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/request.json",
+      "bytes": 170,
+      "sha256": "afcfd2ba79ad9ceda81f94cb6fb2a48427e40a006ad1be28ef633cb22185268e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/response.txt",
+      "bytes": 8251,
+      "sha256": "5c4572e7271c815ba9f56989c2c105ff0600e8218bf1c10030af0b4cdbc17320"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/stderr.txt",
+      "bytes": 36055,
+      "sha256": "c30898285b3f8c1b5ba7942643f81cbf4b97885f932d1d315d096204424107e8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/stdout.txt",
+      "bytes": 8253,
+      "sha256": "1ecab6839ebac8ab4afbddd4af39209adc29e2325a6252914bbe7c442326d0a1"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/worker-claim.json",
+      "bytes": 61,
+      "sha256": "ba04e36a900c914654715bda67878ca23315364d3c5e67344ab77a1dc5ace874"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-16/worker-timing.json",
+      "bytes": 38,
+      "sha256": "ee4415a9136cf785ee6a6e3b3d2b2ad614ae40e2055b9af28b182c787de316df"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/input_audit.json",
+      "bytes": 20373,
+      "sha256": "f65e9e4cf0ee35bb277733b6184abe4a3aa3ad48130dabeba729d86d9c6b43cd"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/prompt.txt",
+      "bytes": 23871,
+      "sha256": "b68be2830126ae475b41711b0d5edfa020d43a04c796fc4e1a9a3c49e02427c1"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/request.json",
+      "bytes": 170,
+      "sha256": "853da0fa899d88f479852105a0bcfe2ebe89194729bd3affb717bd632581b03c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/response.txt",
+      "bytes": 6646,
+      "sha256": "d93d2dce3ee4cfe55a661381b45d4385661e9fbdd759380d88c9eb9c555702ea"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/stderr.txt",
+      "bytes": 33588,
+      "sha256": "0449f49fd3730ea58d17fa3d4b2314bbdad5fd519c3729d9bc2df6ea45decf8c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/stdout.txt",
+      "bytes": 6648,
+      "sha256": "cb5083504f16a5d843b3dc5afd0aff31bbf83b66fdee1b13474411faac564a03"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/worker-claim.json",
+      "bytes": 61,
+      "sha256": "d86d74199e8e150aa93d8886bf82ed90599160d8ed00c540fd3df1e280f72233"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-17/worker-timing.json",
+      "bytes": 39,
+      "sha256": "8822f65bd0e37e64def5476d25c4e195b63ef67c988747d668c97e91a93cf7d5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/format-repair.json",
+      "bytes": 2322,
+      "sha256": "50ecdff3cff9cada6a2586bb741475959a84e14ff955e5f19864864327d02095"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/input_audit.json",
+      "bytes": 1280,
+      "sha256": "9847bd062c0e4244a805df828a8ebb4c8d9eb8ce8dd0e825ae0c2941b6f15877"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/prompt.txt",
+      "bytes": 19912,
+      "sha256": "a7f4486f3d6f38522af81d1b6d7a7c7b483afce8c98c296f1f24db366a154272"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/request.json",
+      "bytes": 170,
+      "sha256": "8c9e15752fc5f0d34c884d93cc497e7081102ce5cb944fbe65c23f10da6852b8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/response.txt",
+      "bytes": 3307,
+      "sha256": "ff875c550ef8e0b172050d99a60bced0a501261882ab789419be15281e3a873c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/stderr.txt",
+      "bytes": 25312,
+      "sha256": "efc4ce838741e5e15cc15161183d90ab30b2a8faf996193a6bf55ad6f183297d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/stdout.txt",
+      "bytes": 3322,
+      "sha256": "55c54c06f04933dd97ac20559916ab45206fd227a082a8e79117bc3fc072c47c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-18/worker-claim.json",
+      "bytes": 62,
+      "sha256": "92f5579245829245390ad25e7e9e25c25783c095fd6f9ff87422450c54751751"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/input_audit.json",
+      "bytes": 20947,
+      "sha256": "9791a15fb98a657f7cc683ad5979b508433901c3d4b28086e89235e58e5ee44d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/prompt.txt",
+      "bytes": 23771,
+      "sha256": "8cf19a5c306333f1d0873daffca5ce52e2a97405237bdc33046194323c887cfe"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/request.json",
+      "bytes": 170,
+      "sha256": "758a43339f6e00ccdd827c451e74665f0989f9a605acc49ebfbfb2f34422f56d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/response.txt",
+      "bytes": 7733,
+      "sha256": "ea4ed48838ecea2de1768644ea4c6b1a9e3e17b04cb87773fd448dd753ec676f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/stderr.txt",
+      "bytes": 33585,
+      "sha256": "5f96f0120acfece7170f254c3111ecf4f874883598cabb2db64d1e03ca28396a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/stdout.txt",
+      "bytes": 7735,
+      "sha256": "6e54645fcd0151e41a1e75c8cd88f88ae121082b214dfa86dc3db46e2861a820"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/worker-claim.json",
+      "bytes": 62,
+      "sha256": "316bc526a3f968007f190d0448d2832f42476bd2c24b8a8bcbd260f652224387"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-19/worker-timing.json",
+      "bytes": 39,
+      "sha256": "507d05d98798b0a121f989faf753bad4b5c6a5efad85b5e5c4afd00c6a5ab70d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/input_audit.json",
+      "bytes": 20733,
+      "sha256": "27dfd76abcfb8680003f8d637d36484097e25c965a6fac520b35b1c68aa684c4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/prompt.txt",
+      "bytes": 23735,
+      "sha256": "3f3d05c50576ce35cbc6bac3221e6e461ec0413ed29eeeaa72c9d4c4d2b6995f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/request.json",
+      "bytes": 170,
+      "sha256": "9082856bfbdbfcc435cd09938b5873499f3e3b0ed0816db39c54d9d627c9cf7c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/response.txt",
+      "bytes": 6888,
+      "sha256": "5f487bf4604d231a42d73ee7dedc9ca48bce99baf8553383e4e899b5395cbe59"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/stderr.txt",
+      "bytes": 33694,
+      "sha256": "5ebdc6410d46a64596368649c09492d97d6ba63a751430eb80bd692f9a3b7b75"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/stdout.txt",
+      "bytes": 6890,
+      "sha256": "0ceba573b475d619b66f3bc1089f6289532b277fc11fb49b7df9f22a07cbc3c2"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/worker-claim.json",
+      "bytes": 63,
+      "sha256": "7df59c6a0f491b10b29d93d71d77f1280834dba96b0056940fa5b6c94a6049ed"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-20/worker-timing.json",
+      "bytes": 38,
+      "sha256": "579be9ed6cd17b1ef6ccc7d2533c3fcc5a4c63fb8379c4c8f07661da0898ede1"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/input_audit.json",
+      "bytes": 22357,
+      "sha256": "b1d68ad180f61bc74cac29cbcf7d512a5c1c6ac57829b1072097a638633d1704"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/prompt.txt",
+      "bytes": 24273,
+      "sha256": "4f3a985a7a830b4af3726a482a59c1ebabd82ee95825eef371344704773313e4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/request.json",
+      "bytes": 170,
+      "sha256": "eff228ec7a181877186bd5024a788f39147ae5560e61f22c792adc0330578cd1"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/response.txt",
+      "bytes": 7074,
+      "sha256": "5e1209e4be87468dbf27c9d8c5a5c01b6f17d64376af36fe2e1d505d10c5c8b2"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/stderr.txt",
+      "bytes": 35482,
+      "sha256": "17e3d637c5d9dc4f8737d03f1ac9af7c5483fbbc916dfbab1ef11a42e75e4a69"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/stdout.txt",
+      "bytes": 7076,
+      "sha256": "af3d9cd9f23676dcdcbd4b42cb0cbe1c115940ff0179ab9e63b847cbfc3c6a79"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/worker-claim.json",
+      "bytes": 63,
+      "sha256": "eed9339180c901fcce505e5667672c7e0aade0f149ff50a98d38418d806654c5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-21/worker-timing.json",
+      "bytes": 39,
+      "sha256": "052e9ec8c6a2de2bacf1c4d6efc4440c773558013c1c83c07410955c856c132c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/input_audit.json",
+      "bytes": 18154,
+      "sha256": "003a6d744b2257ad638daa4906367fee4454e8f8606149ce76bf270f2027887e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/prompt.txt",
+      "bytes": 22917,
+      "sha256": "1ae3973a557c32fe8b17b26c809433b5ba738fec5777f1d9f8beee97f30c0543"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/request.json",
+      "bytes": 170,
+      "sha256": "8f52f7b974707d088e36e7a4184c727daed4746401e023acfc8695171861784c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/response.txt",
+      "bytes": 8139,
+      "sha256": "1c07f83afe3025b398110700f93e85d6a92598487ea3a970c82110ccf4785d0a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/stderr.txt",
+      "bytes": 33137,
+      "sha256": "96a2178c018a476c936d510ad6033dd98dcb0434ba94b0809966bcaece9c32eb"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/stdout.txt",
+      "bytes": 8141,
+      "sha256": "a84a18c09defc84a524665cb0ba259596b4d9f03b6b90201149010fdf6fab4bc"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/worker-claim.json",
+      "bytes": 63,
+      "sha256": "9c3512b68ad8f887a437b83e25ce244902f89293f6b8caf683abdbf673751d50"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-22/worker-timing.json",
+      "bytes": 38,
+      "sha256": "d73cdd14ac38f519187520a70c8e53bc0aa7e82632f1a15ee0da9899a4e2d399"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/input_audit.json",
+      "bytes": 21259,
+      "sha256": "477d61e41965a703c5c93c771aa5e85f4f4b844797a5301b31cbc556ebe54a03"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/prompt.txt",
+      "bytes": 23870,
+      "sha256": "1c851b7e0213c1a85401a49b9320d989e30e7aa667e1140f6f932208a99d60ff"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/request.json",
+      "bytes": 170,
+      "sha256": "ab2742d3623db3dfa98e202cfab3fa04bd2a86eee093c052688dd300e2c9e449"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/response.txt",
+      "bytes": 6381,
+      "sha256": "e770e75afa0dade31a67f906a1877a8c27e589cef56a32e53aec8e8013626548"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/stderr.txt",
+      "bytes": 33653,
+      "sha256": "37a3b0e42f45b6087c5e58963094d85c16442be2b6f5b6285f7143f1a7f33046"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/stdout.txt",
+      "bytes": 6383,
+      "sha256": "a62e0a683bb1df12936406b4f2f1a8ee971b7064d65857969be0de0011116a33"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/worker-claim.json",
+      "bytes": 63,
+      "sha256": "5d5dfa38c944c5c0d5c7afbf41a1a70f03c0dc0e9a352dee176379bc8b365eaf"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-23/worker-timing.json",
+      "bytes": 38,
+      "sha256": "6ce379c070dec5ac5566e703c14ccf17d55e7f4fa65c7950d21ce8e5ec5f1f74"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/input_audit.json",
+      "bytes": 20684,
+      "sha256": "d8075cb216087144250197f70a152bf09417fbc1abeef3076b9a1ed40979d46d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/prompt.txt",
+      "bytes": 23823,
+      "sha256": "96d28ad1ad52bea5ea47319aa5f577b499043e35f26e505511b50264c9f5bdc4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/request.json",
+      "bytes": 170,
+      "sha256": "396afcd504ff07dc2803d562797f429db4b1fc42dd1901e2dd7c9adfaa603e12"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/response.txt",
+      "bytes": 7664,
+      "sha256": "925fb42f699fd4da40cbe19516dfcfa596993e6e4d4a762867a6008b74216148"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/stderr.txt",
+      "bytes": 33568,
+      "sha256": "80e23046149f0c84d91e931004c9418dc9f2e4d87957d773095a0a4868ceac04"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/stdout.txt",
+      "bytes": 7666,
+      "sha256": "db73eb21188dfa1d42c0946879fe0e47cee8d0096e8e3d92fb902744f378ee7a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/worker-claim.json",
+      "bytes": 63,
+      "sha256": "4a7535286e626d3b263eeaa5d0171287e14255cf3b1c626a8919bfb0d4f3f8e5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-24/worker-timing.json",
+      "bytes": 38,
+      "sha256": "ac790bda323a28d3bf1e31e408969fd4137c195be7ef1bd5cc2ccacf553933a4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/input_audit.json",
+      "bytes": 13067,
+      "sha256": "8c93ef2037e8d6cc2558e9f547bbd68493b78e54d9e209468ba57a0ba66b47ce"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/prompt.txt",
+      "bytes": 21976,
+      "sha256": "5deeec801b111a212e9ca946b58703118459add21f115b71f9fb3fa40170089a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/request.json",
+      "bytes": 170,
+      "sha256": "cf80005f0d738d4e73fbd4cf42f68fab0035136c171eb4f15e5006cc8924ba8c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/response.txt",
+      "bytes": 6631,
+      "sha256": "28f5a32b2b5bc0e4aca8e2b77fdcb87f9e2b2b55665587b18170e72fa1bcb275"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/stderr.txt",
+      "bytes": 30568,
+      "sha256": "ce65ded0ea52ccd1f62907fc31504617059ad88d778abf980c8d49ccbee8738e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/stdout.txt",
+      "bytes": 6633,
+      "sha256": "9fa646f13ac8d873cf191e857b7b2348f062704df5f920bed1e3f4e40aa16272"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/worker-claim.json",
+      "bytes": 62,
+      "sha256": "9553df78a76f43b04006bd3c3d3657ba45bf625621f4ff194dcae52a38ae4dcb"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/calls/call-25/worker-timing.json",
+      "bytes": 39,
+      "sha256": "14e84868ce8a6cb2aba2aca9fa17e70b29e6f544fba1064c709d897248663153"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/code-fingerprints.json",
+      "bytes": 8440,
+      "sha256": "78878ded1d212aebb392b9ffbd748a704497285996af862ed5716f86a3dff8e6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/detector/calibration.json",
+      "bytes": 747,
+      "sha256": "fa3cc7b791ccf8dafb7ca9c45d63e46c66ab63df5c413afd81328204bdd1e418"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/detector/continuous_scores.npz",
+      "bytes": 9667,
+      "sha256": "4eb10ee84556d714fe7cd6c252023b23747d030dd563b47c84c78bd6876a906f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/detector/detector.pth",
+      "bytes": 59977372,
+      "sha256": "d8604581babb76b6fbfc54ab022e549dd8a02d452eddaae78ff13f932ae09b2f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/detector/train.log",
+      "bytes": 534,
+      "sha256": "59befc80c799c0c2f9d2c66d209759f5800b5f809fcf8763efc809d892a11900"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/detector/train.pkl",
+      "bytes": 21764,
+      "sha256": "20a87dce6a5fa7d654d5deba5d23461950edca8f1721a9f00ee9a853eaa98147"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/detector/validation.pkl",
+      "bytes": 5,
+      "sha256": "ec0a6ccf9debf1c16781445c4b9106080d00478b0559469336db7c7b7b9711c8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/detector/validation_scores.npz",
+      "bytes": 1112,
+      "sha256": "b919d1122fb4e7c52827a85c0fd9377b30a7809ce040e0a545214ccbfdab63d6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/effective_recipe.json",
+      "bytes": 10116,
+      "sha256": "07158347604ecf217072f05ff8faaeabed2b9ecb6352755d875f4c8fa5a33b6a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/evaluate-command.log",
+      "bytes": 562,
+      "sha256": "8b94df7277a7559b44f19c2a2d5feb79f5a089302217b0e572a0876fcb3173c5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/files.json",
+      "bytes": 64090,
+      "sha256": "c97e12ee282cc583eace4797ace46703d95a92b8560a1cec5b08ebfdeb5743d9"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/format-repair-authorization.json",
+      "bytes": 30084,
+      "sha256": "219a9a6708a89c7b89c5bc049bc98807e00b845ea7fc9e7900ff439e0c6555ca"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/generation-authorization.json",
+      "bytes": 963,
+      "sha256": "44d574a252e044452578c1f2997a7a3a37de599bd3f008a42bd8ff223457a360"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/generation-summary.json",
+      "bytes": 528,
+      "sha256": "d025ed8cbb0a59032dad854921cc3a9b18384974110a7fca42e880ed1e2e0442"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/history-review.json",
+      "bytes": 1610,
+      "sha256": "a7a6a936e591c6c6b8c035b7ccdc3f7d931f22c78ad6eb8e024fde7f9bf5c702"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/lineage.json",
+      "bytes": 181771,
+      "sha256": "5376472c6c1fd01bdc216026039602e53ae439b1229bef9f9ab2d70bc8cfd281"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/metadata-update.json",
+      "bytes": 1041,
+      "sha256": "c1aaa458c0f6e807f503f53e820a7e0128781fb38b9de320da59dbe63739ea15"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/postprocess-command.log",
+      "bytes": 472,
+      "sha256": "432be604214324f0e13e919f1c5083b7901661033a3a983cb7637d14a0226741"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/preflight.json",
+      "bytes": 3094,
+      "sha256": "cacb4b119ada39a52e1f99a3797247a615cae1805e771c6be67bf7ddc34b3495"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/recipe.json",
+      "bytes": 10379,
+      "sha256": "12b08e8fd18a9e7e6520fddbb4c4af2a4a334cc55fe01c195ac2bd2f7774d4e5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/release-before-entrypoint.json",
+      "bytes": 10635,
+      "sha256": "51efc62124ba8bbf24893c276a809f37fd9058feb7aa409ed3142a6b5df3f5e0"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/release-manifest-before-entrypoint.json",
+      "bytes": 800289,
+      "sha256": "fcadaa1cc680c92464c8bf12246117b5f96538aedfbdebe0b390d6dd6a24c89a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/report.txt",
+      "bytes": 921,
+      "sha256": "4d3ad4792f67566b0bee413538f5cca144e1ae904fb4d3ce709f47fecd061020"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/result.json",
+      "bytes": 562,
+      "sha256": "8b94df7277a7559b44f19c2a2d5feb79f5a089302217b0e572a0876fcb3173c5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/resume-authorization.json",
+      "bytes": 14730,
+      "sha256": "929b08a6a71fa3f51f2db79c2be4ebce97a7a81fc4039044d2f613a93b0b3d82"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/run.json",
+      "bytes": 425,
+      "sha256": "c6490cebc42060d916a1a57809a6e8b45e2ad81ea4ca84ef0fe27defa97b2327"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/check_model/best_us_portable-B3-s2024_SPPC.pth",
+      "bytes": 59978974,
+      "sha256": "b91b9befd71a30bc45ce00b5b42279cd12344c9814e5910d5390725d2bc4eb10"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 23797,
+      "sha256": "5d4cd7abafc7956f1f90b95321bb8ca8a19e2f93e8d3aaef98458a24e7ca1dfa"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter.pkl",
+      "bytes": 21612,
+      "sha256": "09e08c3108e31c2f71e25ecacef3be0107c463abcf16b487182421859b93a6b8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_0.pkl",
+      "bytes": 76,
+      "sha256": "e317ae1466c49591b7f9f55a2bb753f417c3350c052f7ca0e864d21487a13cbc"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_1.pkl",
+      "bytes": 99,
+      "sha256": "89244fc54eb02a71373a05c42b2aa01a539f931c48f058ca30d980c03fee0da5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_10.pkl",
+      "bytes": 83,
+      "sha256": "f9057cb15aa399ce62878d46e9eb856a9ea58d8e48ff22c95554a7d44d38a251"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_11.pkl",
+      "bytes": 83,
+      "sha256": "f0b3d720cabaaad6bbe88ddc2f698f55c925f55ab5909948b03539a1867c6aee"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_12.pkl",
+      "bytes": 83,
+      "sha256": "236581b63bd879791b577064d75dd60a74109cf85e21ec163e022eb1a3054671"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_13.pkl",
+      "bytes": 59,
+      "sha256": "e4bfc71ab11c1b4087246428c9f2eac828beb5b72262d266025265f7e25c9532"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_14.pkl",
+      "bytes": 61,
+      "sha256": "c40ae18c791d4364d1c1acdf7d3277dd4bd02e5daa370ff04f6ee976bd71d602"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_15.pkl",
+      "bytes": 67,
+      "sha256": "1d62e8e4850d36d46f2b66f7ebbb7f29165686847c51ddb64c67516d75498c4e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_16.pkl",
+      "bytes": 83,
+      "sha256": "96be49ef7726979693e5fe0ac968490e91fa9e9c5673d1c260d61750d318e9a0"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_17.pkl",
+      "bytes": 92,
+      "sha256": "f5e2de3256378fa538d24479c9085b654a6422c19ca231d2fe0129194d0dc7ce"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_18.pkl",
+      "bytes": 91,
+      "sha256": "e7331588ace91a7683b0a5e551eb2d3125d22df132bfbcfb62f5b836d61a85e8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_19.pkl",
+      "bytes": 115,
+      "sha256": "8a603be76d0f558ff1ec6196e23b0980ed4be75c64f4d2c8575574a2842c6f64"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_2.pkl",
+      "bytes": 83,
+      "sha256": "5d738eeef9fcf788fdee19884e865e753f944ad8ddef4ee87453cea050ea0e47"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_20.pkl",
+      "bytes": 59,
+      "sha256": "e8b2a37fd40b41dae9e956f91ea4ef3bf9a5ab5c4510afb0d296cab939c773b9"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_21.pkl",
+      "bytes": 67,
+      "sha256": "4435abd81460a513975b17dc45b10517f3571b994ebb87119a71b6306b8857e8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_22.pkl",
+      "bytes": 83,
+      "sha256": "c3282e952736945e21a2d9d77a8598a03378fbd89f7f91657aff39be4e3310b5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_23.pkl",
+      "bytes": 91,
+      "sha256": "da22bb0003b105e70491831a90a2abeb023532d3ecf8acb0ef9899e060fab107"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_24.pkl",
+      "bytes": 83,
+      "sha256": "40bc3e8e07a7108d7282ff42ac93ab8e041543ca6be798d5fa57cf6a38a06004"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_25.pkl",
+      "bytes": 91,
+      "sha256": "7bb18d53a181fe765749946b9d407ac45e77d932d1f0d3b923d2a1ebca44f0d0"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_26.pkl",
+      "bytes": 75,
+      "sha256": "0989f90129ad0f50afda40e807c6061dbce6d1732939fb4da3ad00fcb76b6682"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_27.pkl",
+      "bytes": 110,
+      "sha256": "391085701556f251713c8978fa4eecf0f9452ab35db9fe57de6b824af916cad1"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_28.pkl",
+      "bytes": 99,
+      "sha256": "996cad815498509998a19639f743e22ed406622af972ae0a31f940a435a269e0"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_29.pkl",
+      "bytes": 101,
+      "sha256": "89544f50fd9d593960479b203e98cbbb3843a8e4e68b2ed18d16e65ba8d08697"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_3.pkl",
+      "bytes": 115,
+      "sha256": "6ddb8f3b34a20702b844ab105dee174f437cb542cf961a76517dd070f61d789d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_30.pkl",
+      "bytes": 83,
+      "sha256": "2e6b060400b78d1a1fceee2be7625994179b2031a2b1e900f0fc8cf05341afcc"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_4.pkl",
+      "bytes": 115,
+      "sha256": "92db6031fe140c2b021b634ad0683b2a964b6c71b78f5d55da71cfd6a8018a77"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_5.pkl",
+      "bytes": 83,
+      "sha256": "3fb8738ddfed356235c6dd77acb3f834dca724918d514e343e28db3767abbba5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_6.pkl",
+      "bytes": 67,
+      "sha256": "8d0be0909088c6ed5930b8a584f4dd8a76d8e45a47e1a4503b6ebb8a076e0f7f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_7.pkl",
+      "bytes": 83,
+      "sha256": "4d361614f21efa879a56649cd21d79313ab2c98f7ea73d9d491a76c0ebb562af"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_8.pkl",
+      "bytes": 93,
+      "sha256": "75a08d5ac8ec5cec54093a7353a31f85d9f278995acb585d39c06e748c1f2643"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_out_9.pkl",
+      "bytes": 77,
+      "sha256": "7816fe49405c86b702b938c79728598f303264850eb307b2536d4a32add5bac4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_trn.pkl",
+      "bytes": 17380,
+      "sha256": "508d3184ab384592d1d38f49b78c38580038e55c614e215c09a7f76238fb6b52"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_true.pkl",
+      "bytes": 21764,
+      "sha256": "20a87dce6a5fa7d654d5deba5d23461950edca8f1721a9f00ee9a853eaa98147"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/filter_data/us/multiple/us_multiple_generation_SPPC_th=0.913_portable-B3-s2024_seq_filter_vld.pkl",
+      "bytes": 4248,
+      "sha256": "09969609b656f27261f1ce512155777f3486be67a088a1e144f21044ad865029"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_0_0_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 5496,
+      "sha256": "28bc6a2dba04148553c6e93ae665cce99c66858e512a8e28fe6a89fcd941cdaf"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_0_0_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 5156,
+      "sha256": "d23f92b53842f9e2f73af2486b58f342ceb7713632993fbde95db315bd90802f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_0_1_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 6361,
+      "sha256": "d234ddc4e9e625005e857618ebab56d9a6c02232e7e20bd0bf34f401ecd191dd"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_0_1_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 5957,
+      "sha256": "a32ecebe5163eae2f2b6470b0cf0c73494b64c7a0590ac1017ad1c1eebf10dce"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_0_2_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 6075,
+      "sha256": "efbf248811b8636b9bf03f7cb8c0fd26bf3ffc790ed62e58749efef256251413"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_0_2_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 5695,
+      "sha256": "c287114ade608523c40aa023a3742a51e2686fe4319157c5de7d3ba42502622c"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_0_3_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 4182,
+      "sha256": "c95f98c6708ffb93ea35f9ab89b2f90fd2d0b4f6e2a28904881ea5cc9f645d84"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_0_3_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 3916,
+      "sha256": "032bc7e371f0a540277f0a88e3307a4fdd59d48fc5455d8fc1e4b96a93c33f8f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_1_0_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7217,
+      "sha256": "d095115859d261cdf8faab8cf587edd83930f87797d3f09b2e7705dd6c6bee3f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_1_0_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6773,
+      "sha256": "c1e4e941227feceb5d2c1a8519b1ab48ff6ca84bc92c8d43722d27dd942e1901"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_1_1_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7002,
+      "sha256": "4dfc9ae0154ef21da0803b7f477aebf7cddd8d6396c3997d63efe75242f6bc4e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_1_1_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6558,
+      "sha256": "e22d349212da94509352d9d484b5dbd2a9afa9b1faa8b0437cc833412d562261"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_1_2_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 8153,
+      "sha256": "5c77ed8e4a6b1f5e9ecaa4c470b39c1878552c1e4b7c080632413b85dca5bf35"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_1_2_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 7655,
+      "sha256": "54ff1a054535835bee46bba4774b6de535e1eae24a002251cc90e623f122e834"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_1_3_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 8634,
+      "sha256": "4b7a4b0f1e43662be937a57d47d55acb56fd751676df408c1cb7489892d8df52"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_1_3_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 8100,
+      "sha256": "e6eeb2903fd30d11861c930d70b6796bb60421be371d78bbe6987fa33740f8b5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_2_0_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 4969,
+      "sha256": "5eb4e9a283ba09f1436e9c8cdf9d61e6ceb0aaddd9f8dcceb7a0d51aba57679e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_2_0_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 4657,
+      "sha256": "d576f8e235964d1c4449da01eadd5bf1ffc7539a3247a442bc0357613474b565"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_2_1_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7411,
+      "sha256": "d31e3aa2dc6dfcd7aa8dc7d138e4e01b5aaffc0ed7a19ab783a5c5ecf4b56fea"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_2_1_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6983,
+      "sha256": "9b5fb4cbc2c42a4c8ccec60768f462b15e828486ddf11b3192d292de3c49b24e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_2_2_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7551,
+      "sha256": "b4fcb32e0743e4aa20720362b1849974e378be057d530088829841d67875af87"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_2_2_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 7093,
+      "sha256": "122e14874d50af66b55cbace2e0b3e39e95885c8ef52067f711c1e9b409629b0"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_3_0_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 5857,
+      "sha256": "93f4aa81fc4e2d6dfa1d85d28806a16bb8cd5c539e87c8b77334ba45223caac4"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_3_0_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 5485,
+      "sha256": "bd022a82ecd0280a0d18f635af121e29529f25b40b649a095207db2d6fc13ec8"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_3_1_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7156,
+      "sha256": "35d1ad0945bce53699e5723b9dbc5ce413ebe49ce9ed63c311eab782ab45cbc6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_3_1_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6720,
+      "sha256": "72031e628e8aa721a4b0e96d73d1926e7a63a1e2463f71b1bc26dce4fe425e1b"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_3_2_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7604,
+      "sha256": "e214c180deb6aa25bee48dcc0d063eb2cf11981b01a0ece8414a540e3cf3c86e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_3_2_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 7130,
+      "sha256": "65c10b1e9ec64d2c7870f07bf15a17bdddc894dad2ee0aa5454ddbe831ae0e9d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_0_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7215,
+      "sha256": "5dcfc7b9d4251cc6ff357c8430eaa8138ffc8a6b1db6fb933ceff2bf50d0ba9b"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_0_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6763,
+      "sha256": "c98789e7775f1181691a5ccd941d5ed932d58c4d43868436d537913ad920190e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_1_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 6380,
+      "sha256": "1554591b74b433a90707a06e9ae357a41bee8e12ca1f82d467692472b38a584a"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_1_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 5980,
+      "sha256": "bca06f48e78d51e0be4abe2007db05790362c0ec0a632b0c36bb5ca5fb6af216"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_2_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 8269,
+      "sha256": "3ac44210be71ebd39224c20ff52aea13adfa7b15c9d06bf7fcc7b0ec4d64cedf"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_2_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 7749,
+      "sha256": "98b01259474357b1284ce646012927957e6bc9ed015ed75d3dde72463d1ab12e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_3_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 6664,
+      "sha256": "024e5c260cf3bfe292a6b11885fa8ae409d942fd937e23ba3da097c46f79020f"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_3_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6256,
+      "sha256": "3093d5bdc75d731983a60854d7cc7c0def37231f18faf0a3b5ae10c22a108b60"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_4_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 3325,
+      "sha256": "8f69bf277ca923fa5de806311c67d4776255d9d800a8995998229471eb051069"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_4_4_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 3103,
+      "sha256": "adff6d5dd7fc25551be02c1de9439c89df2a1fa5364319c6ba062acacb384981"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_5_0_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7751,
+      "sha256": "e61129489413fa000359b8cf2b625e676f3cb82ab098a033c658ec732a7d3286"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_5_0_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 7285,
+      "sha256": "d7c61fb36f3298aba073478eb6aec2c1d3c8addb16a1011b12fa74f3eb603ede"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_5_1_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 6906,
+      "sha256": "ededb199871c84e608797c5cb5b0561cde052d92dc95839d642660750836e13e"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_5_1_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6488,
+      "sha256": "5aae8c783624ee8b62cf69a62f5a018d2af5eb97b15cf1be6ceb74688ff7c395"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_5_2_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7092,
+      "sha256": "98c4389e42b43b767b1144543f368969c3fff907249cf44461e319ade1e72bf5"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_5_2_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6658,
+      "sha256": "a5812a4f3613438391b7331d613d27b95c73f88875de995c6b79f8139ccfc628"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_6_0_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 8157,
+      "sha256": "78450ae9ba30674d12f969fa4861ef78f8b9d532436ab1e7e64809a317abea9d"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_6_0_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 7645,
+      "sha256": "8b266dabbe3d629faa726e2d24881c4d58f4b27ec000a1dd5dd974989fad58c3"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_6_1_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 6399,
+      "sha256": "18e3b7025749f8fe8edac00013df904793ef2a19df12a8538b7727896ddc9e21"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_6_1_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 5995,
+      "sha256": "4cfd91b3dfcb578808eadaa04a341f7a8ff5610ca0569262f0215e4cb40b8a08"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_6_2_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 7682,
+      "sha256": "0011714df6af4b9b71cf1d8e7425d7a8585610b493a835247625b1d840fdd261"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_6_2_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 7198,
+      "sha256": "e5f89e13184c0d8a8cbb774cb2c06305467ff2b56c16f8b8b0785d1a1d8706bf"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_6_3_SPPC_th=0.913_portable-B3-s2024.pkl",
+      "bytes": 6649,
+      "sha256": "a4a2c43b60f58261ed2108d979b7172791e8d0b32f3dcc60f1d927fe4e0d1499"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/runtime/IoT_data/us/multiple/us_multiple_generation_day_6_3_SPPC_th=0.913_portable-B3-s2024_seq.pkl",
+      "bytes": 6227,
+      "sha256": "2435526ca2458ce6b787903a213089f3972706e89ca5688bbceee30be3ca0540"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/score-audit.json",
+      "bytes": 631,
+      "sha256": "f64895e4cd0533e94a4c5b443b768122952ed1dab980fc4c265a0f7300f2f7eb"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/seal.json",
+      "bytes": 1394,
+      "sha256": "1175c5ad00cca6b42f6317eb41f9a8738dfcb0fe2cf0ca45505173739ee736c6"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/selection.json",
+      "bytes": 277,
+      "sha256": "549724ac89a6ad2989bda49384cc4d0d36c579a06f0909fe79454bd43a40c913"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/stage.json",
+      "bytes": 107,
+      "sha256": "214aca2d47a55953e00d43e4a939104e25632d24dd2f32d325c7b8a467b97b49"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/summary.json",
+      "bytes": 3173,
+      "sha256": "6ce1b77e08129efb99d7caed9b60a5c6c752ebdcd9e9d7c724beaa8ac9707aaa"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/tests.xml",
+      "bytes": 39936,
+      "sha256": "3a2f91ac02480f6dd39d68ffda36cf199747c43fe2b9469250352c14bdc29a62"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/tof.json",
+      "bytes": 393,
+      "sha256": "86e29aa4a4ca212c3c91ec6a7db9e66be5b3af7dba7ee69d4c0816e62aca7b80"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/tof.log",
+      "bytes": 14766,
+      "sha256": "3d81aec9db0f4f7a1e54d8ad6ee8227d5ad028caa31c4002656fe6c49db38559"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/train-command.log",
+      "bytes": 423,
+      "sha256": "4d4cc056bdc931c0e963bd22a8a5342f183329b32132b176ff9c5baa81f6fdf7"
+    },
+    {
+      "path": "runs/gen-rasr-us-mt-20261204/verification.json",
+      "bytes": 88,
+      "sha256": "305f44ce97028e9bbb3d3c3a0267348d55dc934a1103c7392a2e93c1818a0f38"
+    },
+    {
+      "path": "runs/us-mt-format-repair-20261205/original-call-18/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/us-mt-format-repair-20261205/original-call-18/input_audit.json",
+      "bytes": 1280,
+      "sha256": "9847bd062c0e4244a805df828a8ebb4c8d9eb8ce8dd0e825ae0c2941b6f15877"
+    },
+    {
+      "path": "runs/us-mt-format-repair-20261205/original-call-18/prompt.txt",
+      "bytes": 19912,
+      "sha256": "a7f4486f3d6f38522af81d1b6d7a7c7b483afce8c98c296f1f24db366a154272"
+    },
+    {
+      "path": "runs/us-mt-format-repair-20261205/original-call-18/request.json",
+      "bytes": 170,
+      "sha256": "8c9e15752fc5f0d34c884d93cc497e7081102ce5cb944fbe65c23f10da6852b8"
+    },
+    {
+      "path": "runs/us-mt-format-repair-20261205/original-call-18/stderr.txt",
+      "bytes": 25312,
+      "sha256": "efc4ce838741e5e15cc15161183d90ab30b2a8faf996193a6bf55ad6f183297d"
+    },
+    {
+      "path": "runs/us-mt-format-repair-20261205/original-call-18/stdout.txt",
+      "bytes": 3322,
+      "sha256": "55c54c06f04933dd97ac20559916ab45206fd227a082a8e79117bc3fc072c47c"
+    },
+    {
+      "path": "runs/us-mt-format-repair-20261205/original-call-18/worker-claim.json",
+      "bytes": 62,
+      "sha256": "92f5579245829245390ad25e7e9e25c25783c095fd6f9ff87422450c54751751"
+    },
+    {
+      "path": "runs/us-mt-format-repair-20261205/original-call-18/worker-error.json",
+      "bytes": 125,
+      "sha256": "ee3b1cf2dc0a485e0c8148e2160add6905cb6514b5b6be6d73ff1079190f4bdc"
+    },
+    {
+      "path": "runs/us-mt-resume-20261204/failed-attempt-call-07/exit.json",
+      "bytes": 1027,
+      "sha256": "b640d4c3e39347ded5c130a475e54450ac7e4be203e896a8b7a68064d1424450"
+    },
+    {
+      "path": "runs/us-mt-resume-20261204/failed-attempt-call-07/input_audit.json",
+      "bytes": 15714,
+      "sha256": "6dfe5b7ab45230a73e7873a8e59a006cc1de23794b3611031b112db9fb0d8917"
+    },
+    {
+      "path": "runs/us-mt-resume-20261204/failed-attempt-call-07/prompt.txt",
+      "bytes": 22634,
+      "sha256": "74fc5945de941d6d6c5c6aaa9fdc1cfdedb268b4c233dca1a5c6b2420eee9e37"
+    },
+    {
+      "path": "runs/us-mt-resume-20261204/failed-attempt-call-07/request.json",
+      "bytes": 170,
+      "sha256": "5008e1a38a827a3d8615b89fff91ae486f9a37ab961772760351d5329c5ea1f7"
+    },
+    {
+      "path": "runs/us-mt-resume-20261204/failed-attempt-call-07/stderr.txt",
+      "bytes": 30043,
+      "sha256": "ed6b99f4bb517719b25aa8f6d9c816dd376bcbc6c1fd63ddc73450e8aaeee396"
+    },
+    {
+      "path": "runs/us-mt-resume-20261204/failed-attempt-call-07/stdout.txt",
+      "bytes": 5450,
+      "sha256": "c53394e49229513d51b14e06351e46c865772ddc3659e4a9aab15911d570a5af"
+    },
+    {
+      "path": "runs/us-mt-resume-20261204/failed-attempt-call-07/worker-claim.json",
+      "bytes": 63,
+      "sha256": "c35c5669c7a8e7b2809812638c2f6853e93863ea7c2c2833e590b666a73558c5"
+    },
+    {
+      "path": "runs/us-mt-resume-20261204/failed-attempt-call-07/worker-error.json",
+      "bytes": 125,
+      "sha256": "ee3b1cf2dc0a485e0c8148e2160add6905cb6514b5b6be6d73ff1079190f4bdc"
+    }
+  ]
+}

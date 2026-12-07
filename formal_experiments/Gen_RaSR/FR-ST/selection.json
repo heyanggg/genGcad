@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "scenario": "FR-ST",
+  "method": "Gen_RaSR",
+  "status": "正式实验组",
+  "registered_at": "2026-12-04T10:16:34.448411+00:00",
+  "selected_by": "user",
+  "selection_stage": "after reported sensitivity results",
+  "selection_request": "96.174863%保存为正式实验组；98.876404%的Gen+RaSR记录不算正式实验组",
+  "selected_source": {
+    "path": "runs/fr-st-epoch20-20261204/thresholds/p95_0.json",
+    "bytes": 985,
+    "sha256": "b5ea207e0d575ac2e27744d37d3c99f8757d2f87d92194b56ace778a2fe11481"
+  },
+  "selected_predictions": {
+    "path": "runs/fr-st-epoch20-20261204/thresholds/p95_0.npz",
+    "bytes": 1310,
+    "sha256": "70bea3983c896820ad8838381222fdc32a167c55b04647a5b9f303da7cf8ba70"
+  },
+  "parent_run": "runs/gen-rasr-fr-st-20261204",
+  "detector_epochs": 25,
+  "percentile": 95.0,
+  "threshold": 0.0014036574866622686,
+  "source_records_preserved": true,
+  "full_Gen_GCAD_RaSR_group_unchanged": true,
+  "new_generation_calls": 0,
+  "new_training_runs": 0,
+  "github_modified": false
+}

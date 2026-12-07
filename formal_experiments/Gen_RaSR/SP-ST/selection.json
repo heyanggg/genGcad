@@ -1,0 +1,10 @@
+{
+  "scenario": "SP-ST",
+  "method": "Gen_RaSR",
+  "status": "正式消融实验组",
+  "source_run": "runs/gen-rasr-sp-st-20261204",
+  "authority": "Human 2026-12-07: upload previously completed selected formal Gen+RaSR groups",
+  "source_records_preserved": true,
+  "new_generation_calls": 0,
+  "new_training_runs": 0
+}

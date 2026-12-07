@@ -1,0 +1,27 @@
+US-MT / Gen+RaSR / 正式消融实验组
+
+F1：92.199397%
+Precision：85.527719%
+Recall：100.000000%
+FPR：16.921159%
+FNR：0.000000%
+AUROC：0.877064506
+AUPRC：0.855277186
+TP=3209，TN=2666，FP=543，FN=0；测试序列6418条。
+
+原Gen：84.050000%；Gen+GCAD：94.174615%；Gen+GCAD+RaSR：95.250816%。
+本组高于原Gen、低于完整组，符合本轮Gen+RaSR消融目标。
+
+方法：保留RaSR C/T/S增强、原SSC与GSS；不含GCAD方向关系提示。
+Prompt实际示例689条，其中RaSR增强505条，无强制50%配额。
+完成26个独立生成任务，实际CLI调用27次（含一次失败后的获批重试）。
+原始生成326条，TOF首轮保留295条、复核后保留297条。
+检测器只用本组297条数据训练：设备输入、15 epoch、Adam0.001、batch32、seed2024。
+使用原源验证2322条进行p99校准；完整配置和判定规则见recipe.json与calibration.json。
+已获批的单字段格式修复及原始输出均保留，见源运行目录的授权记录。
+
+复评命令（输出使用新文件，不覆盖本正式结果）：
+python smartgen.py evaluate --method Gen_RaSR --scenario US-MT --run gen-rasr-us-mt-20261204 --device cuda --output runs/us-mt-gen-rasr-replay.json
+本目录保存报告、配置、指标与逐条预测；模型、数据和生成原件位置见assets.json。
+不额外复制项目代码；勿删除assets.json引用的目录。
+原有正式组不变；本地归档，尚未上传GitHub。

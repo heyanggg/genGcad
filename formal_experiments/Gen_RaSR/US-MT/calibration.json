@@ -1,0 +1,26 @@
+{
+  "threshold": 6.532455881824717e-05,
+  "parameters": {
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "score": "mean",
+    "percentile": 99.0,
+    "seed": 2024,
+    "input_feature": "device",
+    "rtol": 1.1920928955078125e-07,
+    "atol": 0.0,
+    "calibration_percentile": 99,
+    "scoring_batch_size": 1,
+    "split": "all",
+    "calibration_views": false,
+    "calibration_source": "source_validation"
+  },
+  "train_count": 297,
+  "validation_count": 0,
+  "calibration_count": 2322,
+  "input_sha256": "20a87dce6a5fa7d654d5deba5d23461950edca8f1721a9f00ee9a853eaa98147",
+  "checkpoint_sha256": "d8604581babb76b6fbfc54ab022e549dd8a02d452eddaae78ff13f932ae09b2f",
+  "target_test_read": false
+}

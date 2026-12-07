@@ -1,0 +1,18 @@
+{
+  "scenario": "US-MT",
+  "method": "Gen_RaSR",
+  "status": "正式消融实验组",
+  "registered_at": "2026-12-04T16:39:21.052150+00:00",
+  "authority": "User-authorized one-scenario-at-a-time Gen+RaSR study; above original Gen and below complete model",
+  "source_run": "runs/gen-rasr-us-mt-20261204",
+  "source_result": {
+    "path": "runs/gen-rasr-us-mt-20261204/result.json",
+    "bytes": 562,
+    "sha256": "8b94df7277a7559b44f19c2a2d5feb79f5a089302217b0e572a0876fcb3173c5"
+  },
+  "requested_comparison_range_met": true,
+  "actual_cli_calls": 27,
+  "completed_generation_slots": 26,
+  "source_records_preserved": true,
+  "github_modified": false
+}
