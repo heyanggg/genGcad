@@ -105,6 +105,27 @@
         "auroc": 0.9835061260369101,
         "auprc": 0.9715363117362736
       }
+    },
+    {
+      "id": "FR-MT-Gen_RaSR",
+      "scenario": "FR-MT",
+      "method": "Gen_RaSR",
+      "status": "正式消融实验组",
+      "path": "formal_experiments/Gen_RaSR/FR-MT",
+      "metrics": {
+        "TP": 90,
+        "TN": 86,
+        "FP": 4,
+        "FN": 0,
+        "precision": 0.9574468085106383,
+        "recall": 1.0,
+        "FPR": 0.044444444444444446,
+        "FNR": 0.0,
+        "accuracy": 0.9777777777777777,
+        "f1_score": 0.9782608695652174,
+        "auroc": 0.9617901234567902,
+        "auprc": 0.9364572779466397
+      }
     }
   ],
   "release": "formal_experiments/Gen_RaSR/release.json"

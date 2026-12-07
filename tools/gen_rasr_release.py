@@ -11,7 +11,6 @@ import json
 from pathlib import Path
 import shutil
 import sys
-import time
 import urllib.error
 import zipfile
 
@@ -28,14 +27,15 @@ SOURCES={
  'FR-ST':('gen-rasr-fr-st-20261204','gen-rasr-fr-st-20261204'),
  'SP-MT':('gen-rasr-sp-mt-fullpool-20261204','gen-rasr-sp-mt-20261204'),
  'US-MT':('gen-rasr-us-mt-20261204','gen-rasr-us-mt-20261204'),
+ 'FR-MT':('gen-rasr-fr-mt-rerun-20261207','gen-rasr-fr-mt-rerun-20261207'),
 }
 
 def ref(path):
     return dict(path=path.relative_to(ROOT).as_posix(),bytes=path.stat().st_size,sha256=p.digest(path))
 
-def register_st():
+def register_selected():
     registry=p.read(FAMILY/'registry.json')
-    for scenario in ['SP-ST','US-ST']:
+    for scenario in SOURCES:
         folder=FAMILY/scenario
         if (folder/'seal.json').exists():continue
         source=ROOT/'runs'/SOURCES[scenario][0]
@@ -52,7 +52,7 @@ def register_st():
             shutil.copy2(original,folder/target)
         p.write(folder/'selection.json',dict(scenario=scenario,method='Gen_RaSR',
             status='正式消融实验组',source_run=source.relative_to(ROOT).as_posix(),
-            authority='Human 2026-12-07: upload previously completed selected formal Gen+RaSR groups',
+            authority='Human 2026-12-07: upload selected formal groups and each newly successful group before continuing',
             source_records_preserved=True,new_generation_calls=0,new_training_runs=0))
         p.write(folder/'assets.json',dict(path_base='repository root',
             files=[ref(source/'detector'/name) for name in ['detector.pth','train.pkl','validation.pkl']]))
@@ -65,7 +65,7 @@ def register_st():
     p.write(FAMILY/'registry.json',registry)
 
 def prepare():
-    register_st()
+    register_selected()
     archives=[]
     for scenario,(model_run,generation_run) in SOURCES.items():
         folder=FAMILY/scenario
@@ -144,6 +144,7 @@ def prepare():
 def publish():
     from publish_formal_suite import GitHub,BASE
     client=GitHub();metadata=p.read(FAMILY/'release.json')
+    validate_publication()
     before=p.read(STATE/'remote-before.json')
     head=client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']
     progress=STATE/'publication-progress.json'
@@ -153,7 +154,7 @@ def publish():
     except urllib.error.HTTPError as error:
         if error.code!=404:raise
         release=client.api('POST',BASE+'/releases',dict(tag_name=TAG,target_commitish=head,
-            name='Gen+RaSR 五组正式消融实验',body='SP-ST、US-ST、FR-ST、SP-MT、US-MT。仅收录所选结果、独立生成原件和对应模型，不含其他实验组。',draft=True,prerelease=False))
+            name='Gen+RaSR 正式消融实验',body='、'.join(SOURCES)+'。仅收录所选结果、独立生成原件和对应模型，不含其他实验组。',draft=True,prerelease=False))
     for item in metadata['archives']:
         path=ROOT/'rasr_research/backups'/item['archive']
         assert p.digest(path)==item['sha256']
@@ -163,12 +164,6 @@ def publish():
             digest=asset['digest'],url=asset['browser_download_url']))
     metadata.update(availability='published',release_url=release['html_url'])
     p.write(FAMILY/'release.json',metadata)
-    deadline=time.time()+600
-    while not (STATE/'replay-verification.json').exists():
-        if time.time()>deadline:raise RuntimeError('Replay verification not ready; draft assets retained, branch not changed')
-        print('Waiting for five selected-model replay verification.',flush=True)
-        time.sleep(10)
-    assert p.read(STATE/'replay-verification.json')['verified']
     contents={}
     for scenario in SOURCES:
         for f in (FAMILY/scenario).iterdir():
@@ -187,21 +182,28 @@ def publish():
     remote=client.api('GET',BASE+'/contents/README.md?ref='+head)
     readme=base64.b64decode(remote['content']).decode('utf-8')
     marker='<!-- GEN_RASR_FORMAL -->'
-    if marker not in readme:
-        readme+=('\n\n'+marker+'\n## Gen+RaSR 正式消融实验\n\n'+
-            '新增5组Gen+RaSR所选正式实验，见[结果汇总](formal_experiments/Gen_RaSR/results.json)及[恢复与复评说明](docs/GEN_RASR.md)。'+
-            '报告、配置和代码可直接阅读；数据与所选模型按组存放于本目录release.json列出的Release附件。原18组记录不变。\n')
+    section=(marker+'\n## Gen+RaSR 正式消融实验\n\n'+
+        '收录'+str(len(SOURCES))+'组Gen+RaSR所选正式实验，见[结果汇总](formal_experiments/Gen_RaSR/results.json)及[恢复与复评说明](docs/GEN_RASR.md)。'+
+        '报告、配置和代码可直接阅读；数据与所选模型按组存放于本目录release.json列出的Release附件。原18组记录不变。\n')
+    if marker in readme:
+        # This generated section is the final section, not arbitrary user prose.
+        prefix,existing=readme.split(marker,1)
+        if '\n## ' in existing.split('\n## ',1)[-1]:
+            raise ValueError('README has later sections; inspect rather than overwrite them')
+        readme=prefix+section
+    else:readme+='\n\n'+section
     contents['README.md']=readme
     tree_sha=client.api('GET',BASE+'/git/commits/'+head)['tree']['sha']
     tree=client.api('POST',BASE+'/git/trees',dict(base_tree=tree_sha,
         tree=[dict(path=name,mode='100644',type='blob',content=text) for name,text in contents.items()]))
-    commit=client.api('POST',BASE+'/git/commits',dict(message='Add five selected Gen+RaSR formal experiments and verified portable assets',
+    commit=client.api('POST',BASE+'/git/commits',dict(message='Publish selected Gen+RaSR formal experiments and verified portable assets',
         tree=tree['sha'],parents=[head]))
     assert client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']==head
     client.api('PATCH',BASE+'/git/refs/heads/'+BRANCH,dict(sha=commit['sha'],force=False))
     p.write(progress,dict(head=commit['sha'],parent=head,branch=BRANCH))
     assert client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']==commit['sha']
-    client.api('PATCH',BASE+'/releases/'+str(release['id']),dict(draft=False,target_commitish=commit['sha']))
+    client.api('PATCH',BASE+'/releases/'+str(release['id']),dict(draft=False,target_commitish=commit['sha'],
+        name='Gen+RaSR 正式消融实验',body='、'.join(SOURCES)+'。仅收录所选结果、独立生成原件和对应模型，不含其他实验组。'))
     for scenario in SOURCES:
         remote=client.api('GET',BASE+'/contents/formal_experiments/Gen_RaSR/'+scenario+'/result.json?ref='+commit['sha'])
         assert json.loads(base64.b64decode(remote['content']))==p.read(FAMILY/scenario/'result.json')
@@ -210,6 +212,24 @@ def publish():
         nonformal_groups_uploaded=False,original18_records_unchanged=True,main_branch_changed=False)
     p.write(STATE/'publication.json',receipt)
     print(json.dumps(receipt,ensure_ascii=False,indent=2),flush=True)
+
+def validate_publication():
+    """A previous five-group verification cannot authorize an added sixth group."""
+    metadata=p.read(FAMILY/'release.json')
+    registry=p.read(FAMILY/'registry.json')['formal_groups']
+    proof=p.read(STATE/'replay-verification.json')
+    expected=set(SOURCES)
+    rows=proof['groups']
+    assert proof['verified'] and len(rows)==len(expected)
+    assert {row['scenario'] for row in rows}==expected
+    assert len(registry)==len(expected) and {row['scenario'] for row in registry}==expected
+    assert set(metadata['groups'])==expected
+    assert len(metadata['archives'])==len(expected)
+    assert {row['scenario'] for row in metadata['archives']}==expected
+    for row in rows:
+        assert row['method']=='Gen_RaSR' and row['cached_predictions_equal']
+        assert row['generation_calls']==row['training_runs']==0
+        assert row['metrics']==p.read(FAMILY/row['scenario']/'result.json')['metrics']
 
 def verify():
     count=0

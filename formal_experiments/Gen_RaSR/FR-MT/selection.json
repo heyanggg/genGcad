@@ -1,0 +1,10 @@
+{
+  "scenario": "FR-MT",
+  "method": "Gen_RaSR",
+  "status": "正式消融实验组",
+  "source_run": "runs/gen-rasr-fr-mt-rerun-20261207",
+  "authority": "Human 2026-12-07: upload selected formal groups and each newly successful group before continuing",
+  "source_records_preserved": true,
+  "new_generation_calls": 0,
+  "new_training_runs": 0
+}
