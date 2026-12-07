@@ -19182,14 +19182,19 @@
       "sha256": "08b37c06b5c27b270a21fbdb28df18746eee1f552bbc4c7761849265f023ec59"
     },
     {
+      "path": "AGENTS.md",
+      "bytes": 2109,
+      "sha256": "47329cb537c022e0459e3e5a215c5c65f50edf6ac0be4ff17f79c3086a2d92b8"
+    },
+    {
       "path": "LICENSE",
       "bytes": 1070,
       "sha256": "0bcbdd2875cef13c3d7d58720d4ac53961140d12b70b709f309d63bc03446da6"
     },
     {
       "path": "README.md",
-      "bytes": 5638,
-      "sha256": "d2842e67deeb624029c74b72fc261e8fec9f06cff9000b96e01b2c14d72ce6af"
+      "bytes": 5990,
+      "sha256": "07a20d91e29ea3890c082878112d283458b0fdeaf966c9f1730b209b062adaf4"
     },
     {
       "path": "SmartGen/archiving.py",
@@ -19312,6 +19317,11 @@
       "sha256": "e4b1d8b62333e635e0e30db9650af16324eef7b96839354510d226d3b0f0d747"
     },
     {
+      "path": "configs/gen_rasr.json",
+      "bytes": 3416,
+      "sha256": "dcf6abfb6dc5675c82e92015200b1b468676eee027e33ad20b1247eccd485f23"
+    },
+    {
       "path": "configs/portable.json",
       "bytes": 84687,
       "sha256": "7153f9abd812d034be38fd437c6c57a19814d044810f6ad2f5d790cff67f1188"
@@ -19330,6 +19340,11 @@
       "path": "docs/FR_MT_RELEASE.txt",
       "bytes": 2128,
       "sha256": "b3a5d381063c60157e9b8cc73114c5995999bddb1f9690936d5b6add81b70999"
+    },
+    {
+      "path": "docs/LOCAL_CLEANUP.md",
+      "bytes": 4811,
+      "sha256": "829a39264769dd56f79759777219114bef5a2473237b40c30dc9b90b691ad310"
     },
     {
       "path": "docs/MIGRATION.md",
@@ -19353,8 +19368,8 @@
     },
     {
       "path": "project_directory.txt",
-      "bytes": 6051,
-      "sha256": "25e2cd3326cb5a1aaf05762d9d933677aa3e28637b1e971607249879dc47e0b2"
+      "bytes": 8316,
+      "sha256": "771959c3487d531da78a2266d59a563948f69088e00fd39023c7894b61c28893"
     },
     {
       "path": "rasr_research/__init__.py",
@@ -19477,14 +19492,19 @@
       "sha256": "3b0e9043eaf0efc0a4e8388ebbd5461c7511abe9e89beb57b61861067fc2cc46"
     },
     {
+      "path": "tests/test_gen_rasr.py",
+      "bytes": 25736,
+      "sha256": "b3222ff534c846cbba20b5379197c0f8d9b5c7fcc1e3fee0f0581e8f2156b278"
+    },
+    {
       "path": "tests/test_paper_docs_restore.py",
       "bytes": 3912,
       "sha256": "ec8f4452776610eba47c9019ddf3f72e7f71af272f32a931948248ae41f24180"
     },
     {
       "path": "tests/test_portable_project.py",
-      "bytes": 5276,
-      "sha256": "af4fa14c6c7c03c4597f7690a789a6b5b7c79976b1abdc11d2b987281a7cb30f"
+      "bytes": 5807,
+      "sha256": "43d7758f835444e4478241a3082b5128c98fdd44c4b09a1160dc5c4ad0e45a21"
     },
     {
       "path": "tests/test_project_layout.py",
@@ -19512,14 +19532,19 @@
       "sha256": "baba5834c0645d90574a0aecd7df9b782beb39de95dd8e9d13a23a6030e401a2"
     },
     {
+      "path": "tools/gen_rasr_experiment.py",
+      "bytes": 24983,
+      "sha256": "5be5948347cb9fd209829397e7d67390fec992fa4e9e78a477e0ffc268c1b77f"
+    },
+    {
       "path": "tools/organize_formal.py",
       "bytes": 47174,
       "sha256": "f952c378a9be7abeaef4ad671b07db089554e43d7e04b159435dc23f5a0a5a3e"
     },
     {
       "path": "tools/portable_project.py",
-      "bytes": 32731,
-      "sha256": "3b2c4c43f71c32bda08a39dbe06a0ad3889f6a6efb8d78d257df7c41355880bf"
+      "bytes": 43957,
+      "sha256": "bb23a021c78f15192d2b616236ed63b688bf309678011a39703b52254c118332"
     },
     {
       "path": "tools/publish_formal_suite.py",

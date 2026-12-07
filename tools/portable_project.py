@@ -93,12 +93,24 @@ def recipe(scenario, method='Gen_GCAD_RaSR'):
     for name in ('detector', 'tof_generated', 'raw_generated', 'cached_scores',
                  'saved_training', 'saved_validation', 'tof_model'):
         spec['assets'].pop(name, None)
+    if config['scenarios'][scenario].get('allow_absent_gcad_guidance', False):
+        evidence = ROOT / 'formal_experiments/Gen_GCAD_RaSR' / scenario / '_internal/registered_entry.json'
+        if read(evidence)['gcad_comparison_state']['guidance_enabled'] is not False:
+            raise ValueError('Archived record does not authorize already-absent GCAD guidance')
+        spec['allow_absent_gcad_guidance'] = True
+        spec['assets']['gcad_absence_reference'] = dict(path=evidence.relative_to(ROOT).as_posix(), sha256=digest(evidence))
     return spec
 
 
-def remove_gcad_prompt_guidance(prompt):
+def remove_gcad_prompt_guidance(prompt, allow_absent=False):
     """Remove exactly the archived GCAD paragraph and JSON, not GSS or examples."""
     marker = 'Directional behavior relationship guidance: '
+    if allow_absent and marker not in prompt:
+        if 'Directional behavior relationship guidance' in prompt or 'directional_relationships' in prompt:
+            raise ValueError('Malformed guidance cannot be treated as absent')
+        return prompt, dict(start=0, end=0, removed_characters=0,
+            removed_sha256=hashlib.sha256(b'').hexdigest(), removed_relationships=0,
+            unchanged_prefix_and_suffix=True, source_guidance_absent=True)
     if prompt.count(marker) != 1:
         raise ValueError('Expected exactly one GCAD guidance block; no generation authorized')
     start = prompt.index(marker)
@@ -476,7 +488,7 @@ def prepare(args):
         changes = []
         for call in sorted((folder / 'calls').glob('call-*')):
             original = (call / 'prompt.txt').read_text(encoding='utf-8')
-            changed, evidence = remove_gcad_prompt_guidance(original)
+            changed, evidence = remove_gcad_prompt_guidance(original, spec.get('allow_absent_gcad_guidance', False))
             source_hash = digest(call / 'prompt.txt')
             (call / 'prompt.txt').write_text(changed, encoding='utf-8')
             current_hash = digest(call / 'prompt.txt')

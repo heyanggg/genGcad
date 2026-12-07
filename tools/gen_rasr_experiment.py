@@ -272,7 +272,8 @@ def complete(folder):
         assert read(call / 'exit.json')['returncode'] == 0
         assert sha(call / 'prompt.txt') == read(call / 'request.json')['prompt_sha256']
         original = portable.inside(ROOT, template['prompt'])
-        changed, _ = portable.remove_gcad_prompt_guidance(original.read_text(encoding='utf-8'))
+        changed, _ = portable.remove_gcad_prompt_guidance(original.read_text(encoding='utf-8'),
+            spec.get('allow_absent_gcad_guidance', False))
         assert (call / 'prompt.txt').read_text(encoding='utf-8') == changed
         assert sha(original) == change['source_prompt_sha256']
         assert read(call / 'input_audit.json')['records'] == read(ROOT / template['audit'])['records']

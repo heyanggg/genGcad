@@ -60,6 +60,29 @@
       "reuse_generated_responses": false,
       "maximum_generation_calls": 26
     },
+    "SP-DT": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "retain archived prompt already without GCAD guidance",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "allow_absent_gcad_guidance": true,
+      "maximum_generation_calls": 13
+    },
+    "US-DT": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "remove GCAD directional guidance only",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "maximum_generation_calls": 18
+    },
+    "FR-DT": {
+      "source_method": "Gen_GCAD_RaSR",
+      "prompt_change": "retain archived prompt already without GCAD guidance",
+      "reuse_ssc_selection": true,
+      "reuse_generated_responses": false,
+      "allow_absent_gcad_guidance": true,
+      "maximum_generation_calls": 7
+    },
     "SP-MT": {
       "source_method": "Gen_GCAD_RaSR",
       "prompt_change": "remove GCAD directional guidance only",

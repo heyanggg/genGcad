@@ -64,10 +64,31 @@ def test_only_the_authorized_scenarios_are_configured():
     assert portable.recipe('SP-MT', 'Gen_RaSR')['calls'] == 8
     assert portable.recipe('US-MT', 'Gen_RaSR')['calls'] == 26
     assert portable.recipe('FR-MT', 'Gen_RaSR')['calls'] == 9
-    with pytest.raises(ValueError, match='not configured'):
-        portable.recipe('SP-DT', 'Gen_RaSR')
+    assert portable.recipe('SP-DT', 'Gen_RaSR')['calls'] == 13
+    assert portable.recipe('US-DT', 'Gen_RaSR')['calls'] == 18
+    assert portable.recipe('FR-DT', 'Gen_RaSR')['calls'] == 7
     with pytest.raises(ValueError, match='Unknown method'):
         portable.recipe_file('typo')
+
+
+@pytest.mark.parametrize('scenario', ['SP-DT', 'FR-DT'])
+def test_documented_already_absent_gcad_keeps_prompt_exact(scenario):
+    spec = portable.recipe(scenario, 'Gen_RaSR')
+    assert spec['allow_absent_gcad_guidance'] is True
+    evidence = portable.read(portable.asset(spec, 'gcad_absence_reference', True))
+    assert evidence['gcad_comparison_state']['guidance_enabled'] is False
+    for template in spec['templates']:
+        original = portable.inside(portable.ROOT, template['prompt']).read_text(encoding='utf-8')
+        changed, receipt = portable.remove_gcad_prompt_guidance(original, True)
+        assert original == changed and receipt['removed_characters'] == 0
+        assert receipt['source_guidance_absent'] is True
+
+
+def test_absence_permission_does_not_accept_malformed_guidance():
+    with pytest.raises(ValueError):
+        portable.remove_gcad_prompt_guidance('Directional behavior relationship guidance: malformed', True)
+    with pytest.raises(ValueError):
+        portable.remove_gcad_prompt_guidance('directional_relationships malformed', True)
 
 
 @pytest.mark.parametrize('index', range(26))

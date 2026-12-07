@@ -23,16 +23,24 @@ def test_run_names_are_bounded(name):
         portable.run_folder(name)
 
 
-def test_recipe_uses_relative_paths_and_eight_selected_groups():
+def test_recipe_uses_relative_paths_and_nine_selected_groups():
     saved = portable.read(ROOT/'configs/portable.json')['scenarios']
-    assert set(saved) == {'SP-ST','SP-DT','SP-MT','US-ST','US-DT','US-MT','FR-ST','FR-DT'}
-    for spec in saved.values():
+    assert set(saved) == {dataset+'-'+task for dataset in ('SP','US','FR') for task in ('ST','DT','MT')}
+    shared_fr_source = portable.recipe('FR-MT','Gen_GCAD')['assets']
+    for scenario, spec in saved.items():
         assert len(spec['templates']) == spec['calls']
         assert sum(spec['day_example_budget'].values()) == sum(t['examples'] for t in spec['templates'])
-        for value in spec['assets'].values():
+        for key, value in spec['assets'].items():
             path = portable.inside(ROOT, value['path'])
-            assert 'legacy_code' not in path.parts and 'Gen_GCAD' not in path.parts
+            assert 'legacy_code' not in path.parts
+            if 'Gen_GCAD' in path.parts:
+                # FR-MT deliberately reuses identical real source snapshots,
+                # never a different method's detector or generated examples.
+                assert scenario == 'FR-MT' and key in ('source_raw','source_tss')
+                assert value == shared_fr_source[key]
             assert len(value['sha256']) == 64
+    assert saved['FR-MT']['calls'] == 9
+    assert 'Gen_GCAD_RaSR/FR-MT/models/detector/' in saved['FR-MT']['assets']['detector']['path']
     assert saved['US-MT']['detector']['threshold'] == .00041845624218694866
     assert 'selected-scores' in saved['US-MT']['assets']['cached_scores']['path']
 

@@ -1,4 +1,7 @@
 from pathlib import Path
+import copy
+import hashlib
+import json
 import pytest
 from tools import gen_rasr_release as release
 
@@ -54,3 +57,22 @@ def test_publication_rejects_changed_metrics(monkeypatch):
     monkeypatch.setattr(release.p,'read',altered)
     with pytest.raises(AssertionError):
         release.validate_publication()
+
+def test_remote_readme_and_code_manifest_match_without_mutating_local_records():
+    manifest=release.p.read(release.ROOT/'formal_experiments/_internal/release-manifest.json')
+    metadata=release.p.read(release.ROOT/'release.json')
+    original_manifest,original_metadata=copy.deepcopy(manifest),copy.deepcopy(metadata)
+    text,root_text=release.publication_metadata('# Preserved remote README\n',manifest,metadata)
+    remote=json.loads(text);root=json.loads(root_text)
+    entry=next(row for row in remote['project_files'] if row['path']=='README.md')
+    assert entry['sha256']==hashlib.sha256(b'# Preserved remote README\n').hexdigest()
+    rule=next(row for row in root['repository_file_updates'] if row['path']=='formal_experiments/_internal/release-manifest.json')
+    assert rule['sha256']==hashlib.sha256(text.encode()).hexdigest()
+    assert manifest==original_manifest and metadata==original_metadata
+    assert remote['files']==manifest['files']
+    assert root['archives']==metadata['archives']
+
+def test_publication_preserves_sealed_crlf_bytes(tmp_path):
+    source=tmp_path/'record.json'
+    source.write_bytes(b'{\r\n  "sealed": true\r\n}\r\n')
+    assert release.exact_text(source).encode('utf-8')==source.read_bytes()

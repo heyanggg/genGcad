@@ -33,6 +33,10 @@ SOURCES={
 def ref(path):
     return dict(path=path.relative_to(ROOT).as_posix(),bytes=path.stat().st_size,sha256=p.digest(path))
 
+def exact_text(path):
+    """Git Data API text content must preserve CRLF as well as UTF-8 bytes."""
+    return Path(path).read_bytes().decode('utf-8')
+
 def register_selected():
     registry=p.read(FAMILY/'registry.json')
     for scenario in SOURCES:
@@ -168,17 +172,23 @@ def publish():
     for scenario in SOURCES:
         for f in (FAMILY/scenario).iterdir():
             if f.is_file() and f.suffix in ('.json','.txt','.md'):
-                contents[f.relative_to(ROOT).as_posix()]=f.read_text(encoding='utf-8')
+                contents[f.relative_to(ROOT).as_posix()]=exact_text(f)
     for name in ['release.json','results.json','directory.txt']:
-        contents['formal_experiments/Gen_RaSR/'+name]=(FAMILY/name).read_text(encoding='utf-8')
+        contents['formal_experiments/Gen_RaSR/'+name]=exact_text(FAMILY/name)
     # The public registry contains only selected groups; original local history
     # remains intact in the local registry and original sealed records.
     contents['formal_experiments/Gen_RaSR/registry.json']=json.dumps(dict(
         schema_version=1,formal_groups=p.read(FAMILY/'registry.json')['formal_groups'],
         release='formal_experiments/Gen_RaSR/release.json'),ensure_ascii=False,indent=2)+'\n'
-    for name in ['tools/gen_rasr_release.py','tools/gen_rasr_experiment.py','tools/portable_project.py',
-                 'configs/gen_rasr.json','tests/test_gen_rasr.py','tests/test_gen_rasr_release.py','docs/GEN_RASR.md']:
-        contents[name]=(ROOT/name).read_text(encoding='utf-8')
+    # Executable files are an explicit checksummed project manifest, never a
+    # blanket commit of this dirty worktree. Large data and local runs are absent.
+    manifest=p.read(ROOT/'formal_experiments/_internal/release-manifest.json')
+    for item in manifest['project_files']:
+        name=item['path']
+        assert p.digest(p.inside(ROOT,name))==item['sha256']
+        if name!='README.md':contents[name]=exact_text(ROOT/name)
+    for name in ['tools/gen_rasr_release.py','tests/test_gen_rasr_release.py','docs/GEN_RASR.md']:
+        contents[name]=exact_text(ROOT/name)
     remote=client.api('GET',BASE+'/contents/README.md?ref='+head)
     readme=base64.b64decode(remote['content']).decode('utf-8')
     marker='<!-- GEN_RASR_FORMAL -->'
@@ -193,6 +203,9 @@ def publish():
         readme=prefix+section
     else:readme+='\n\n'+section
     contents['README.md']=readme
+    code_manifest,root_release=publication_metadata(readme,manifest,p.read(ROOT/'release.json'))
+    contents['formal_experiments/_internal/release-manifest.json']=code_manifest
+    contents['release.json']=root_release
     tree_sha=client.api('GET',BASE+'/git/commits/'+head)['tree']['sha']
     tree=client.api('POST',BASE+'/git/trees',dict(base_tree=tree_sha,
         tree=[dict(path=name,mode='100644',type='blob',content=text) for name,text in contents.items()]))
@@ -202,6 +215,13 @@ def publish():
     client.api('PATCH',BASE+'/git/refs/heads/'+BRANCH,dict(sha=commit['sha'],force=False))
     p.write(progress,dict(head=commit['sha'],parent=head,branch=BRANCH))
     assert client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']==commit['sha']
+    published_tree=client.api('GET',BASE+'/git/trees/'+commit['sha']+'?recursive=1')
+    assert not published_tree['truncated']
+    blobs={row['path']:row['sha'] for row in published_tree['tree'] if row['type']=='blob'}
+    for name,value in contents.items():
+        raw=value.encode('utf-8')
+        expected_blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+        assert blobs.get(name)==expected_blob,'Published bytes differ: '+name
     client.api('PATCH',BASE+'/releases/'+str(release['id']),dict(draft=False,target_commitish=commit['sha'],
         name='Gen+RaSR 正式消融实验',body='、'.join(SOURCES)+'。仅收录所选结果、独立生成原件和对应模型，不含其他实验组。'))
     for scenario in SOURCES:
@@ -209,9 +229,33 @@ def publish():
         assert json.loads(base64.b64decode(remote['content']))==p.read(FAMILY/scenario/'result.json')
     receipt=dict(github_uploaded=True,branch=BRANCH,commit=commit['sha'],parent=head,
         release=release['html_url'],groups=list(SOURCES),archives=metadata['archives'],
-        nonformal_groups_uploaded=False,original18_records_unchanged=True,main_branch_changed=False)
+        nonformal_groups_uploaded=False,original18_records_unchanged=True,main_branch_changed=False,
+        git_blob_bytes_verified=len(contents))
     p.write(STATE/'publication.json',receipt)
     print(json.dumps(receipt,ensure_ascii=False,indent=2),flush=True)
+
+def publication_metadata(readme,manifest,release_metadata):
+    """Match the preserved remote README without changing local frozen manifests."""
+    manifest=copy.deepcopy(manifest);metadata=copy.deepcopy(release_metadata)
+    def serialize(value):return json.dumps(value,ensure_ascii=False,indent=2)+'\n'
+    previous_manifest=hashlib.sha256(serialize(manifest).encode()).hexdigest()
+    readme_bytes=readme.encode('utf-8')
+    item=next(row for row in manifest['project_files'] if row['path']=='README.md')
+    previous_readme=item['sha256']
+    item.update(bytes=len(readme_bytes),sha256=hashlib.sha256(readme_bytes).hexdigest())
+    manifest_text=serialize(manifest)
+    rules={row['path']:row for row in metadata['repository_file_updates']}
+    for name,new_sha,previous in [
+        ('README.md',item['sha256'],previous_readme),
+        ('formal_experiments/_internal/release-manifest.json',
+         hashlib.sha256(manifest_text.encode()).hexdigest(),previous_manifest)]:
+        row=rules.get(name,{})
+        allowed=set(row.get('previous_sha256',[]));allowed.add(previous)
+        if row.get('sha256'):allowed.add(row['sha256'])
+        allowed.update(r['base_sha256'] for r in metadata.get('overlay_files',[]) if r['path']==name)
+        rules[name]=dict(path=name,sha256=new_sha,previous_sha256=sorted(allowed))
+    metadata['repository_file_updates']=sorted(rules.values(),key=lambda row:row['path'])
+    return manifest_text,serialize(metadata)
 
 def validate_publication():
     """A previous five-group verification cannot authorize an added sixth group."""
@@ -260,8 +304,8 @@ def refresh():
         assert '/'+TAG+'/' in item['url']
     metadata.update(availability='published',release_url=release['html_url'])
     p.write(FAMILY/'release.json',metadata)
-    contents={'formal_experiments/Gen_RaSR/release.json':(FAMILY/'release.json').read_text(encoding='utf-8'),
-              'tools/gen_rasr_release.py':Path(__file__).read_text(encoding='utf-8')}
+    contents={'formal_experiments/Gen_RaSR/release.json':exact_text(FAMILY/'release.json'),
+              'tools/gen_rasr_release.py':exact_text(Path(__file__))}
     tree_sha=client.api('GET',BASE+'/git/commits/'+head)['tree']['sha']
     tree=client.api('POST',BASE+'/git/trees',dict(base_tree=tree_sha,
         tree=[dict(path=n,mode='100644',type='blob',content=v) for n,v in contents.items()]))

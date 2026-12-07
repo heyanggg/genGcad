@@ -80,19 +80,135 @@
   "release_url": "https://github.com/heyanggg/genGcad/releases/tag/smartgen-formal-18-fr-mt-20261129",
   "repository_file_updates": [
     {
+      "path": "AGENTS.md",
+      "sha256": "47329cb537c022e0459e3e5a215c5c65f50edf6ac0be4ff17f79c3086a2d92b8",
+      "previous_sha256": []
+    },
+    {
       "path": "README.md",
-      "sha256": "d2842e67deeb624029c74b72fc261e8fec9f06cff9000b96e01b2c14d72ce6af",
+      "sha256": "07a20d91e29ea3890c082878112d283458b0fdeaf966c9f1730b209b062adaf4",
       "previous_sha256": [
+        "9b9fd2a90959189b88c51196760819d2837380036529f00ca848d039bb8446b6",
         "bbb01768993ac32f780b2017a0fdd993143290b58f01521fc0c85c5cc96e220b",
+        "d2842e67deeb624029c74b72fc261e8fec9f06cff9000b96e01b2c14d72ce6af",
         "e9b8fa6fa6b8ced6e04b9fc7e48aa6977799849618f9b293f6d49f2a68dcae38"
       ]
     },
     {
-      "path": "formal_experiments/_internal/release-manifest.json",
-      "sha256": "41849c86fcacdb972bd3894d3bc1184186170b97e3da30baf8a172306a45d024",
+      "path": "configs/gen_rasr.json",
+      "sha256": "dcf6abfb6dc5675c82e92015200b1b468676eee027e33ad20b1247eccd485f23",
       "previous_sha256": [
+        "3113c8d5106e672faa2d0fcaccbf5cf2df8717188390e4775766784c4e5fe54c",
+        "39e04d437df760f13c645a4c8d7f5e192f4f0a08593e2aaacb73e1eac2a72d44",
+        "3b16ed5d337fa17aa8d775fda25d6c21b920872412bd6eb43341782ce0de0fe3",
+        "566d1dec3e1157176d6127af69a41f927a9659023831d960e9142de005494b68",
+        "b1310920b03b218b7e885363f0cff5083b90c91fdc06ab3c52786f63a606be2a",
+        "ce7e2e1e74716ea31123f7fe7dd5b77003d509ba77db4dce6a9b3a2315785e9e",
+        "e94898185ff40ce10d491dcdef56ae9129509347ce51622b4adba4d357d85da0",
+        "e98ddc7831e8fe9e05b33846eb2d9e5300e044b9fcb7def28507716fd3b4a21e"
+      ]
+    },
+    {
+      "path": "docs/LOCAL_CLEANUP.md",
+      "sha256": "829a39264769dd56f79759777219114bef5a2473237b40c30dc9b90b691ad310",
+      "previous_sha256": [
+        "90ac0148ed6dd9830fd1aaef4d085f999aec515a055118320c30909d4214a028"
+      ]
+    },
+    {
+      "path": "formal_experiments/_internal/release-manifest.json",
+      "sha256": "28f2066b179bcf0e7444f2c5879533c0d7cefd8389b879892cd24f825bc00172",
+      "previous_sha256": [
+        "0aa86de3dc470f0eff66fc5a0359461eed5866cabb418d2b004bffc5d0726cc7",
+        "0ea0e1d0fe67f08f4e53209f908007b824a84b52bb1e20393e6e1fa582961e34",
+        "0f9d5b1783ada5bb8b47335163926237c3cea3cf6d565833a4e5fc0f0309d47e",
+        "30c9b68fa7e4a9073191f65f817494a9182f143d7b73639b18129e9215c61c3c",
+        "3e633e757ddd67bd698c87334413588269e6094fc2cbd74b4d62b8e85150cef1",
+        "41849c86fcacdb972bd3894d3bc1184186170b97e3da30baf8a172306a45d024",
         "4460f13c152f5496f2184c7e69e4076edb11fea00eedd377e5d0a20492f843cd",
-        "46817eccd576805348c6332be3c3e06ecdbbae9354d514178e53254482f8668e"
+        "46817eccd576805348c6332be3c3e06ecdbbae9354d514178e53254482f8668e",
+        "5450c3ea2f7338bfa106da6e2791f9f4833b9a4117de777a5812a8e2111db7e9",
+        "64327e1bf0a3b9be83775b2563b0ae1aea8d3d01510e0682af9280a182a9e2f8",
+        "72018456dda1e6c48cef7317264b8b45637ebb33f5aa934039a1524996d2368d",
+        "8fd0cfa9fae745d370b7b3730bea5f85cab23eb614cb54b3f31e18b52e7c0c23",
+        "a54c4bd2d4a14cab965ef1e2c9dc600dd7dc35b447dc7ba1b53d19c94b01a00d",
+        "cc181740e7665d0a89f1033f0e4940c1e3832d7bb38f586b5e6f7e14dc1a7f5f",
+        "d1a719fa174bf89a3f6be40cc9c55ba2d4f24f9be1806846007cda30e4a0bc8c",
+        "d611a104b366bbc59179c1c47fd7b173073b77509e06ff91956be097022af258",
+        "e7ece22e8e04aee4eef8249d19e0143d3e9390a55a08d4860d14d8af6e5990a0",
+        "fcadaa1cc680c92464c8bf12246117b5f96538aedfbdebe0b390d6dd6a24c89a",
+        "fd380d57f8626158f72e9a288e7bcee07ad2891d65016c3ba868170feccf1a0f",
+        "fdbf25af932dcd08d5ccbc07824fbb30ba15789cc64067da303919e8e83ca7b6",
+        "ff0b7641256500adad4c842debcda9ef34cb238988dbdba04aeefbc1f36624b4"
+      ]
+    },
+    {
+      "path": "project_directory.txt",
+      "sha256": "771959c3487d531da78a2266d59a563948f69088e00fd39023c7894b61c28893",
+      "previous_sha256": [
+        "25e2cd3326cb5a1aaf05762d9d933677aa3e28637b1e971607249879dc47e0b2",
+        "34d7d0d3ae27cf96ec2f29681e26a90f5cac63b258786c4572a96c72bec4a0fc",
+        "591af9c90eee10367cbbfb1c390fe708ab80aa37028ceee665822699ea45deff",
+        "7978a3f433eda09ecc699c4b2b0750901f08763ac0cae2417f4c5da7a00204f9",
+        "8ce9d0c2b7b11b4754c5ac63b368ebf0dc7beb2e342eafdeb178b82b281f07d2",
+        "907099a837f8554827f1f07a75ed05457cc049752ec906462e2b26ccbda1e1fc",
+        "d75d117ab6cac42f9ec5102052f645a8c64b567de097a66083f9bffcf3dc558b",
+        "e027e00cac182a8133a9482822a65f4bae7482d0e2b28407e39125ee2ca16fff",
+        "e42e3150cd3e34c9aeff1e270a7cf0a00266c3b3b10ea6295be83904b4e59a15",
+        "f23185caf0d39c07dad52fa4c54fdf3dcf4eabc7be1b1a6c7e321f17ab112d2a"
+      ]
+    },
+    {
+      "path": "tests/test_gen_rasr.py",
+      "sha256": "b3222ff534c846cbba20b5379197c0f8d9b5c7fcc1e3fee0f0581e8f2156b278",
+      "previous_sha256": [
+        "0247576dbda58947ddb71e570ec03fcb1e9d70a3fbf584e18724be4dcc8b0b33",
+        "5b9e860968666b88c8e032d042bdbde90c75bea8d6559022b573c7ff71839754",
+        "6f1a9b6445b4a6eca535da02d342e2be231d30bb9c423f61750e47ced8996694",
+        "76bbf4a18171d7276f28ed53e3d8b35c8938df31b00894beeefab33b40094db9",
+        "7710074af7e13c97c01a0c31034a39049babba9084ab6868f7b9e6fa8c839b35",
+        "7b780c41ec91bf555ad186bb0b0a1494c5ba7b0e4922a90a626ad1a04aeaee25",
+        "8d25ec1b16926fec6185ed89cde709c785e0c978234cd82108d21a7696f5961c",
+        "933c124970a1b4a4ccb73664731988488c1fcbdfdfe4960c28c6dbad47b4e160",
+        "a5ff7641a503cb6f967bbebcee328902d8de9f71ce79ed385362b65792e3a896",
+        "ae9cfa710dee8b55002b2aa18b2505c3235f8b9b2f826e9aea982c8d8e9abe32",
+        "b43582d5105186e698483e547c99af5417af41a3863e94bf4307bd79793b93cd",
+        "cb1daf41c1ae7182825be2363dc2748ee7a14c81efdbbfdfd3abf203220667d4",
+        "cef14ee3843ee4c8b55c52fc6a930b5c5c874ddad76b7ce4813f10ec7f3e6342",
+        "fc78196f8a7e8edf05f30ce3ec9a9413697efdf77b6117a01221b40beb251b14"
+      ]
+    },
+    {
+      "path": "tests/test_portable_project.py",
+      "sha256": "43d7758f835444e4478241a3082b5128c98fdd44c4b09a1160dc5c4ad0e45a21",
+      "previous_sha256": [
+        "af4fa14c6c7c03c4597f7690a789a6b5b7c79976b1abdc11d2b987281a7cb30f"
+      ]
+    },
+    {
+      "path": "tools/gen_rasr_experiment.py",
+      "sha256": "5be5948347cb9fd209829397e7d67390fec992fa4e9e78a477e0ffc268c1b77f",
+      "previous_sha256": [
+        "8f640118a6d3cc3a46d3f22c71338e93f1215cc7086e335cb4a25cf856584b8a",
+        "a721e7c2ce8a56a52bd39648b7fd4bdd20324281874ed45f18ae1851ab0845f3",
+        "a7b3368df7de63167b017768d4465e520750e1aebcab068f9b1c5d8eb4eb9bfa",
+        "d862416885ebb1920bd4ff014e1273c8b83c4fb939420de19a2bf4044b71b653",
+        "f381d86adb7e057468fb3af6894e9ded2e2b210c08e9e0c6639e6a8de20cc037",
+        "f73500642897ef5a2f39717647feebba2b25f2910f33a4a92bd7d96ae11bd3ce"
+      ]
+    },
+    {
+      "path": "tools/portable_project.py",
+      "sha256": "bb23a021c78f15192d2b616236ed63b688bf309678011a39703b52254c118332",
+      "previous_sha256": [
+        "0880dbd4358897a2d90515a0667f29ce44d0de3bf26948f36d9cce59bcaba4e6",
+        "0e775754da483346263edf02d491faf7b4e661dfe93ef31a1d44e78b657aa38b",
+        "2aa6426445093f36cb8a2fa48646ea702d7ffac3a9f8374f122e5fa12c9f84fc",
+        "3b2c4c43f71c32bda08a39dbe06a0ad3889f6a6efb8d78d257df7c41355880bf",
+        "6b8d1339dbf122d9b43b556a3e145638b19133366ee40706a24f085eac5af9a0",
+        "767ff156c92b0003d196b054221e80e714de7b8319f932361db92ee0433068ef",
+        "8d154994e247e8c38cdbbad22ee4eb4336af457e5d917eb8f57dd78d344c74b5",
+        "ef2174b708e71fc5c54b506752e1cfbaa18514ad2ab7d935d4989707ce1a94ad"
       ]
     },
     {
@@ -109,5 +225,37 @@
     "distribution": "ordinary_files_on_project_branch",
     "immutable_archives_unchanged": true,
     "algorithms_and_experiment_records_unchanged": true
+  },
+  "local_cleanup_revision": {
+    "date": "2026-12-04",
+    "local_only": true,
+    "guide": "docs/LOCAL_CLEANUP.md",
+    "algorithms_changed": false,
+    "experiment_records_changed": false,
+    "archived_explorations_required_for_runtime": false,
+    "test_contract_updated": "nine RaSR scenarios, including archived FR-MT shared real source snapshots",
+    "historical_runs_archived": true,
+    "historical_runs_required_by_current_entrypoint": false,
+    "retained_local_release_packages": 4
+  },
+  "local_gen_rasr_revision": {
+    "local_only": true,
+    "scenario": "SP-DT",
+    "configuration": "configs/gen_rasr.json",
+    "algorithms_changed": false,
+    "separate_generation_and_detector_required": true,
+    "existing_formal_records_changed": false,
+    "scenarios": [
+      "SP-ST",
+      "US-ST",
+      "FR-ST",
+      "FR-MT",
+      "US-MT",
+      "SP-DT",
+      "US-DT",
+      "FR-DT",
+      "SP-MT"
+    ],
+    "independent_run_recipes": true
   }
 }
