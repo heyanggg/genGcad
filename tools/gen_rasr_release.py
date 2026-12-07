@@ -223,6 +223,40 @@ def verify():
         for key in spec['assets']:p.asset(spec,key,True)
     print(json.dumps(dict(verified=True,files=count,groups=list(SOURCES))))
 
+def refresh():
+    """Draft upload URLs are temporary; save final published URLs without reupload."""
+    from publish_formal_suite import GitHub,BASE
+    client=GitHub();progress=p.read(STATE/'publication-progress.json')
+    head=client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']
+    assert head==progress['head']
+    release=client.api('GET',BASE+'/releases/tags/'+TAG)
+    assert not release['draft'] and release['tag_name']==TAG
+    assets=client.api('GET',BASE+'/releases/'+str(release['id'])+'/assets')
+    metadata=p.read(FAMILY/'release.json')
+    for item in metadata['archives']:
+        saved=next(a for a in assets if a['name']==item['archive'])
+        assert saved['size']==item['bytes'] and saved['digest']=='sha256:'+item['sha256']
+        item['url']=saved['browser_download_url']
+        assert '/'+TAG+'/' in item['url']
+    metadata.update(availability='published',release_url=release['html_url'])
+    p.write(FAMILY/'release.json',metadata)
+    contents={'formal_experiments/Gen_RaSR/release.json':(FAMILY/'release.json').read_text(encoding='utf-8'),
+              'tools/gen_rasr_release.py':Path(__file__).read_text(encoding='utf-8')}
+    tree_sha=client.api('GET',BASE+'/git/commits/'+head)['tree']['sha']
+    tree=client.api('POST',BASE+'/git/trees',dict(base_tree=tree_sha,
+        tree=[dict(path=n,mode='100644',type='blob',content=v) for n,v in contents.items()]))
+    commit=client.api('POST',BASE+'/git/commits',dict(message='Verify final Gen+RaSR Release download links and asset digests',
+        tree=tree['sha'],parents=[head]))
+    assert client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']==head
+    client.api('PATCH',BASE+'/git/refs/heads/'+BRANCH,dict(sha=commit['sha'],force=False))
+    assert client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']==commit['sha']
+    p.write(STATE/'publication-progress.json',dict(head=commit['sha'],parent=head,branch=BRANCH))
+    receipt=p.read(STATE/'publication.json')
+    receipt.update(commit=commit['sha'],release=release['html_url'],archives=metadata['archives'],
+        published_links_and_asset_digests_verified=True)
+    p.write(STATE/'publication.json',receipt)
+    print(json.dumps(dict(commit=commit['sha'],release=release['html_url'],verified_assets=len(assets)),indent=2),flush=True)
+
 def restore(directory,check_only=False):
     from restore_incremental import restore as original_restore
     original_restore(p.read(FAMILY/'release.json'),directory,ROOT,check_only=check_only)
@@ -251,15 +285,15 @@ def replay(scenario,output,device):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=['prepare','publish','restore','verify','replay'])
+    parser.add_argument('action',choices=['prepare','publish','refresh','restore','verify','replay'])
     parser.add_argument('--allow-upload',action='store_true')
     parser.add_argument('--directory',default='..');parser.add_argument('--check-only',action='store_true')
     parser.add_argument('--scenario',choices=list(SOURCES));parser.add_argument('--output')
     parser.add_argument('--device',choices=['cpu','cuda'],default='cuda')
     args=parser.parse_args()
-    if args.action=='publish':
+    if args.action in ('publish','refresh'):
         if not args.allow_upload:parser.error('Explicit upload authorization required')
-        publish()
+        globals()[args.action]()
     elif args.action=='restore':restore(args.directory,args.check_only)
     elif args.action=='replay':replay(args.scenario,args.output,args.device)
     else:globals()[args.action]()
