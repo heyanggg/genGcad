@@ -19183,8 +19183,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 2109,
-      "sha256": "47329cb537c022e0459e3e5a215c5c65f50edf6ac0be4ff17f79c3086a2d92b8"
+      "bytes": 2930,
+      "sha256": "f99acfbc0aada52ad24d09f5f4abe24c47c29f66356f1c0ed36001466a83bcbc"
     },
     {
       "path": "LICENSE",
@@ -19193,8 +19193,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6246,
-      "sha256": "39f5fabf8ade4389dd2d958c53b9cf8bbe030976133a471d6e78f75f01f89436"
+      "bytes": 7451,
+      "sha256": "78b3c076b7dcace75c37a0f4395696c2590abe16c96e112b763fd2e3978e588a"
     },
     {
       "path": "SmartGen/archiving.py",
@@ -19333,8 +19333,8 @@
     },
     {
       "path": "docs/COMMANDS.md",
-      "bytes": 7277,
-      "sha256": "07d0eebba23b559e96d934e2c7b0ee55adb58bb649adc2d3cfaad65495e4ea49"
+      "bytes": 7839,
+      "sha256": "d6cf8950796c877e6863c9dfb14b8047659eaa728428e0a253dd271259ee7b5e"
     },
     {
       "path": "docs/FR_MT_RELEASE.txt",
@@ -19343,23 +19343,23 @@
     },
     {
       "path": "docs/LOCAL_CLEANUP.md",
-      "bytes": 4811,
-      "sha256": "829a39264769dd56f79759777219114bef5a2473237b40c30dc9b90b691ad310"
+      "bytes": 4831,
+      "sha256": "af53732d345d453dbc8a122f7a6ed4d1cbdc9d17505de889b140ad0103e8ab7d"
     },
     {
       "path": "docs/MIGRATION.md",
-      "bytes": 9101,
-      "sha256": "a01cb898dd19c6fb42b463223ff8139cbb721555fe79bfc1f44c1c85f6340de7"
+      "bytes": 9662,
+      "sha256": "753735e2238b9a65ba6be863cd5cdc9d36439f4ccdab2d8d3ca15600007b2362"
     },
     {
       "path": "docs/PAPER_WRITING_GUIDE.md",
-      "bytes": 6717,
-      "sha256": "3710462951bf770560c402c8887c34a879925d191506b10d3ec1279c7a047616"
+      "bytes": 7646,
+      "sha256": "cd0e026d1bdd8790ea02ac790c9c5bbdb5026e0c7a868a56c0eeda3b851d2a76"
     },
     {
       "path": "docs/PUBLICATION.md",
-      "bytes": 1895,
-      "sha256": "5e6de65f8920b3ff76e400232cfda4dbe82bf7f117c06458710188455b50b1f3"
+      "bytes": 2351,
+      "sha256": "b41109d9ad18a17c1f840ac847a478efa870b546df3b9887adda5c89b690a595"
     },
     {
       "path": "environment.yml",
@@ -19368,8 +19368,8 @@
     },
     {
       "path": "project_directory.txt",
-      "bytes": 8719,
-      "sha256": "6192db65ef74f6928f398adb0abd2775e44f5fa8fcc825e7cf2cc2f5ed253c4f"
+      "bytes": 9617,
+      "sha256": "1874604f65f7e8530c7abf3a766c47b7d765c5e96ad9e6b219920d25a3cdacd8"
     },
     {
       "path": "rasr_research/__init__.py",

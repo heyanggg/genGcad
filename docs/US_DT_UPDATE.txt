@@ -5,10 +5,12 @@ Gen+RaSR 消融组：97.019499%。
 旧完整模型92.300557%组保留，不覆盖原数据或记录。
 
 阅读入口
-正式更新索引：formal_experiments/selected_updates.json。
+当前27组统一索引：formal_experiments/current_results.json。
+正式更新兼容索引：formal_experiments/selected_updates.json。
 新完整组：formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/。
 消融组：formal_experiments/Gen_RaSR/US-DT/。
-根目录原18组结果汇总保留历史内容；遇到已有正式更新的场景，以上述更新索引中的所选版本为准。
+根目录原18组结果汇总保留历史内容；当前选择以current_results.json为准。
+论文称US-TT，仓库路径和命令继续称US-DT，不重命名。
 
 换电脑恢复
 1. 克隆 codex/smartgen-gcad-rasr 分支。

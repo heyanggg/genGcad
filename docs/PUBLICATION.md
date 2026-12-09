@@ -1,4 +1,6 @@
-# 待上传位置与范围
+# 基础发布安排（历史记录）
+
+以下保留2026年11月29日首次17组发布前的安排，不代表当前上传状态。代码和附件现已发布，当前为27个所选正式组合；统一入口见 [CURRENT_RESULTS.md](CURRENT_RESULTS.md)、`formal_experiments/current_results.json` 和 [MIGRATION.md](MIGRATION.md)。FR-MT Gen+GCAD只采用97.826087%（p85）。下文“未上传”“尚不存在”等均为当时状态，不能用来判断当前分支或结果。
 
 本轮没有上传，也没有删除远端分支。
 

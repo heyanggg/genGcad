@@ -1,0 +1,22 @@
+FR-MT / 论文FR-NT — Gen+GCAD 正式实验组
+F1：97.826087%
+当前正式选择：p85。
+
+完整指标：
+TP：90
+TN：86
+FP：4
+FN：0
+precision：0.9574468085106383
+recall：1.0
+FPR：0.044444444444444446
+FNR：0.0
+accuracy：0.9777777777777777
+f1_score：0.9782608695652174
+auroc：0.9968518518518518
+auprc：0.9937728937728938
+
+结果、配置和模型均来自同一所选记录。
+配置：config.json；资产沿用原路径，不复制数据或模型。
+原始来源：formal_experiments/Gen_GCAD/FR-MT/variants/p85
+核验：python tools/fr_mt_parameter_variant.py verify --variant p85

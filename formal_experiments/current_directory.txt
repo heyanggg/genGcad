@@ -1,0 +1,112 @@
+当前27组正式结果阅读目录
+论文使用ST/TT/NT；路径继续使用ST/DT/MT。
+统一索引：formal_experiments/current_results.json
+
+Gen+GCAD | SP-ST | 论文SP-ST | F1=97.112156%
+  结果：formal_experiments/Gen_GCAD/SP-ST/result.json
+  配置：formal_experiments/Gen_GCAD/SP-ST/config.json
+  报告：formal_experiments/Gen_GCAD/SP-ST/report.txt
+Gen+RaSR | SP-ST | 论文SP-ST | F1=96.483826%
+  结果：formal_experiments/Gen_RaSR/SP-ST/result.json
+  配置：formal_experiments/Gen_RaSR/SP-ST/portable.json
+  报告：formal_experiments/Gen_RaSR/SP-ST/report.txt
+Gen+GCAD+RaSR | SP-ST | 论文SP-ST | F1=98.201936%
+  结果：formal_experiments/Gen_GCAD_RaSR/SP-ST/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/SP-ST/config.json
+  报告：formal_experiments/Gen_GCAD_RaSR/SP-ST/report.txt
+Gen+GCAD | SP-DT | 论文SP-TT | F1=98.442008%
+  结果：formal_experiments/Gen_GCAD/SP-DT/result.json
+  配置：formal_experiments/Gen_GCAD/SP-DT/config.json
+  报告：formal_experiments/Gen_GCAD/SP-DT/report.txt
+Gen+RaSR | SP-DT | 论文SP-TT | F1=96.684613%
+  结果：formal_experiments/Gen_RaSR/SP-DT/result.json
+  配置：formal_experiments/Gen_RaSR/SP-DT/portable.json
+  报告：formal_experiments/Gen_RaSR/SP-DT/report.txt
+Gen+GCAD+RaSR | SP-DT | 论文SP-TT | F1=99.128414%
+  结果：formal_experiments/Gen_GCAD_RaSR/SP-DT/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/SP-DT/config.json
+  报告：formal_experiments/Gen_GCAD_RaSR/SP-DT/report.txt
+Gen+GCAD | SP-MT | 论文SP-NT | F1=91.329480%
+  结果：formal_experiments/Gen_GCAD/SP-MT/result.json
+  配置：formal_experiments/Gen_GCAD/SP-MT/config.json
+  报告：formal_experiments/Gen_GCAD/SP-MT/report.txt
+Gen+RaSR | SP-MT | 论文SP-NT | F1=93.491124%
+  结果：formal_experiments/Gen_RaSR/SP-MT/result.json
+  配置：formal_experiments/Gen_RaSR/SP-MT/portable.json
+  报告：formal_experiments/Gen_RaSR/SP-MT/report.txt
+Gen+GCAD+RaSR | SP-MT | 论文SP-NT | F1=94.047619%
+  结果：formal_experiments/Gen_GCAD_RaSR/SP-MT/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/SP-MT/config.json
+  报告：formal_experiments/Gen_GCAD_RaSR/SP-MT/report.txt
+Gen+GCAD | US-ST | 论文US-ST | F1=95.337463%
+  结果：formal_experiments/Gen_GCAD/US-ST/result.json
+  配置：formal_experiments/Gen_GCAD/US-ST/config.json
+  报告：formal_experiments/Gen_GCAD/US-ST/report.txt
+Gen+RaSR | US-ST | 论文US-ST | F1=95.746032%
+  结果：formal_experiments/Gen_RaSR/US-ST/result.json
+  配置：formal_experiments/Gen_RaSR/US-ST/portable.json
+  报告：formal_experiments/Gen_RaSR/US-ST/report.txt
+Gen+GCAD+RaSR | US-ST | 论文US-ST | F1=95.974543%
+  结果：formal_experiments/Gen_GCAD_RaSR/US-ST/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/US-ST/config.json
+  报告：formal_experiments/Gen_GCAD_RaSR/US-ST/report.txt
+Gen+GCAD | US-DT | 论文US-TT | F1=90.358710%
+  结果：formal_experiments/Gen_GCAD/US-DT/result.json
+  配置：formal_experiments/Gen_GCAD/US-DT/config.json
+  报告：formal_experiments/Gen_GCAD/US-DT/report.txt
+Gen+RaSR | US-DT | 论文US-TT | F1=97.019499%
+  结果：formal_experiments/Gen_RaSR/US-DT/result.json
+  配置：formal_experiments/Gen_RaSR/US-DT/portable.json
+  报告：formal_experiments/Gen_RaSR/US-DT/report.txt
+Gen+GCAD+RaSR | US-DT | 论文US-TT | F1=99.656652%
+  结果：formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/portable.json
+  报告：formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/report.txt
+Gen+GCAD | US-MT | 论文US-NT | F1=94.174615%
+  结果：formal_experiments/Gen_GCAD/US-MT/result.json
+  配置：formal_experiments/Gen_GCAD/US-MT/config.json
+  报告：formal_experiments/Gen_GCAD/US-MT/report.txt
+Gen+RaSR | US-MT | 论文US-NT | F1=92.199397%
+  结果：formal_experiments/Gen_RaSR/US-MT/result.json
+  配置：formal_experiments/Gen_RaSR/US-MT/portable.json
+  报告：formal_experiments/Gen_RaSR/US-MT/report.txt
+Gen+GCAD+RaSR | US-MT | 论文US-NT | F1=95.250816%
+  结果：formal_experiments/Gen_GCAD_RaSR/US-MT/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/US-MT/config.json
+  报告：formal_experiments/Gen_GCAD_RaSR/US-MT/report.txt
+Gen+GCAD | FR-ST | 论文FR-ST | F1=96.174863%
+  结果：formal_experiments/Gen_GCAD/FR-ST/result.json
+  配置：formal_experiments/Gen_GCAD/FR-ST/config.json
+  报告：formal_experiments/Gen_GCAD/FR-ST/report.txt
+Gen+RaSR | FR-ST | 论文FR-ST | F1=96.174863%
+  结果：formal_experiments/Gen_RaSR/FR-ST/result.json
+  配置：formal_experiments/Gen_RaSR/FR-ST/portable.json
+  报告：formal_experiments/Gen_RaSR/FR-ST/report.txt
+Gen+GCAD+RaSR | FR-ST | 论文FR-ST | F1=98.876404%
+  结果：formal_experiments/Gen_GCAD_RaSR/FR-ST/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/FR-ST/config.json
+  报告：formal_experiments/Gen_GCAD_RaSR/FR-ST/report.txt
+Gen+GCAD | FR-DT | 论文FR-TT | F1=97.192445%
+  结果：formal_experiments/Gen_GCAD/FR-DT/result.json
+  配置：formal_experiments/Gen_GCAD/FR-DT/config.json
+  报告：formal_experiments/Gen_GCAD/FR-DT/report.txt
+Gen+RaSR | FR-DT | 论文FR-TT | F1=98.499741%
+  结果：formal_experiments/Gen_RaSR/FR-DT/result.json
+  配置：formal_experiments/Gen_RaSR/FR-DT/portable.json
+  报告：formal_experiments/Gen_RaSR/FR-DT/report.txt
+Gen+GCAD+RaSR | FR-DT | 论文FR-TT | F1=99.166667%
+  结果：formal_experiments/Gen_GCAD_RaSR/FR-DT/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/FR-DT/config.json
+  报告：formal_experiments/Gen_GCAD_RaSR/FR-DT/report.txt
+Gen+GCAD | FR-MT | 论文FR-NT | F1=97.826087%
+  结果：formal_experiments/current/Gen_GCAD/FR-MT/result.json
+  配置：formal_experiments/current/Gen_GCAD/FR-MT/config.json
+  报告：formal_experiments/current/Gen_GCAD/FR-MT/report.txt
+Gen+RaSR | FR-MT | 论文FR-NT | F1=97.826087%
+  结果：formal_experiments/Gen_RaSR/FR-MT/result.json
+  配置：formal_experiments/Gen_RaSR/FR-MT/portable.json
+  报告：formal_experiments/Gen_RaSR/FR-MT/report.txt
+Gen+GCAD+RaSR | FR-MT | 论文FR-NT | F1=98.360656%
+  结果：formal_experiments/Gen_GCAD_RaSR/FR-MT/result.json
+  配置：formal_experiments/Gen_GCAD_RaSR/FR-MT/config.json
+  报告：formal_experiments/Gen_GCAD_RaSR/FR-MT/report.txt

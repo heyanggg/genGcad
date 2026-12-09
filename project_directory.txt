@@ -1,5 +1,10 @@
 SmartGen GCAD RaSR 项目目录
 
+当前结果入口：formal_experiments/current_results.json（27组：三种方法各9组）。
+长期约定：docs/PROJECT_CONVENTIONS.md；当前选择说明：docs/CURRENT_RESULTS.md。
+FR-MT Gen+GCAD只用97.826087%（p85）；US-DT完整模型只用99.656652%。
+论文使用ST/TT/NT；本地和GitHub路径继续使用ST/DT/MT，不重命名。
+
 AGENTS.md                      后续实验约定：先查对应完整正式组和既往记录，复用本组数据修复，再考虑有预算的重新生成
 
 项目代码与结果分开保存，所有代码均为原文件移动或原位修改，没有复制第二套项目。
@@ -13,6 +18,8 @@ docs/MIGRATION.md              新电脑安装、恢复、运行与排错
 docs/COMMANDS.md               每个阶段的命令和输出位置
 docs/PUBLICATION.md            上传位置及后续分支清理安排
 docs/PAPER_WRITING_GUIDE.md     GCAD前三模块的论文组织约定
+docs/PROJECT_CONVENTIONS.md     适用于全部项目任务的长期提示词
+docs/CURRENT_RESULTS.md         当前27组正式选择、正确文件路径及复评入口
 docs/GEN_RASR.md               Gen+RaSR所选正式记录、增量恢复和复评命令
 docs/LOCAL_CLEANUP.md           本地整理范围、外部归档位置与恢复方式
 environment.yml               Python3.8.20 / PyTorch2.2.0 / CUDA11.8
@@ -59,7 +66,7 @@ rasr_research/                  完整融合项目运行代码
   generation-policy.json       生成范围与暂停策略
   formal_records/              旧工作流程使用的原始记录，不改写
   runs/                       仅保留历史归档说明；当前入口不读取旧运行目录
-  backups/                    原18组及备用组发布包、Gen+RaSR按场景划分的增量ZIP
+  backups/                    基础快照及当前正式组增量ZIP，保留原附件名
 
 tools/
   gen_rasr_experiment.py        单组Gen+RaSR流程、结果报告和完整性归档；不调用生成模型
@@ -71,16 +78,20 @@ tools/
   publish_formal_suite.py       显式授权后才允许上传
   restore_incremental.py        恢复18组及校验新旧文档，不覆盖未知本地修改
   add_fr_mt_release.py          已发布FR-MT原始B3补充包的维护工具
-  fr_mt_parameter_variant.py    FR-MT正式备用参数组核验与维护
+  fr_mt_parameter_variant.py    FR-MT所选p85记录的核验与历史发布维护
+  us_dt_formal.py               US-DT所选完整模型的恢复、校验及只读复评
 
 formal_experiments/             结果汇总，不放项目代码
+  current_results.json         当前27组正式结果的统一机器可读入口
+  current_directory.txt        当前27组的阅读目录
+  current/Gen_GCAD/FR-MT/      FR-MT所选97.826087%组的结果、配置、报告阅读视图
   Gen_GCAD/                    本地9组结果
   Gen_GCAD_RaSR/               9组完整项目结果
   Gen_RaSR/                    独立生成的Gen+RaSR正式消融组；results.json与release.json为本系列索引
-  Gen_GCAD/FR-MT/variants/p85/  FR-MT正式备用参数组
+  Gen_GCAD/FR-MT/variants/p85/  FR-MT所选97.826087%组的原始记录及分数
   datasets/                    共用数据与固定语义向量
     semantic_embeddings/       正式流程统一读取的3份冻结动作语义向量
-  index.html, directory.txt    查看各组结果
+  index.html, directory.txt    历史基础快照；当前选择读current_results.json
 
 legacy_code/                    仅保留当前测试仍导入的兼容辅助代码
   diagnostics/audit_mt_quality.py       数据合法性与重复事件检查
@@ -124,8 +135,8 @@ SP-MT参考历史记录后的恢复：runs/gen-rasr-sp-mt-fullpool-20261204/prof
   python -m pytest tests -q
 
 发布范围
-  18组主记录：9组Gen+GCAD + 9组Gen+GCAD+RaSR，另有FR-MT正式备用参数组。
-  18组以两个17组基础ZIP加FR-MT补充ZIP共同恢复；备用组另有小补充包。
+  当前27组：9组Gen+GCAD、9组Gen+GCAD+RaSR、9组Gen+RaSR。
+  基础快照用原三个ZIP恢复；FR-MT所选p85、US-DT完整组及Gen+RaSR使用已发布增量。
   当前发布分支：codex/smartgen-gcad-rasr。大包和文本均已发布。
   Gen+RaSR所选正式组单独增量上传；具体场景与附件见formal_experiments/Gen_RaSR/release.json。
   不推送本地混合历史、未采用实验或项目外归档。

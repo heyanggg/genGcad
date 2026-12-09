@@ -1,0 +1,91 @@
+{
+  "dataset": "fr",
+  "source": "single",
+  "target": "multiple",
+  "method": "Gen_GCAD",
+  "seed": 2024,
+  "detector": {
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "score": "mean",
+    "percentile": 85.0,
+    "seed": 2024,
+    "input_feature": "device",
+    "threshold": 3.505328932078554e-05,
+    "scoring_batch_size": 1,
+    "split": "all",
+    "calibration_views": false,
+    "calibration_source": "training"
+  },
+  "compression_threshold": 0.915,
+  "model": "gpt-5.6-sol",
+  "calls": 9,
+  "templates": [],
+  "assets": {
+    "source_raw": {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/data/artifacts/source_snapshot/trn.pkl",
+      "sha256": "e9cc00ae510b531dfd087801ae1ab5138235469f5aad421fad422f0a9ea83b5f"
+    },
+    "source_tss": {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/data/artifacts/source_snapshot/split_trn.pkl",
+      "sha256": "c96a010506017224c575d79dd43b0ec5d09ceb4a7cd8fd377f817a9d558a38fd"
+    },
+    "normal": {
+      "path": "formal_experiments/datasets/test/fr/multiple/normal.pkl",
+      "sha256": "50360b3d5c90d35fa8b1760f09bac8cbbfc77e669d4a6a3f8cf476f8bf2a4c7a"
+    },
+    "attack": {
+      "path": "formal_experiments/datasets/test/fr/multiple/attack.pkl",
+      "sha256": "d2282e1fdf38c06cd7aa6f57dcd3bd91971ef88b95ccbbef5a9d7ac4f03dcb3e"
+    },
+    "detector": {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/models/artifacts/anomaly_detection/detector.pth",
+      "sha256": "719fe5a28310f030dd0beef8a1652935d3f13d9cf804a692fddc34f8ed8d0e95"
+    },
+    "ssc": {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/models/artifacts/ssc/model.pth",
+      "sha256": "52f5567b0e6253d3cfd74c774286b533b46892232b77c97e108600cc86e1b909"
+    },
+    "tof_model": {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/models/artifacts/tof/model.pth",
+      "sha256": "741981364ca4e7103c48629abb1ed05703100400494b22a15d91e5e7768c6488"
+    },
+    "tof_generated": {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/data/artifacts/tof/fr_multiple_generation_SPPC_th=0.915_gpt-5.6-sol__seed2024_gcad_h2_original_seq_filter_true.pkl",
+      "sha256": "2013118783fadb4315c25ae56bc0c7b90636d079a7a1a8b22a083f23d8269291"
+    },
+    "cached_scores": {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/variants/p85/data/scores.npz",
+      "sha256": "e271803b7b56aff183a0fe44288dc67819b3c021f366b7e581c2ccce3e9de589"
+    }
+  },
+  "metrics": {
+    "id": "FR-MT-Gen_GCAD-p85",
+    "scenario": "FR-MT",
+    "paper_scenario": "FR-NT",
+    "method": "Gen+GCAD",
+    "status": "正式实验组",
+    "variant": "p85",
+    "metrics": {
+      "TP": 90,
+      "TN": 86,
+      "FP": 4,
+      "FN": 0,
+      "precision": 0.9574468085106383,
+      "recall": 1.0,
+      "FPR": 0.044444444444444446,
+      "FNR": 0.0,
+      "accuracy": 0.9777777777777777,
+      "f1_score": 0.9782608695652174,
+      "auroc": 0.9968518518518518,
+      "auprc": 0.9937728937728938
+    },
+    "source_result": "formal_experiments/Gen_GCAD/FR-MT/variants/p85/result.json"
+  },
+  "variant": "p85",
+  "new_generation_calls": 0,
+  "new_training_runs": 0,
+  "source_config": "formal_experiments/Gen_GCAD/FR-MT/variants/p85/config.json"
+}

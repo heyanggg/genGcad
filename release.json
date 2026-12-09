@@ -81,13 +81,16 @@
   "repository_file_updates": [
     {
       "path": "AGENTS.md",
-      "sha256": "47329cb537c022e0459e3e5a215c5c65f50edf6ac0be4ff17f79c3086a2d92b8",
-      "previous_sha256": []
+      "sha256": "f99acfbc0aada52ad24d09f5f4abe24c47c29f66356f1c0ed36001466a83bcbc",
+      "previous_sha256": [
+        "47329cb537c022e0459e3e5a215c5c65f50edf6ac0be4ff17f79c3086a2d92b8"
+      ]
     },
     {
       "path": "README.md",
-      "sha256": "39f5fabf8ade4389dd2d958c53b9cf8bbe030976133a471d6e78f75f01f89436",
+      "sha256": "78b3c076b7dcace75c37a0f4395696c2590abe16c96e112b763fd2e3978e588a",
       "previous_sha256": [
+        "39f5fabf8ade4389dd2d958c53b9cf8bbe030976133a471d6e78f75f01f89436",
         "9b9fd2a90959189b88c51196760819d2837380036529f00ca848d039bb8446b6",
         "bbb01768993ac32f780b2017a0fdd993143290b58f01521fc0c85c5cc96e220b",
         "d2842e67deeb624029c74b72fc261e8fec9f06cff9000b96e01b2c14d72ce6af",
@@ -109,21 +112,53 @@
       ]
     },
     {
-      "path": "docs/LOCAL_CLEANUP.md",
-      "sha256": "829a39264769dd56f79759777219114bef5a2473237b40c30dc9b90b691ad310",
+      "path": "docs/COMMANDS.md",
+      "sha256": "d6cf8950796c877e6863c9dfb14b8047659eaa728428e0a253dd271259ee7b5e",
       "previous_sha256": [
+        "07d0eebba23b559e96d934e2c7b0ee55adb58bb649adc2d3cfaad65495e4ea49",
+        "b04ea5a325935ec6091d2f2298c0e614c0deb20918459ded90621855ab2ba6b8"
+      ]
+    },
+    {
+      "path": "docs/LOCAL_CLEANUP.md",
+      "sha256": "af53732d345d453dbc8a122f7a6ed4d1cbdc9d17505de889b140ad0103e8ab7d",
+      "previous_sha256": [
+        "829a39264769dd56f79759777219114bef5a2473237b40c30dc9b90b691ad310",
         "90ac0148ed6dd9830fd1aaef4d085f999aec515a055118320c30909d4214a028"
       ]
     },
     {
+      "path": "docs/MIGRATION.md",
+      "sha256": "753735e2238b9a65ba6be863cd5cdc9d36439f4ccdab2d8d3ca15600007b2362",
+      "previous_sha256": [
+        "36cd9002791adad6014fdbbdb58306866a14b95c68c34bf9bfc9f3ec07cb10b7",
+        "a01cb898dd19c6fb42b463223ff8139cbb721555fe79bfc1f44c1c85f6340de7"
+      ]
+    },
+    {
+      "path": "docs/PAPER_WRITING_GUIDE.md",
+      "sha256": "cd0e026d1bdd8790ea02ac790c9c5bbdb5026e0c7a868a56c0eeda3b851d2a76",
+      "previous_sha256": [
+        "3710462951bf770560c402c8887c34a879925d191506b10d3ec1279c7a047616"
+      ]
+    },
+    {
+      "path": "docs/PUBLICATION.md",
+      "sha256": "b41109d9ad18a17c1f840ac847a478efa870b546df3b9887adda5c89b690a595",
+      "previous_sha256": [
+        "5e6de65f8920b3ff76e400232cfda4dbe82bf7f117c06458710188455b50b1f3"
+      ]
+    },
+    {
       "path": "formal_experiments/_internal/release-manifest.json",
-      "sha256": "3e351fba1ff09deb74b3ffabbb7a7f4593d74fa9f2085b011f889d7d76373f28",
+      "sha256": "4bfac4ecd8889fc40a4138c5267355e31eb8d47d619b708cb475fcf4af1a3cb9",
       "previous_sha256": [
         "0aa86de3dc470f0eff66fc5a0359461eed5866cabb418d2b004bffc5d0726cc7",
         "0ea0e1d0fe67f08f4e53209f908007b824a84b52bb1e20393e6e1fa582961e34",
         "0f9d5b1783ada5bb8b47335163926237c3cea3cf6d565833a4e5fc0f0309d47e",
         "235cc9076dbe7929a3c0905151e392c94aca28c7bec9968e250cd30c2b136b98",
         "30c9b68fa7e4a9073191f65f817494a9182f143d7b73639b18129e9215c61c3c",
+        "3e351fba1ff09deb74b3ffabbb7a7f4593d74fa9f2085b011f889d7d76373f28",
         "3e633e757ddd67bd698c87334413588269e6094fc2cbd74b4d62b8e85150cef1",
         "41849c86fcacdb972bd3894d3bc1184186170b97e3da30baf8a172306a45d024",
         "4460f13c152f5496f2184c7e69e4076edb11fea00eedd377e5d0a20492f843cd",
@@ -134,6 +169,7 @@
         "72018456dda1e6c48cef7317264b8b45637ebb33f5aa934039a1524996d2368d",
         "8fd0cfa9fae745d370b7b3730bea5f85cab23eb614cb54b3f31e18b52e7c0c23",
         "a54c4bd2d4a14cab965ef1e2c9dc600dd7dc35b447dc7ba1b53d19c94b01a00d",
+        "b2a3e8a617c2202f4c5867d4a24aa2ae1f9dc2cadf35c4600b5d675ae736f244",
         "cc181740e7665d0a89f1033f0e4940c1e3832d7bb38f586b5e6f7e14dc1a7f5f",
         "d1a719fa174bf89a3f6be40cc9c55ba2d4f24f9be1806846007cda30e4a0bc8c",
         "d611a104b366bbc59179c1c47fd7b173073b77509e06ff91956be097022af258",
@@ -147,11 +183,12 @@
     },
     {
       "path": "project_directory.txt",
-      "sha256": "6192db65ef74f6928f398adb0abd2775e44f5fa8fcc825e7cf2cc2f5ed253c4f",
+      "sha256": "1874604f65f7e8530c7abf3a766c47b7d765c5e96ad9e6b219920d25a3cdacd8",
       "previous_sha256": [
         "25e2cd3326cb5a1aaf05762d9d933677aa3e28637b1e971607249879dc47e0b2",
         "34d7d0d3ae27cf96ec2f29681e26a90f5cac63b258786c4572a96c72bec4a0fc",
         "591af9c90eee10367cbbfb1c390fe708ab80aa37028ceee665822699ea45deff",
+        "6192db65ef74f6928f398adb0abd2775e44f5fa8fcc825e7cf2cc2f5ed253c4f",
         "771959c3487d531da78a2266d59a563948f69088e00fd39023c7894b61c28893",
         "7978a3f433eda09ecc699c4b2b0750901f08763ac0cae2417f4c5da7a00204f9",
         "8ce9d0c2b7b11b4754c5ac63b368ebf0dc7beb2e342eafdeb178b82b281f07d2",
@@ -264,5 +301,16 @@
     ],
     "independent_run_recipes": true
   },
-  "additional_formal_records": "formal_experiments/selected_updates.json"
+  "additional_formal_records": "formal_experiments/selected_updates.json",
+  "current_results": "formal_experiments/current_results.json",
+  "current_formal_group_count": 27,
+  "current_selection_guide": "docs/CURRENT_RESULTS.md",
+  "project_conventions": "docs/PROJECT_CONVENTIONS.md",
+  "current_selection_revision": {
+    "date": "2026-12-09",
+    "FR_MT_Gen_GCAD": "p85 / 97.8260869565%",
+    "US_DT_complete": "99.656652%",
+    "archived_data_and_models_unchanged": true,
+    "algorithms_unchanged": true
+  }
 }

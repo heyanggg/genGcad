@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "human_selected": true,
+  "kind": "selection_and_reading_view_only",
+  "algorithms_changed": false,
+  "training_configuration_changed": false,
+  "new_training_runs": 0,
+  "new_generation_calls": 0,
+  "source_files": [
+    {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/variants/p85/result.json",
+      "sha256": "7f420fc2ae754c97ef10baaabe1d862cf03644ac068b7f10726f92682a05a93e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/variants/p85/config.json",
+      "sha256": "86b3165aef72971cb4477d8ea5e148ec7bda8fdff59ec8c66138ea65c3134332"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/variants/p85/report.txt",
+      "sha256": "43ecd90ea92f07614d73822c8a0c64a581910b68a299a63ca487e5637a6690f5"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD/FR-MT/variants/p85/files.json",
+      "sha256": "7757bb0bf8f8d0efd328a543a484a5d24a0219292c0ea92b944715d889c727ec"
+    }
+  ]
+}

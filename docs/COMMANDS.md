@@ -3,6 +3,8 @@
 所有命令在项目根目录执行。旧电脑先 `conda activate smartguard_env`；新电脑按迁移指南创建并激活 `smartgen-rasr`。
 统一入口 `python smartgen.py`，不带子命令只显示帮助。
 
+当前27组正式选择以 [CURRENT_RESULTS.md](CURRENT_RESULTS.md) 和 `formal_experiments/current_results.json` 为准。仓库命令维持ST/DT/MT，论文写ST/TT/NT。下列统一入口的基础配置保留历史阈值；FR-MT Gen+GCAD所选97.826087%用 `python tools/fr_mt_parameter_variant.py verify --variant p85` 核验，US-DT完整模型和Gen+RaSR用当前索引的专用入口，不用历史默认结果替代。
+
 ## 查看与核验，不启动实验
 
 ```bash
@@ -14,8 +16,8 @@ python smartgen.py evaluate --scenario US-MT --limit 32 --output runs/us-mt-rest
 ```
 
 `status` 列 F1、固定预算与文件状态；`doctor` 检查环境但不安装；`verify` 校验哈希；`evaluate` 读已有模型推理。
-可用场景：`SP-ST SP-DT SP-MT US-ST US-DT US-MT FR-ST FR-DT`。
-以上默认选择8组Gen+GCAD+RaSR。加 `--method Gen_GCAD` 选择另外9组，场景还包括 `FR-MT`。`status` 和 `verify --full` 默认检查全部17组。
+可用场景：`SP-ST SP-DT SP-MT US-ST US-DT US-MT FR-ST FR-DT FR-MT`。
+以上默认方法为Gen+GCAD+RaSR，加 `--method Gen_GCAD` 选择Gen+GCAD。`status`和基础`verify --full`检查基础18组及文件清单；它们不是当前27组结果汇总的替代入口。
 去掉 `--limit` 即完整评估，`--device cpu` 强制 CPU，`--output` 保存额外 JSON，不改正式报告。
 
 ## A. 复用已有生成数据，只训练检测器
@@ -73,6 +75,7 @@ python smartgen.py generate --run sp-st-new-b3 --allow-generation --max-calls 1
 | US-MT | 26 |
 | FR-ST | 16 |
 | FR-DT | 7 |
+| FR-MT | 9 |
 
 所有调用都有有效响应后，执行转换、原 TOF，再训练与评估：
 
@@ -108,7 +111,7 @@ runs/<名称>/
 ```
 
 新 `runs/` 不自动登记为正式组，也不自动上传。正式归档不会被覆盖。
-本地及本次待发布版均含17组：9组Gen+GCAD和8组Gen+GCAD+RaSR。不包含其他实验或未采用消融。
+当前分支有27个所选组合：三种方法各9组。基础ZIP、所选更新及Gen+RaSR增量分开保存；不包含未采用尝试。
 
 新增9组可直接加载已有模型，或只复用其已有数据继续训练，不重新调用生成端：
 
@@ -133,7 +136,7 @@ python smartgen.py postprocess --run fr-dt-replay --convert-only
 
 ## 数据与实现位置
 
-- `configs/portable.json`：八组相对路径、文件哈希、固定上限及参数。
+- `configs/portable.json`：九组完整模型基础相对路径、文件哈希、固定上限及参数；US-DT所选更新另读当前索引。
 - `configs/gen_gcad.json`：另外九组Gen+GCAD的相对路径、模型、数据与保存的阈值。
 - `formal_experiments/datasets/augmentation/<场景>/`：当前 I、B3_J、C/T/S 和父序列划分。
 - `SmartGen/rasr.py`：当前增强算法，本轮未改。

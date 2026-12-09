@@ -1,6 +1,6 @@
 # 换电脑恢复指南
 
-当前为18组版本。先 clone `codex/smartgen-gcad-rasr` 分支，将17组基础Release的两个ZIP和FR-MT Release的补充ZIP放在项目上一级目录，再执行：
+当前采用27组所选正式结果，先看 [当前结果说明](CURRENT_RESULTS.md) 和 `formal_experiments/current_results.json`。其中FR-MT Gen+GCAD只用97.826087%（p85），US-DT完整模型只用99.656652%。下列三个基础ZIP恢复的是历史基础快照及共用资产，之后还需恢复所选增量。先 clone `codex/smartgen-gcad-rasr` 分支，将17组基础Release的两个ZIP和FR-MT Release的补充ZIP放在项目上一级目录，再执行：
 
 ```bash
 python tools/restore_incremental.py --metadata release.json --directory ..
@@ -23,7 +23,7 @@ python smartgen.py verify --full
 
 只 clone 可以看代码和报告，不能直接运行模型；还需解压同版本 Release。
 核心ZIP含代码，补充ZIP含9组Gen+GCAD；将两者解压到同一空目录即可使用。不要混用旧8组版与新17组版。
-本轮只本地准备，尚未上传，下面的 GitHub 下载步骤在上传成功后才可用。
+代码和附件已经发布。基础ZIP含旧版代码，不要直接解压覆盖新clone；使用上述校验恢复器保留分支中的新版说明。
 
 ## 1. 准备环境
 
@@ -55,10 +55,9 @@ CPU 可推理自检；完整 SSC/训练推荐 GPU。不同设备可能有浮点�
 
 ## 2. 获取代码与同版本数据
 
-计划仓库 `heyanggg/genGcad`，分支 `codex/smartgen-gcad-rasr`，Release tag `smartgen-formal-17-portable-20261129`。
-目前未上传；旧分支不删除，main 不动。
+仓库 `heyanggg/genGcad`，分支 `codex/smartgen-gcad-rasr`，基础 Release tag `smartgen-formal-17-portable-20261129`，FR-MT增量tag `smartgen-formal-18-fr-mt-20261129`。main不作为项目入口。
 
-上传完成后，在新电脑 WSL/Linux 终端执行：
+在新电脑 WSL/Linux 终端执行：
 
 ```bash
 git clone --branch codex/smartgen-gcad-rasr --single-branch https://github.com/heyanggg/genGcad.git
@@ -66,11 +65,11 @@ cd genGcad
 ```
 
 从同一个Release下载 `smartgen-formal-17-core-20261129.zip` 和 `smartgen-formal-17-gen-gcad-20261129.zip`，例如都放到项目上一级目录。缺少任何一个都不能恢复完整17组。
-仓库根目录 `release.json` 保存两份附件的文件名、大小、SHA256和下载位置，由打包工具生成。
+仓库根目录 `release.json` 保存三个基础附件的文件名、大小、SHA256和下载位置；当前27组增量及复评方法见 [CURRENT_RESULTS.md](CURRENT_RESULTS.md)。
 在已安装的 Python 环境下，校验并恢复：
 
 ```bash
-python smartgen.py restore-set --metadata release.json --directory ..
+python tools/restore_incremental.py --metadata release.json --directory ..
 python smartgen.py verify --full
 python smartgen.py status
 ```
@@ -79,12 +78,12 @@ PowerShell 示例（按你的实际目录调整）：
 
 ```powershell
 Set-Location C:\Projects\genGcad
-python smartgen.py restore-set --metadata release.json --directory ..
+python tools/restore_incremental.py --metadata release.json --directory ..
 python smartgen.py verify --full
 python smartgen.py status
 ```
 
-`restore-set` 先检查两份附件的摘要和全部冲突，再统一恢复，不覆盖不同内容的代码或数据；单个ZIP仍可用原 `restore` 命令。
+`restore_incremental.py`先检查附件摘要和冲突，再恢复；只接受明确校验过的旧文档，不覆盖未知本地修改。
 另一种方法：两个ZIP依次解压到同一个全新空目录，再安装环境、执行 `verify --full`。ZIP不含 `.git`，离线运行不受影响。
 只加载自己的可信 `.pkl/.pth` 文件，它们不是安全的通用交换格式。
 
@@ -103,10 +102,10 @@ python smartgen.py evaluate --scenario SP-ST --limit 32 --output runs/sp-st-rest
 17组都是完成状态，不是需要从头重跑的队列。9组Gen+GCAD报告在 `formal_experiments/Gen_GCAD/<场景>/`；通过 `--method Gen_GCAD` 选择它们：
 
 ```bash
-python smartgen.py evaluate --method Gen_GCAD --scenario FR-MT --limit 32 --output runs/gen-gcad-fr-mt-check.json
+python tools/fr_mt_parameter_variant.py verify --variant p85
 ```
 
-新增9组的原报告和阈值完整保留。它们没有原始连续分数缓存，恢复检查加载存下来的模型推理并另存结果，不改写正式报告。
+以上FR-MT命令校验所选p85资产，加载已有模型重新推理并核对指标，不训练、不生成。`smartgen.py status/evaluate`的基础配置仍保存旧选择，不能用它的FR-MT默认值代替当前p85；US-DT完整模型和Gen+RaSR同样按当前索引使用专用复评入口。其余组加载保存模型推理并另存结果，不改写正式报告。
 
 ## 4. 从当前进度继续
 

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "branch": "codex/smartgen-gcad-rasr",
+  "release_tag": "smartgen-fr-mt-gcad-parameter-20261129",
+  "archives": [
+    {
+      "archive": "smartgen-fr-mt-gcad-p85-20261129.zip",
+      "bytes": 12785,
+      "sha256": "d3687d71a36620a7e79c463531c5d8b5597d1c78073c1bb10e8e93e3045e05ac",
+      "url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-fr-mt-gcad-parameter-20261129/smartgen-fr-mt-gcad-p85-20261129.zip"
+    }
+  ],
+  "requires_base_release": "release.json at repository root"
+}

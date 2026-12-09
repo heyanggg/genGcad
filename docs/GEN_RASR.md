@@ -2,6 +2,8 @@
 
 Gen+RaSR 保留 SmartGen 的 TSS、SSC、GSS、生成和 TOF，以及 RaSR C/T/S 插入替换增强，不向生成提示加入 GCAD 方向关系。本目录仅收录所选正式组；其他尝试留在本地。
 
+本系列9组与另外两种方法共同构成当前27组，统一阅读入口为 `formal_experiments/current_results.json` 和 [CURRENT_RESULTS.md](CURRENT_RESULTS.md)。下表、路径及命令保留仓库ST/DT/MT标识；论文使用ST/TT/NT，DT→TT、MT→NT，不重命名目录。
+
 | 场景 | F1 |
 | --- | --- |
 | SP-ST | 96.483826% |
