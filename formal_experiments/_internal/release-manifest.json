@@ -19193,8 +19193,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5990,
-      "sha256": "7cb6e7697db4583d6b8ff6aae7f80558e2e2171bdefcfe6d6598c211719c7b1c"
+      "bytes": 6246,
+      "sha256": "97e1481466b411dd83c14163100b0acdbfaba6ff79621e3d730c4c49230c0f85"
     },
     {
       "path": "SmartGen/archiving.py",
@@ -19368,8 +19368,8 @@
     },
     {
       "path": "project_directory.txt",
-      "bytes": 8316,
-      "sha256": "771959c3487d531da78a2266d59a563948f69088e00fd39023c7894b61c28893"
+      "bytes": 8719,
+      "sha256": "6192db65ef74f6928f398adb0abd2775e44f5fa8fcc825e7cf2cc2f5ed253c4f"
     },
     {
       "path": "rasr_research/__init__.py",

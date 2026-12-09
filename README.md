@@ -94,6 +94,11 @@ python smartgen.py evaluate --scenario SP-ST --limit 32 --output runs/restore-ch
 基础流程与命名参考 [SmartGen](https://github.com/horizonsinzqs/SmartGen)。
 
 
+<!-- US_DT_COMPLETE_UPDATE -->
+## US-DT 完整模型正式更新
+
+当前所选完整模型 F1 为 **99.656652%**，旧92.300557%记录保留。先读[正式更新索引](formal_experiments/selected_updates.json)与[恢复说明](docs/US_DT_UPDATE.txt)。
+
 <!-- GEN_RASR_FORMAL -->
 ## Gen+RaSR 正式消融实验
 

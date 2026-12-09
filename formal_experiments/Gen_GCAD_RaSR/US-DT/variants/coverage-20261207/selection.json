@@ -1,0 +1,8 @@
+{
+  "scenario": "US-DT",
+  "method": "Gen+GCAD+RaSR",
+  "human_selected": true,
+  "authority": "Human 2026-12-09: save and upload complete model 99.656652% and Gen+RaSR 97.019499%; retain old 92.300557%, then continue FR-DT",
+  "source_run": "runs/us-dt-full-coverage-20261207",
+  "old_formal_result_preserved": true
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "branch": "codex/smartgen-gcad-rasr",
+  "archives": [
+    {
+      "archive": "smartgen-us-dt-coverage-20261209.zip",
+      "bytes": 55641077,
+      "sha256": "26113b0898aba8c265681e553874f906bb780d0b611021152b3f0d789f22db1a",
+      "url": "https://github.com/heyanggg/genGcad/releases/download/smartgen-us-dt-coverage-20261209/smartgen-us-dt-coverage-20261209.zip"
+    }
+  ],
+  "release_tag": "smartgen-us-dt-coverage-20261209",
+  "requires_base_release": "release.json at repository root"
+}

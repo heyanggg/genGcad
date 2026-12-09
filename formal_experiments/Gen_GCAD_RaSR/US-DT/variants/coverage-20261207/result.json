@@ -1,0 +1,30 @@
+{
+  "scenario": "US-DT",
+  "method": "Gen+GCAD+RaSR",
+  "variant": "normal-coverage-split",
+  "count": 6966,
+  "threshold": 0.0025854412326589225,
+  "metrics": {
+    "TP": 3483,
+    "TN": 3459,
+    "FP": 24,
+    "FN": 0,
+    "precision": 0.9931565440547476,
+    "recall": 1.0,
+    "FPR": 0.0068906115417743325,
+    "FNR": 0.0,
+    "accuracy": 0.9965546942291128,
+    "f1_score": 0.9965665236051502,
+    "auroc": 0.9996715930186808,
+    "auprc": 0.9996722519031536
+  },
+  "checkpoint_sha256": "fc5450d071024b56a31fb54ff838969163d7eaaf497c95d1d4f218167881e4f3",
+  "own_existing_TOF_rows": 68,
+  "new_generation_calls": 0,
+  "training_runs": 1,
+  "target_confirmations": 1,
+  "status": "正式实验组",
+  "id": "US-DT-Gen_GCAD_RaSR-coverage-20261207",
+  "source_run": "runs/us-dt-full-coverage-20261207",
+  "original_formal_result_preserved": true
+}

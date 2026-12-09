@@ -1,0 +1,21 @@
+{
+  "threshold": 0.0025854412326589225,
+  "percentile": 93.0,
+  "calibration_count": 14,
+  "target_test_read": false,
+  "checkpoint_sha256": "fc5450d071024b56a31fb54ff838969163d7eaaf497c95d1d4f218167881e4f3",
+  "validation_sha256": "700cfba85d125e77ed3df6fab3a2f1be997a7c14036b4714bcc3a5607a1c98d3",
+  "parameters": {
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "score": "mean",
+    "percentile": 93.0,
+    "seed": 2024,
+    "input_feature": "hour",
+    "scoring_batch_size": 1,
+    "split": "coverage",
+    "calibration_views": false
+  }
+}

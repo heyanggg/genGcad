@@ -1,0 +1,22 @@
+{
+  "independent_forward_metrics_match": true,
+  "cached_predictions_equal": true,
+  "max_abs_score_difference": 0.0,
+  "generation_calls": 0,
+  "training_runs": 0,
+  "original_formal_files_unchanged": true,
+  "metrics": {
+    "TP": 3483,
+    "TN": 3459,
+    "FP": 24,
+    "FN": 0,
+    "precision": 0.9931565440547476,
+    "recall": 1.0,
+    "FPR": 0.0068906115417743325,
+    "FNR": 0.0,
+    "accuracy": 0.9965546942291128,
+    "f1_score": 0.9965665236051502,
+    "auroc": 0.9996715930186808,
+    "auprc": 0.9996722519031536
+  }
+}

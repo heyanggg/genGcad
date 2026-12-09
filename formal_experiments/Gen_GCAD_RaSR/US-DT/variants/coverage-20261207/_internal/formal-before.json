@@ -1,0 +1,1004 @@
+{
+  "files": [
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/categories.pkl",
+      "sha256": "6f39929eccc21de35ce414f916526daf62373866f652780368d96ebafd63bcd6"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/day-0-all-retained.pkl",
+      "sha256": "1bdb876f01bb0a6d5f2fb6a4846da485be5953e269169287239827d127c9ebaf"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/day-1-all-retained.pkl",
+      "sha256": "69fbac2c84a4ff5a149f7d00fc0a9b5ac565313462c19d94ce985fbfad9f400e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/day-2-all-retained.pkl",
+      "sha256": "c46bc0f2369afc9c5fe5a74efae0c2a071b663c5a153be9ccddbefe71928a9b6"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/day-3-all-retained.pkl",
+      "sha256": "ec01eaf9bf5631a1aa63079a9f56a08e9685f788db2bc73fc36703d83629671d"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/day-4-all-retained.pkl",
+      "sha256": "39fa7f226850ffe6b2befc605e07258a7c9d7515e5ab46a1d4420f9515752ab5"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/day-5-all-retained.pkl",
+      "sha256": "b861d805d6afd3f7245146df61c939ac7d666b9539cf8346768be1b27f279301"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/day-6-all-retained.pkl",
+      "sha256": "12da1a4186a443f27b360e180129fc406c1883635881c4248870729b5b6fbcdd"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/input.json",
+      "sha256": "def0ae63a8d4986f19ccc44a4084ed59d9a307e5f16886412e26c7fa1abc2f54"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/SSC/manifest.json",
+      "sha256": "80477c7c0a95e1d770765376e125db0d4378fd85e90861f45ec530d2e2634850"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/execution.json",
+      "sha256": "2d5c1251f3fe04e0d9b5cd3f66c59726b5cafda78aeb372696ef78a48420d377"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/gcad/gcad_hints.json",
+      "sha256": "32212d2698380c0f52b8266da2d1d20c9ff0276adfe2e54dd3c689aee5e9a6a1"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/input_audit.json",
+      "sha256": "dfa2091bd396996843633b731cbea3aacb8fc418045fc37301e5ef7f2ce25552"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/prompt.txt",
+      "sha256": "4a25918f9da681d439584319e8a923ec25991fffc2dd4e8d73a11a83a0a98102"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/request.json",
+      "sha256": "9667f4419b22da8406974595c083a42d3cb4fa15f8f78760f7cdf705a4707e6b"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/response.txt",
+      "sha256": "04827b46f25afb5046e2e0e54c6206a2ee3bd8088a230017563b4721e9e09593"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/stderr.txt",
+      "sha256": "0aadfee2ad8f8427080a3c5de90b7390fc505b3a450e778c692938b90ff4bfef"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/stdout.txt",
+      "sha256": "7007677a69d00d9dd48f5a0d12fe57ff01ec20997f8989479b5df5e763b4fed9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/worker-claim.json",
+      "sha256": "80b49e52f1305e57ee8135fda28847c38d8fa015c263bfdbf8d1bfe16c4e932a"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-00/worker-timing.json",
+      "sha256": "faac71347e03de47528f30c73e601744ca4d20e5c0f9f6f52ce1ffeeadc322bb"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/input_audit.json",
+      "sha256": "57926f3cdacf766d24286f9e62d4d0d2361a3552ad91180a5661ec7b4f404815"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/prompt.txt",
+      "sha256": "0f6069067445823826717cb5c0735a0ec0095b6c32632f8747c043aa3a6b1f3c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/request.json",
+      "sha256": "b4a97c9df6feaef40ff0285da90e049299befcbceb740351e36a8eda31c7e010"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/response.txt",
+      "sha256": "7cc1cc3cccc34442b18792750676f2d6fa0106018cbf8aba4b5969c8a694eb91"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/stderr.txt",
+      "sha256": "e6385ccacf40efd011ce134072473ba5d129f0cd7648de310dc469fe43fe8f7e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/stdout.txt",
+      "sha256": "97f03998214f05cd656dbc1ebfb79029b440481435ebbe04e15ab777616b3d7e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/worker-claim.json",
+      "sha256": "53d35492736ee61a45299d1692fed2857c0d035437e9942745fe4a7d3588f0f1"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-01/worker-timing.json",
+      "sha256": "ba9e82cfe8dabc3f39e76ad8ae700162198ef0d728d502748d020e923972368c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/input_audit.json",
+      "sha256": "81aadb3f7b1f6a0cbf6c62ccbc9149ce1d1220da0d01978938e39c4c37706bdc"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/prompt.txt",
+      "sha256": "1a639c71c01b90cb71fd43be7f1e89ee0ad36efa55513554eff725811c67df4d"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/request.json",
+      "sha256": "d587ff734e65f22da305fdd5aba2f64631b7c87139febba70d8230014eafcee7"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/response.txt",
+      "sha256": "defedae3b41829dabec5318f60a3402e3324e113e4b9a5ea24767ad49540c38c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/stderr.txt",
+      "sha256": "3dd06903709af5b8eb40741b67055564daaa4b7442b593bd6f1da2d67ed77417"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/stdout.txt",
+      "sha256": "af023264a6c0c5cb5a98f4ec935aaeae784547a45289bfec4536ee18a7de3c52"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/worker-claim.json",
+      "sha256": "558f97213cdef4fb37da66b03f0f4cc80b56652d71a70139c5edfb860935c5d9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-02/worker-timing.json",
+      "sha256": "413792a97fabe25477a08291f7875540b82b45496e1253faa6ea76610aca0a08"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/input_audit.json",
+      "sha256": "077afab9c998f7b62b80da88a1e428a2fbc4a3b5f9a9d1f3773c880845707403"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/prompt.txt",
+      "sha256": "a32fabd29fcc5d289a1c94610d26cb8a91e705ab955275394368e432cb65a722"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/request.json",
+      "sha256": "a8cf0f3fa6af66df671986571978fd2bb3f7b6fc9ce29fcf74d8d35a2ca1ca78"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/response.txt",
+      "sha256": "59722320dab7237e51dba750051764510dd4795d088666738020b0eb396e247b"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/stderr.txt",
+      "sha256": "c60df35e54f857cb2ccf1528bc80d0c34d036805680ff6e84b7d5d40e46b43ec"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/stdout.txt",
+      "sha256": "a708ca6a1d097d3466cd35192f1ec89e4befb49f71def5cb0102c4f747d1d9c9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/worker-claim.json",
+      "sha256": "54c18b56e03660193060ecac1cf273a2430191ec3e3d605c0cfd071aaa24e8cf"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-03/worker-timing.json",
+      "sha256": "8cd28c96a26722a1aeddd92101493f6e0a97797d5647c908127ef25b0b68d2a0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/input_audit.json",
+      "sha256": "e151bd3cb3424fa28c7f870aa362056341ad79bb766fea64b4dae53f4f2619c9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/prompt.txt",
+      "sha256": "55c1e5ed698f6e24d8516bad23d65aaf73b0a8c3b959d438c3fa9ab15f2b44e3"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/request.json",
+      "sha256": "5de2e09d4c981e142b9335d1e8a58d67e9cf8ad26ab929cd88a3a74a1b3d0019"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/response.txt",
+      "sha256": "28287925db9e938b0119b8fdc3fd1a6e6a76aed12f61b525969e6739f1c76570"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/stderr.txt",
+      "sha256": "caf6322307a3455a7ec5c3a09b7094a0a688da61170ffacf3167ed8cafbf2d76"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/stdout.txt",
+      "sha256": "f9aba6a9d8d88059a3fa9251312f61c4a91a657f36f58e94466074a5744600fc"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/worker-claim.json",
+      "sha256": "5eba8b7e8304ed6f88d73200375a3e3eb187f484e470d1eb2ead1a3f6e8574ba"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-04/worker-timing.json",
+      "sha256": "f0b748ca5ddf55701e2ad71fa9fe9988bce37d6ff327a27bb7a93f694377c528"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/input_audit.json",
+      "sha256": "abce146f298416b943c275350157dd1bbc5bc1a84f9e4b782cab59bbee33e032"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/prompt.txt",
+      "sha256": "39215e1b67ab9ebe64b96646164afec7f97e49857fcfd247299eee3105c00ca7"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/request.json",
+      "sha256": "d5a5a2177b7c0462000cd7ff577ebee8693747564b3a83f6bc5eb7547b6590ab"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/response.txt",
+      "sha256": "ebf7623de7b9a00d3ee357cbaffc67dcaa1d5349ed434cc9e8e3ccfad88a6f4e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/stderr.txt",
+      "sha256": "ffabfc9433e2549ce0b6fb3718d72580156026c9d121a68fb3ae9552a573e644"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/stdout.txt",
+      "sha256": "f2e650d081797c8346fbb564c9dc84fc7b2ac3540a6f47ea54249e12e135c523"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/worker-claim.json",
+      "sha256": "04481efd36d5cb913f878faed3dc8e4d3a90c74c2c464d0abb9beebbbd51d41e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-05/worker-timing.json",
+      "sha256": "0385db64c71df4ec2907d297fbbe22b9ea866e4a33f29768963b8715ac28711b"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/input_audit.json",
+      "sha256": "ca455654291c3f13b89fd998eee043721b1425844e802d03cce3565ad6235c68"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/prompt.txt",
+      "sha256": "0422ad63b3e74517f1dcc2d3cc0cd592b00549b9ab912652434ee9408c5a5f45"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/request.json",
+      "sha256": "2354a6c2ab7a2c5cb4056b59c366b18340f6af0c64c6f639a49c2ae1b173dee9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/response.txt",
+      "sha256": "5b3d60e5d95baa0a942c3ce04485ed6a488339a82d4e3e8e7ede1d77e388637c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/stderr.txt",
+      "sha256": "8aa8c28accb40f100153a3ff78bbce58b75fbbb11eaf569fd13592abfe4c98ed"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/stdout.txt",
+      "sha256": "78035dc427626c5909cb2034902f71b1a9b990a2078ee3afe1f92c3f7ddad64d"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/worker-claim.json",
+      "sha256": "d84ae1967513fa0a8b6e6772818eb48d7393ef682057a026dc351f9fbddc10e0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-06/worker-timing.json",
+      "sha256": "c07c80863d1ec2c70c21187316e462f59850fe8198f74304957dd6a6380de914"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/input_audit.json",
+      "sha256": "089ac7e4888cedf16efa710c3686d8e02944ca764973a1d245167ee4454b96ff"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/prompt.txt",
+      "sha256": "a1503f309cd9b4a22b63ee3410c6237d24e94903e8102a6368cd3d27c6ecc61e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/request.json",
+      "sha256": "84ad79d395e7d4d463e3233d50eea73cd3eece28c63bc51345d664450fc727e4"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/response.txt",
+      "sha256": "30cd9dc34bbb9b783b98114621771d06b49305245bb2c53a0e0f980f7fc78678"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/stderr.txt",
+      "sha256": "d2888b64ec993d4218669e7dd6f24400a0c74cdd20204959c5fb7dcd4c8cce4f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/stdout.txt",
+      "sha256": "8c37150e531907f8ee6f345caa54d7b9074e282aa8ea9459338c5865079d50d5"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/worker-claim.json",
+      "sha256": "100f6644976be0f6fd46bf807b70ef1ba1146ec69c2ce4625108cd932f962b2d"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-07/worker-timing.json",
+      "sha256": "1b43761cd9a06877201134db56100233479e826b7edab35d18427a8f4593a117"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/input_audit.json",
+      "sha256": "8dcce4b95bfc18015b0f9f46b510f3892f13490ffb69d2d0ab52465bc7687e0c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/prompt.txt",
+      "sha256": "c531908beaa95c82bc9e075913edac58d2abfbef506eb9af2424f8e1db86032f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/request.json",
+      "sha256": "af423ea5cd7a09085f9741aca9ff89fc31d8fa72c7afb104743afedfa01e0e94"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/response.txt",
+      "sha256": "3034e7c4ddf157ecdbc1600b57610ccc00dd404b5b6030cc424ed7d00b3c975f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/stderr.txt",
+      "sha256": "c187a1c5a4062e48539bb4a30779546e03cbecd8b5cc2662f9e820a919fdbf96"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/stdout.txt",
+      "sha256": "3e8ddf169a040c9ceb01651d2afdf1a089ecb53f9c65b8fb752129a1d8e7e61f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/worker-claim.json",
+      "sha256": "32032ce99ef617fe67b2aed93d73e9091e7098f3372c1cf5e4da4a1c0d41428c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-08/worker-timing.json",
+      "sha256": "3c15d5d5a4c4e23ede6ccda14d930b1fb4638d13b4c88216142819c85d13f941"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/input_audit.json",
+      "sha256": "4d26f4d025e248f3076598ac61f6835e29e1ea0b610e9d072663f56d1ac97219"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/prompt.txt",
+      "sha256": "011e9ba5554e165f53d7e281d7ef5c703526d646bbdc3e87756901f66c356077"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/request.json",
+      "sha256": "6eac8727a67f6529bbf93b14ac983cc54688fd0766e6bb9a69e88e568aca9f51"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/response.txt",
+      "sha256": "7542da8db43e2c47298c2eb4737374a4b9659e6e9a34a0a7e8c646426ff410b3"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/stderr.txt",
+      "sha256": "59767bf21d1bdf70a5b32a5041cd3a9a8fb7aa424b344a374085ad1ee0e81ee5"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/stdout.txt",
+      "sha256": "6845718c2ed30494498b3956e446e4b436a98cf8b0e456c05296edebbfa64517"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/worker-claim.json",
+      "sha256": "98adeda02ffefad0ae72b4a02b7610708076b56e01c676daf1bcd1e9859f2808"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-09/worker-timing.json",
+      "sha256": "4c61c35ff863288bb1af5b10d4469bfdfe85033505d17ce16db1d2b01efb956e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/input_audit.json",
+      "sha256": "76eb05d15ba7132fadf22abc9882751b2355b2e491e296366f256b4a8f75497e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/prompt.txt",
+      "sha256": "573d92fe13ffc23b27b247bb81662376079f8ac0eff43c22eb92b97d0656e4d8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/request.json",
+      "sha256": "6f86bad2cdc362fc4e4467b2f114a874d4835e3da27fa0bc5b876d7697f364c5"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/response.txt",
+      "sha256": "74b9e0505b145fa6c1e14d27955362114021b53465bf87404adc4fd96ea62cf6"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/stderr.txt",
+      "sha256": "af31b13a86049063c66177a8b8c7243a273ef45bea2b032ed4914f4aa6956530"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/stdout.txt",
+      "sha256": "85009165aedf20f6c94eef0057a2b0d0912640e81397ba768195426eb9e2fc3c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/worker-claim.json",
+      "sha256": "c097bdd81b7aa97702dd2ab268e0ed269441f520cfd9d6b04a7cfacd7799b586"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-10/worker-timing.json",
+      "sha256": "2e565dc7763df9d9f2eb8278b55cf17ad0bf09b31a94e90a78016c8878441802"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/input_audit.json",
+      "sha256": "ee8323322f07be939116a8c5ad696f5f98c971709c97486a8c3421ce30aaba3c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/prompt.txt",
+      "sha256": "08358699b1e370dc8e3b8ddf44f124295d7df24d3da09beea3637c097340022c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/request.json",
+      "sha256": "6d3d8202266334707a5c5d49cacbd9c9a3f9819d98ccc18362f5ff4b3c79a0d4"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/response.txt",
+      "sha256": "0804314fd0c0c2eda589a3ef4221dc51734ba5af08a31ca65c5c2418fe520e04"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/stderr.txt",
+      "sha256": "cf197e284e836a4c5be5563fb626303f6b5d24f514b9de4504696665e803e134"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/stdout.txt",
+      "sha256": "67ea6b94b9759849dcad085ccf6c391253a94a3fd75ac89cb10a764434fce55e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/worker-claim.json",
+      "sha256": "704d8af11ab6fe31d1370a53afe22fa3ae231b9f7fc84576cf37c8760e8b131d"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-11/worker-timing.json",
+      "sha256": "31c4f0d03318a3a4ca3343edcada2b92650a573b4bab562dd799cc721afad432"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/input_audit.json",
+      "sha256": "f0088f7bf8c259ac224b9e6ed0e4850a4f7121f97e04b27aa638edf16a8b7980"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/prompt.txt",
+      "sha256": "2dad0cc0b75d0d2649cc6c379d7ca54bfd51cd9cf660fec20e1e438a57523ddb"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/request.json",
+      "sha256": "262fd1881aff2dcdede4a4df14af40c6030c7f2ba5726e94b56ce4163b47bd6d"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/response.txt",
+      "sha256": "7f1a639c360bc00e2f42fb5f7bbb74d4e17249095a5299c8c492b19ddaaf9e5e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/stderr.txt",
+      "sha256": "2c1ff7b766f0fe0bc710c93d5832ed3faa2e320ca2b96af8f6562a5fe19dc554"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/stdout.txt",
+      "sha256": "e29aac0022b7e9aed30af56cd46adc4554f5e3bf0c8b5fb63634608abfbd9414"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/worker-claim.json",
+      "sha256": "9a005ef8b03bff329eed193cfc8698a6f2e23b1aef45f89d5ffde1607febe018"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-12/worker-timing.json",
+      "sha256": "dd83e2eeec9f34bc6085e1a098d8ff7e7a4b04b160f317dd4fe8811e008bb857"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/input_audit.json",
+      "sha256": "2a9d42eff111d88ecfad68b1b6b0fd669b8072ef90d08ea8b8fb84cf3ec403e9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/prompt.txt",
+      "sha256": "22741cdcea8e8dbd2481cb18fd6fdb5f2bc014004a73110d7e7519f4feebb07b"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/request.json",
+      "sha256": "9d75f2fe65a622027f4a36a27e44a2cd431bfeedd6e1047807c3937a155b4653"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/response.txt",
+      "sha256": "4a82b32511d342046b35e717f8ff9fdff2c923bb527676594485561df06d1d80"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/stderr.txt",
+      "sha256": "334e2d49ee025f0cd51d240efd2f3839f636a2240611d46fee15586a5546ed53"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/stdout.txt",
+      "sha256": "80d28c90abf789c774abdf448f923630ecc3f6963822f4d39198416b50685432"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/worker-claim.json",
+      "sha256": "9a9d33e56820acb475f235fc652fcfb72940da768657c34a57ad3241731197c3"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-13/worker-timing.json",
+      "sha256": "a54cd42cb146f86487db7d7cb2a35927f1604a7598f80bcd02ba9f7806646d27"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/input_audit.json",
+      "sha256": "c5615c31b5135c0cdd09cd130d7e41cb4e68b306fa6cb0626952eb49c30e2ff2"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/prompt.txt",
+      "sha256": "848fb7c797de46faf82e66ba46c6f353f522422092d52896733206528c669046"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/request.json",
+      "sha256": "9e41716b60f34e1120cae24baf13166b6ba3ba577d8c522068708615e8c4fae0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/response.txt",
+      "sha256": "4b2f0e62783a4108f2cb0896bcca7721e507df89a36b99663b1dc681621febd1"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/stderr.txt",
+      "sha256": "c94aeda383b33e6e398f3bd72410da164d16513911dee73de31c13c93f8c59f0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/stdout.txt",
+      "sha256": "6545e823bd1e28b9a946ac1f4e038e814e7831d759c01daae0f84c7b49c5908f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/worker-claim.json",
+      "sha256": "4cf96642a6a369cca75681bc69ca307f50e5564297a3149d1d10c80030eed1de"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-14/worker-timing.json",
+      "sha256": "114d388f61b425a0ce765aad5b5fed54a4a43ae958a9e8946a6f347891105bd2"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/input_audit.json",
+      "sha256": "190b4560cca992df820bf2a6e658dd6113e3f801834d843f7917c392a92437dd"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/prompt.txt",
+      "sha256": "59e4159b14cd6ad838c7ea1401578f0843ea4ffa116ea4285c56404027096473"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/request.json",
+      "sha256": "63081879e031fb32dd4eb7f7bd9b15396dabc17124316490ab01ff0f39309a3f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/response.txt",
+      "sha256": "35c0f99b2fe4809d1be7579fb1f6b1c667c36420a0139a4b00196937d250c136"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/stderr.txt",
+      "sha256": "616b83f99b3344fd8602b99c6098b00ce1d14d37045b989de072ec981111efe3"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/stdout.txt",
+      "sha256": "752a21cd8c176d27f64d788f08e893d6a88ab81fa1474c91b8fe5be201b118bb"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/worker-claim.json",
+      "sha256": "ed6592f37d15a0b334c1307f28cd57d68dd8c73b28100db3f25b87d07a444057"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-15/worker-timing.json",
+      "sha256": "19fb60e748e77cd2c3496637484ef86067a34dc5bd46af39d34e39b1fa913fbc"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/input_audit.json",
+      "sha256": "5672b156e9efeffb652b0ed54046869683396de37a8217b575c73cd1345423fc"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/prompt.txt",
+      "sha256": "5702cb50daca9cf0bcddd8403a55ec0b30b0ccec5efb5b86cca85b54b6b3d108"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/request.json",
+      "sha256": "404559ff7f727fd121178c9080c962e9a4d83f15986b46975f2f04733a6b7940"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/response.txt",
+      "sha256": "2fa9dace1c0c3f99d173a72f125717ba1d0b22df6a7dd1271134c82c3ba2ae51"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/stderr.txt",
+      "sha256": "5b478e66936cbc947adb96e8a251264c659a49fc3c2acc0cf33fe3c658627046"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/stdout.txt",
+      "sha256": "8304fec89e95892b6008df08e4070b84d21b8f01780f71b28091c687e6c8fe2f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/worker-claim.json",
+      "sha256": "70719cf989d29681df52d3d58e94e6154a8fb78430f22b6d3f655a45ed3d23f9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-16/worker-timing.json",
+      "sha256": "d668c97c881078354cfa4212e803d73b7b25ff0f7691ecd34a6d5918be14d5d7"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/exit.json",
+      "sha256": "d01d600fa5317c18355842a304485cf926543c5784ffe689190b920c5e3145e8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/input_audit.json",
+      "sha256": "d1f173a82ce8adf7a026dffb2e3a2f7584d6d9622e67f83857bd30ae0bbe90c3"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/prompt.txt",
+      "sha256": "8097d9731bc4ec9b399a44cc48ed08e447f283845a7122ca6d7060275b94d136"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/request.json",
+      "sha256": "19185c60f89df3e16d980aad8f675628ddc287d5ee47e075c69417514dafb726"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/response.txt",
+      "sha256": "25c9356f3a559e337a7f54fd50609636d150249721b9b39a53081c221e592f84"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/stderr.txt",
+      "sha256": "a0e6414b76d6cc4b805c5d77c4d532202ce84e3d6c2812622a191ef2c017cd7c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/stdout.txt",
+      "sha256": "dcaac79ea15b198d2c76831fe222fde6a63987772bf08aad2926a8d12dc6126c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/worker-claim.json",
+      "sha256": "6536109472be74b27e5f064817219a0c163bc076608a90efdea611bbb4a55dab"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/codex/call-17/worker-timing.json",
+      "sha256": "c3d6c0f9d6efaadc2dca9c7bd84b06d8fee90d82b06cfddc73c38bdc49294e96"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/evaluation.log",
+      "sha256": "2eb29314bcbf8cc1bb657ee86940e5fcbf2bc6ace51c8bf620494ff81d44a5f5"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/result.json",
+      "sha256": "04dde6602529ef122f55ccae3df90cfb8872e5f6ebee0e91da8e33a5d273d197"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/continuous_scores.npz",
+      "sha256": "8f71237b80f8903cf27a0a7c4a53c5947edd7b43b52d2dad3483c6634983f93a"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/metrics.json",
+      "sha256": "3b38b0c1e801ea43ddc7271aa13e5eb6b0a19bac2d7ee38ddaaab1cfee25745e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/validation_scores.npz",
+      "sha256": "896c42ed09cf5b227219954b704d57dba55dbf95f3d814c7b6009a54995e15d7"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation/status.json",
+      "sha256": "02ee13dfeb26b5d8e1653fddeba21801935330d326e5eec326d94eb550d705c3"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation-root/active-scope-us.json",
+      "sha256": "432b2667837f869059930a37775735cae88a7362640e8f70e720336138044fc7"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/generation-root/protocol.json",
+      "sha256": "0f17f569bd24cde68082a482f49e595d42650fde21c8ab2369c9ec71adc8d5ef"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/gss/action_transitions.json",
+      "sha256": "2ab988d7e402b3970e42d43067dbb98b2ba5a84cb6b23acd75465ac8f66fc719"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/registered_entry.json",
+      "sha256": "750c7b694d044a170a11bd99c71dc9b3feaf1715aad77bd904893639682369e2"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/_internal/result.json",
+      "sha256": "04dde6602529ef122f55ccae3df90cfb8872e5f6ebee0e91da8e33a5d273d197"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/config.json",
+      "sha256": "af66ad201d884a7389763b69b5ac9cb514ff8c2074e9dc555de2bfbfb9a4b835"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/split_test.pkl",
+      "sha256": "afc8138967467e3a24ce68c64a496409017537b680698aa19f2c85befa65f03a"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_0_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "3d11c774e1c1a434742fa6ab8cea3dba905dffedac036ee941500f97bfbdb379"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_0_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "8f6051205972a9025d976bc0aafa8de775af38f522348e15dec414d987a25514"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_0_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "5adcebbafcbb12d63207a7b44efbec168867be36eaddc0168905d1bb9163752c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_0_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "4a7fe96545a942d90b85f84d6209935bd9080fd7a7146808e81cb9210b0f17e6"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_1_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "1097064a5e55b20c0ee116f0b5512c35d46499ddadedc59ef7ec66ffb97b8d3b"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_1_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "c526090b9c5bc92cea0e97b3f6c87f190511b658478118b2feddeaa289ce1bd2"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_1_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "66a012c350d6c8e2a50798dd27109f54eda3543ef2231ef97ecca68f49b33ef3"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_1_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "f32adda34257d08a465bb29a1ff566e2837f631e177b1c5110ed009d3b395efd"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "a345ef51955f6096fcc879e9fc234bf286326d27469904c23cd578d97cf5a030"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "687f788ec76f184eec4346d16ed77ec1558bc8de5a312f5f6d869cf01d0154d8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "e65b220d36e0f40310a0453fe9e6e22ea86e7e2eb8434521ba6e79ce9d5493a3"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "b1b77689d12ffe1d68f4a0136105ac336037e25684b85da9d9310d29b6ebce5f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_2_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "899576d97203f25b608352de60be383be8f39575d8180b7b0081c6cf92f4c198"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_2_2_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "7d1f63b6bf294ff0716f4b0e4931dc1ed4f2b2b33811be49ad972f1b167313b1"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "737529a062cee5b38dd79792e853761c7ccee52099ba59c61561dfa53f7dc613"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "c7e936a85410338061f7e45ce417cb31b76580c02bad0ad54c6624ce202b8bcf"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "b10f192c853e6cc330d445ae34fc266b219263420a8f20db7efaeccc28e3882e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "5a01caaf90b33f81c2b97c8385af7701052b36b8a3994f0f41d159c6e1bb06c7"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_2_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "3b2f1e66a8abbf0bc4785126ef3c215cbfff7ae90a8bae5edb07e165e3ab571b"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_3_2_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "c617deb6fb7729d11002976a513438b879d2c23690bd53340252aca4eec44810"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "5368a39c50c1764f06436de724378ef176bd74580d65164092d8d6bb8039dddf"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "d6962a358fcdb5bd7cdbc1ca8c5fc5db3afd9241b1da728e7fab9a91ac5ad41c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "1ff579c213ae2ad858800cc2b9ff1332f63ab1fc593499d200c8ba6ae04ad5f2"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "5fa2b057663374d97357fa0c03de60a8472ce43d2db12d2339debc286835b0b9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_2_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "a3b9e2ec96c33af6629e67e5e7398aec78b4fb9b34479ce7cac4409f400e01f9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_4_2_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "3d1d1c259868d6a73750eb546c893b795c72b9a0b85003b285fbd329b802a284"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_5_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "7919e222ec7a9a84379dd6868e95e32933055b29ffbb680ee935f3d86d96e5b4"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_5_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "6c773553d342460b833e4bbdc1787e6f7e2bdb3c495cd236eb34e844a5624024"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_5_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "8dbabeeefd765aec9a582f85eac46734018fe63613ee30788f37a1c337ec70e0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_5_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "df02ddcc3d1132ee7363bbbfcbdafb3b794e81b7c7588d41761ec26a4f87636c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_0_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "1d3bea7414da6aa2a3e2d9680658d8ffb12db11d2e77dad8859182e206deabc0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_0_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "642ea30c91fd131ae5f5f60ef461308f62c100591202918226e658f7ad39813e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_1_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "c553f8a4105691d7e3441d6999da1da835cc685483fdbc36f605ac99de3a04a1"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_1_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "ac5eb80b1414dd8d4bc1065219b53a336beefe4e004350baf7a5c3a08d79b0a2"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_2_SPPC_th=0.919_formal-B3-s2024.pkl",
+      "sha256": "21e29e05187ce6c6ff99efd41d9a42c1afd3aadb354eabf2394d51fbd945cc71"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/IoT_data/us/night/us_night_generation_day_6_2_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "5af54016a76b8f58e2b76e491c1ce6fb33bb867dd1ecf1cc1d3621e2dff5e7ee"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/train.pkl",
+      "sha256": "f98c10ec59978e6bbd5f49a9e2e16c517051bea5a582a60f6c66c5bad8307a92"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/validation.pkl",
+      "sha256": "f5259ae5ee0f19af85bb103b2a6d34173df6cba1db531aa07e095110d035d93b"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/attack/us/labeled_us_night_attack_time.pkl",
+      "sha256": "daebbcbeed00ad6e540bd41d2ee9a8f8bd93308a4a9857f121ef727e21d04a69"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq.pkl",
+      "sha256": "ecd29cccd45291eba5f3300efdf611189d862935ab972287d4f7d60fcf362fdf"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter.pkl",
+      "sha256": "b5f1c799a9438ed82a88244df1507f29ce189a6203f5a70843cf61e522c27445"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_0.pkl",
+      "sha256": "c10fc41b81d111cfbbc1bdcf74004918df4e1938a330ba14cd5a4785cc107374"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_1.pkl",
+      "sha256": "82bc4dbd7d5377a43f1c8013ef8441188c206f92d2cc45420820653e1aa5b93f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_10.pkl",
+      "sha256": "ccd81b859c7a6353c92a6d3c3cf051b48827ac49584403170fa448cd35edf969"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_11.pkl",
+      "sha256": "0dd0a92857e0f5f8968cf434c34c4fc71a0456f68043b93e1852de3a7efe4b4f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_12.pkl",
+      "sha256": "51ee91deafa5e0c7da5e0d5d674c0728cfd2ceda55e2568084843710147aafdc"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_2.pkl",
+      "sha256": "a17a2fd95623d516e2e67b7cb86c372230d8c340a9be6da3376d882f833242f0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_3.pkl",
+      "sha256": "1a4eefaf9132e6cdfeafe4741cefbb17cbc4c5bdf0d7c78fcca043afcc5722a6"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_4.pkl",
+      "sha256": "a51dc17a11d3a05ead5675eb9b0406085d53be31779f5e3b8b547580edf3c43e"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_5.pkl",
+      "sha256": "e80135f0b7827d7234afcd25d805680c251a81d1857aabbe30f829bc06de4503"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_6.pkl",
+      "sha256": "b104ddc2ff8875079b6cde3b0a8b360f8c61422fa0660c1a77dd9e1af1e1b0ce"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_7.pkl",
+      "sha256": "9e44700ed3387daa8e8333f0807237e0264d7eef2dc25e91ea3bf8a8ba33d427"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_8.pkl",
+      "sha256": "6ed32ef987bb035e832d13ee3ffba77b9fec8d40897f37993bc19e88c17003a9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_out_9.pkl",
+      "sha256": "4fb469ec8310eb4bf824eab761f77f8d112e7c4d85684e0736db945a0cd8c04b"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_trn.pkl",
+      "sha256": "2bc8455d62d29085cbaf2db35d16674f3fd59f90c4a33023d9d55639b387d7d8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_true.pkl",
+      "sha256": "7500660089535c7f1cc250db9146973b349c88276cd8132278832b9199ad7fcf"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_vld.pkl",
+      "sha256": "0cdb4043ccf2c3916f267ef57b4fb225d4d3b92a45bb031989aaed7e3aab2d78"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/files.json",
+      "sha256": "6886ba703ff30d3d53b9b34a93eeee6dbeed3e130554f65a07c1a2a44b2580ec"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/models/generation/runtime/anomaly_runs/us_night_formal-B3-s2024_SPPC_th-0.919_p-93_seed2024/detector.pth",
+      "sha256": "3af98704e27a54c1857e46df9484ae28d06323bd9e47c8ee838206317f4d18ad"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/models/generation/runtime/check_model/best_us_formal-B3-s2024_SPPC.pth",
+      "sha256": "0da4c0d366a42f71525440fa7491d4d3c00656c49e2bc9b3dd074a356332e4ea"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/models/ssc/model.pth",
+      "sha256": "ca3dc4c8a96d9b93ada39cc97f099016c6254e3cd6ec8e75a7f313c0500a2691"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/report.txt",
+      "sha256": "5becfaa84d6478e8701b4c9bb6b48fade9e0e7e1a60ea9c5c0504fe23fbc56d6"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/result.json",
+      "sha256": "99175f0b618330a5b379aeee5544937a48f99872737f0993e3adf944d702ac8b"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/data/predictions.npz",
+      "bytes": 10070,
+      "sha256": "164a903a70da872556ae0f90c8d39f7f080c53d06f087fb7d85d938ee6dcbeba",
+      "original_source": "runs/us-dt-full-coverage-20261207/continuous_scores.npz"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/data/train.pkl",
+      "bytes": 3322,
+      "sha256": "93934f6a32855e5041517fde4c865587de5f5cf92fc186c3bc49ba8bdd902229",
+      "original_source": "runs/us-dt-full-coverage-20261207/train.pkl"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/data/validation.pkl",
+      "bytes": 880,
+      "sha256": "700cfba85d125e77ed3df6fab3a2f1be997a7c14036b4714bcc3a5607a1c98d3",
+      "original_source": "runs/us-dt-full-coverage-20261207/validation.pkl"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/data/validation_scores.npz",
+      "bytes": 478,
+      "sha256": "2292a6ad2800d62a950605f74bf687f74f4d2e9c42e6bd4ee22caaa84430156a",
+      "original_source": "runs/us-dt-full-coverage-20261207/validation_scores.npz"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/models/detector.pth",
+      "bytes": 59977372,
+      "sha256": "fc5450d071024b56a31fb54ff838969163d7eaaf497c95d1d4f218167881e4f3",
+      "original_source": "runs/us-dt-full-coverage-20261207/detector.pth"
+    }
+  ]
+}

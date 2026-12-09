@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "original18_records_preserved": true,
+  "description": "Explicitly selected formal updates; use these where a scenario has an updated record",
+  "updates": [
+    {
+      "scenario": "US-DT",
+      "method": "Gen+GCAD+RaSR",
+      "selected_result": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/result.json",
+      "metrics": {
+        "TP": 3483,
+        "TN": 3459,
+        "FP": 24,
+        "FN": 0,
+        "precision": 0.9931565440547476,
+        "recall": 1.0,
+        "FPR": 0.0068906115417743325,
+        "FNR": 0.0,
+        "accuracy": 0.9965546942291128,
+        "f1_score": 0.9965665236051502,
+        "auroc": 0.9996715930186808,
+        "auprc": 0.9996722519031536
+      },
+      "original_result": "formal_experiments/Gen_GCAD_RaSR/US-DT/result.json",
+      "release": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/release.json"
+    }
+  ]
+}

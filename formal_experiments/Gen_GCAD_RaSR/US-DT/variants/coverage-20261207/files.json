@@ -1,0 +1,104 @@
+{
+  "files": [
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/calibration.json",
+      "bytes": 594,
+      "sha256": "76dffa1f26821f0f337a3960d2f236c593a78b911d3b237e22c8c088f386aa20"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/confirmation-lock.json",
+      "bytes": 1279,
+      "sha256": "2e7f1afcf174f4cff58ac632246e8daa9acf37d9aed2e19ef46764f80adae023"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/declaration.json",
+      "bytes": 2742,
+      "sha256": "603008b0a20aa33954fc5befb6e0d1721a7c50b534840512dc33b17278d41173"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/files.json",
+      "bytes": 3324,
+      "sha256": "65dc4ef79015afeeaa4715aa7a28f5c54531254f0a7ec8ec6e885b0779056cf5"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/formal-before.json",
+      "bytes": 53379,
+      "sha256": "d895c76c24da4b605ebb9eafa083d188d555eb57b795b5b4215cc52807268e12"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/recipe.json",
+      "bytes": 1056,
+      "sha256": "41bbb2a42a3d17b35aca6852e912e86d680ee6b5e509903000896c77e908839a"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/replay.json",
+      "bytes": 531,
+      "sha256": "6b2207455207b40a6fdbea35d990ded5d0c880080058f0e93a2e5b88c867272a"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/result.json",
+      "bytes": 1139,
+      "sha256": "894662380669bd8038903ffee9ed1c0d1e844277ac578072ed48b24ddf8a6dfa"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/run_control.py",
+      "bytes": 10109,
+      "sha256": "e90b535d26801500c61d9260a45dd1987ec1bc536cd7fed936252849c14dad1c"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/seal.json",
+      "bytes": 910,
+      "sha256": "c3aef289a6278154dccf966bf5c9dc93ee82fbfe9deb738038d72bfb5910b1d0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/seal_control.py",
+      "bytes": 2533,
+      "sha256": "d93e2d1f9bf86281a99c40edbef3d1b13dc1fffde88386ab595939ab86212ad0"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/tests.xml",
+      "bytes": 3859,
+      "sha256": "9bd2726d89a3f74657f39fc5022f4e14f4888aa07115873cb5201fc201a2011f"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/train.log",
+      "bytes": 534,
+      "sha256": "4e08f6028dc103d013ab8272903fa37e9fd037c2119353d49ef88386bbf43e2a"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/_internal/verification.json",
+      "bytes": 82,
+      "sha256": "eb290658c98c4889dafc4e0aa4098ceb3a2b996fbc723716a3c70d5c905abff9"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/bundle-manifest.json",
+      "bytes": 1552,
+      "sha256": "3a136d481737adb7b7182c401f80478ac01852ffd11a8b6cc67ee3e3f11d7405"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/portable.json",
+      "bytes": 2006,
+      "sha256": "f94bacea4ce8b8f210bb49a2982aa4034956dc203654dabec9cf50d5f61cd8ec"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/release.json",
+      "bytes": 533,
+      "sha256": "509067b3409c9ff52f2b60897bdaeb961d674d873823fc1d4c6018487d07b09a"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/report.txt",
+      "bytes": 2993,
+      "sha256": "cc7e8b5558314f25a55794427e287b6cbeeef9f5a7659b5a3bc151d238f98777"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/result.json",
+      "bytes": 879,
+      "sha256": "0815cc666435fb309fd9a5b9edb56d403c19245b5fdb89ac051b724ac67a4bd8"
+    },
+    {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/selection.json",
+      "bytes": 327,
+      "sha256": "94f1618b2dabef16e2863ec5954b80561c17f617a750f19be31fe54160b5db8e"
+    }
+  ]
+}

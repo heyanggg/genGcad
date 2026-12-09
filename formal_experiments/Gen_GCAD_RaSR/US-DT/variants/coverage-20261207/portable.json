@@ -1,0 +1,51 @@
+{
+  "dataset": "us",
+  "source": "daytime",
+  "target": "night",
+  "seed": 2024,
+  "method": "Gen_GCAD_RaSR",
+  "detector": {
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "score": "mean",
+    "percentile": 93.0,
+    "seed": 2024,
+    "input_feature": "hour",
+    "scoring_batch_size": 1,
+    "split": "coverage",
+    "calibration_views": false,
+    "threshold": 0.0025854412326589225
+  },
+  "assets": {
+    "tof_generated": {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_true.pkl",
+      "sha256": "7500660089535c7f1cc250db9146973b349c88276cd8132278832b9199ad7fcf"
+    },
+    "normal": {
+      "path": "formal_experiments/datasets/test/us/night/normal.pkl",
+      "sha256": "afc8138967467e3a24ce68c64a496409017537b680698aa19f2c85befa65f03a"
+    },
+    "attack": {
+      "path": "formal_experiments/datasets/test/us/night/attack.pkl",
+      "sha256": "daebbcbeed00ad6e540bd41d2ee9a8f8bd93308a4a9857f121ef727e21d04a69"
+    },
+    "detector": {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/models/detector.pth",
+      "sha256": "fc5450d071024b56a31fb54ff838969163d7eaaf497c95d1d4f218167881e4f3"
+    },
+    "cached_scores": {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/data/predictions.npz",
+      "sha256": "164a903a70da872556ae0f90c8d39f7f080c53d06f087fb7d85d938ee6dcbeba"
+    },
+    "saved_training": {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/data/train.pkl",
+      "sha256": "93934f6a32855e5041517fde4c865587de5f5cf92fc186c3bc49ba8bdd902229"
+    },
+    "saved_validation": {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/data/validation.pkl",
+      "sha256": "700cfba85d125e77ed3df6fab3a2f1be997a7c14036b4714bcc3a5607a1c98d3"
+    }
+  }
+}

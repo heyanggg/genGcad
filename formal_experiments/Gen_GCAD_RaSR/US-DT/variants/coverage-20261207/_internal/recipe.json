@@ -1,0 +1,34 @@
+{
+  "dataset": "us",
+  "source": "daytime",
+  "target": "night",
+  "seed": 2024,
+  "method": "Gen_GCAD_RaSR",
+  "detector": {
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "score": "mean",
+    "percentile": 93.0,
+    "seed": 2024,
+    "input_feature": "hour",
+    "scoring_batch_size": 1,
+    "split": "coverage",
+    "calibration_views": false
+  },
+  "assets": {
+    "tof_generated": {
+      "path": "formal_experiments/Gen_GCAD_RaSR/US-DT/data/generation/runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_formal-B3-s2024_seq_filter_true.pkl",
+      "sha256": "7500660089535c7f1cc250db9146973b349c88276cd8132278832b9199ad7fcf"
+    },
+    "normal": {
+      "path": "formal_experiments/datasets/test/us/night/normal.pkl",
+      "sha256": "afc8138967467e3a24ce68c64a496409017537b680698aa19f2c85befa65f03a"
+    },
+    "attack": {
+      "path": "formal_experiments/datasets/test/us/night/attack.pkl",
+      "sha256": "daebbcbeed00ad6e540bd41d2ee9a8f8bd93308a4a9857f121ef727e21d04a69"
+    }
+  }
+}

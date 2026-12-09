@@ -1,0 +1,26 @@
+US-DT 正式结果更新
+
+完整模型 Gen+GCAD+RaSR：99.656652%。
+Gen+RaSR 消融组：97.019499%。
+旧完整模型92.300557%组保留，不覆盖原数据或记录。
+
+阅读入口
+正式更新索引：formal_experiments/selected_updates.json。
+新完整组：formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/。
+消融组：formal_experiments/Gen_RaSR/US-DT/。
+根目录原18组结果汇总保留历史内容；遇到已有正式更新的场景，以上述更新索引中的所选版本为准。
+
+换电脑恢复
+1. 克隆 codex/smartgen-gcad-rasr 分支。
+2. 按根目录release.json、README和docs/MIGRATION.md恢复基础18组数据，使用项目已有软件环境。
+3. 从新完整组目录release.json中的链接下载补充ZIP，放到项目上一级目录；无需再次下载原大包，也不调用生成服务。
+4. 执行：
+   python tools/us_dt_formal.py restore --directory .. --check-only
+   python tools/us_dt_formal.py restore --directory ..
+   python tools/us_dt_formal.py verify
+   python tools/us_dt_formal.py replay --device cuda --output runs/us-dt-complete-replay-new.json
+5. 消融组按docs/GEN_RASR.md恢复和复评，使用它自己的模型与生成数据。
+
+完整组附件只补充所选新模型、54条训练数据、14条验证数据及分数，原68条TOF数据及生成原件复用基础包。报告、配置、选择记录及复评代码直接在Git分支中阅读；不用让阅读者解压后才能了解项目。
+
+新完整组复用已有68条TOF数据，采用现有正常覆盖划分；网络、15epoch、Adam0.001、均值分数和p93规则保持不变。完整设置与来源记录在组内_internal，原实验记录和旧配置不改写。
