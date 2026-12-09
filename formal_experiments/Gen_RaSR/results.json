@@ -168,6 +168,27 @@
         "auroc": 1.0,
         "auprc": 1.0
       }
+    },
+    {
+      "id": "FR-DT-Gen_RaSR",
+      "scenario": "FR-DT",
+      "method": "Gen_RaSR",
+      "status": "正式消融实验组",
+      "path": "formal_experiments/Gen_RaSR/FR-DT",
+      "metrics": {
+        "TP": 952,
+        "TN": 923,
+        "FP": 29,
+        "FN": 0,
+        "precision": 0.9704383282364933,
+        "recall": 1.0,
+        "FPR": 0.03046218487394958,
+        "FNR": 0.0,
+        "accuracy": 0.9847689075630253,
+        "f1_score": 0.9849974133471289,
+        "auroc": 1.0,
+        "auprc": 1.0
+      }
     }
   ]
 }

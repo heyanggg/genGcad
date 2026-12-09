@@ -102,4 +102,4 @@ python smartgen.py evaluate --scenario SP-ST --limit 32 --output runs/restore-ch
 <!-- GEN_RASR_FORMAL -->
 ## Gen+RaSR 正式消融实验
 
-收录8组Gen+RaSR所选正式实验，见[结果汇总](formal_experiments/Gen_RaSR/results.json)及[恢复与复评说明](docs/GEN_RASR.md)。报告、配置和代码可直接阅读；数据与所选模型按组存放于本目录release.json列出的Release附件。原18组记录不变。
+收录9组Gen+RaSR所选正式实验，见[结果汇总](formal_experiments/Gen_RaSR/results.json)及[恢复与复评说明](docs/GEN_RASR.md)。报告、配置和代码可直接阅读；数据与所选模型按组存放于本目录release.json列出的Release附件。原18组记录不变。

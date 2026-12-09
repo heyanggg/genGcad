@@ -19194,7 +19194,7 @@
     {
       "path": "README.md",
       "bytes": 6246,
-      "sha256": "339bd9e1b200875c12249c40757db6caa5aa89646db0f6a47f4699fb92d8d414"
+      "sha256": "39f5fabf8ade4389dd2d958c53b9cf8bbe030976133a471d6e78f75f01f89436"
     },
     {
       "path": "SmartGen/archiving.py",

@@ -1,0 +1,517 @@
+{
+  "scenario": "FR-DT",
+  "files": [
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/exit.json",
+      "bytes": 1019,
+      "sha256": "ec4673bd28487423168a63cc9814b5f6f17eec2fa21365eee20b95eeedf3c747",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/exit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/input_audit.json",
+      "bytes": 3714,
+      "sha256": "9b830c058d583610d8bee470f4bde174af2b90458e1e5ac0060d9063a2589918",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/input_audit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/prompt.txt",
+      "bytes": 11240,
+      "sha256": "b6dd9e1d56e74a3505d011c317b3f61bf47f00229c82fd85742c4059c13692cc",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/prompt.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/request.json",
+      "bytes": 176,
+      "sha256": "a66aba1c4f3e25ba89a2dea557d6de6fd9faffccb6279957f07edcc5ac1078c9",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/request.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/response.txt",
+      "bytes": 1552,
+      "sha256": "3433528f98b4d549f5b8eb97749c6aa34f4f022969c39b0f99d5a05613dd64ed",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/response.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/stderr.txt",
+      "bytes": 14714,
+      "sha256": "fb1b4aa104f9546c58407e8cf77e5565403c881f2419ef76fbcc2b0cbd939b67",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/stderr.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/stdout.txt",
+      "bytes": 1554,
+      "sha256": "891b9f597611b8bc24f68e19a9069988bf27490e7d8a99a3366dbac968f0f164",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/stdout.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/worker-claim.json",
+      "bytes": 62,
+      "sha256": "987176960e6fe47edecac5d3c78d53f0244c7889385df50c405edaa78ddb5a56",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/worker-claim.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-00/worker-timing.json",
+      "bytes": 38,
+      "sha256": "865f08a5d1a3e7e5d4caa49690800aba18d6d25b23915b836ff7040ce0bae8df",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-00/worker-timing.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/exit.json",
+      "bytes": 1019,
+      "sha256": "ec4673bd28487423168a63cc9814b5f6f17eec2fa21365eee20b95eeedf3c747",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/exit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/input_audit.json",
+      "bytes": 4194,
+      "sha256": "68b53f88e5f3a6d0ddcae925296ec2d6b7d531d19e084dd099efd299f751dcc0",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/input_audit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/prompt.txt",
+      "bytes": 11361,
+      "sha256": "acca7f25db95292170b904c4a86b0202670e7ffb940e328f47e2aadd911dff7d",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/prompt.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/request.json",
+      "bytes": 176,
+      "sha256": "2cb559e09c7a9d21d91e8366082ce93e0809caeb608bc285e8fb22044e2839f5",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/request.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/response.txt",
+      "bytes": 1887,
+      "sha256": "7f010bbea982ba63d05c62e7b3005136d465531be64ede600062bcd1b69dd1a5",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/response.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/stderr.txt",
+      "bytes": 15170,
+      "sha256": "21a73466cf784821c21b9ba01e0ebc1cfce6f4dc157468d16f7c27e552f8bfb5",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/stderr.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/stdout.txt",
+      "bytes": 1889,
+      "sha256": "8edb41eccf0059193f5379bf2c551dbe02fc5ba744ae293fed1e9e640c510ba3",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/stdout.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/worker-claim.json",
+      "bytes": 63,
+      "sha256": "555bb3fa871a7c8169a1d67d000ee0afebfef5c479084c6f4cab8a5383d45846",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/worker-claim.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-01/worker-timing.json",
+      "bytes": 39,
+      "sha256": "07cb0f916614f0b7cd2aa889c7b1ec6404a50eddd89ed14992c512835752c870",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-01/worker-timing.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/exit.json",
+      "bytes": 1019,
+      "sha256": "ec4673bd28487423168a63cc9814b5f6f17eec2fa21365eee20b95eeedf3c747",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/exit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/input_audit.json",
+      "bytes": 5853,
+      "sha256": "70e0d2cf66efe25264e43783062f8924a063d8c1b85c6d9d8e67f10fa5352b63",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/input_audit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/prompt.txt",
+      "bytes": 11981,
+      "sha256": "cc72fd16e9dc9613fc86fb0dcb21830439b996f2b2ce617811690e18ca5748f3",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/prompt.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/request.json",
+      "bytes": 176,
+      "sha256": "08d26bc28c2345c24511479bcf0bda28375b13123d98ff71f7cc09f32e528e6a",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/request.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/response.txt",
+      "bytes": 1853,
+      "sha256": "daab5bbd35f8b2909fd1c0151d97d9acd0f8caf8ad31576bde99176b5efc1234",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/response.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/stderr.txt",
+      "bytes": 15755,
+      "sha256": "cd8e3b207713c1ed788ae72fe485be3bfba32c9191616a03af6693a6fe18a643",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/stderr.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/stdout.txt",
+      "bytes": 1855,
+      "sha256": "7fdaf21e7849a9bbde3476ffe076ae1af93b5a7f9f09771d4fcbd2c4d4c496f0",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/stdout.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/worker-claim.json",
+      "bytes": 63,
+      "sha256": "92a92c076f4363675f8a46e33e5679086b29b522d70d64c95a6a82816dd7e1f3",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/worker-claim.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-02/worker-timing.json",
+      "bytes": 39,
+      "sha256": "72b7f92e2553277eed11fb26e3193b4c7f82f1604622fa30882a1bce7ff5d183",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-02/worker-timing.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/exit.json",
+      "bytes": 1019,
+      "sha256": "ec4673bd28487423168a63cc9814b5f6f17eec2fa21365eee20b95eeedf3c747",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/exit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/input_audit.json",
+      "bytes": 4600,
+      "sha256": "d29b0f4cf88b6edd7ba180ba370983d619ca311d445f2f29aa95ac787b7860dc",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/input_audit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/prompt.txt",
+      "bytes": 11465,
+      "sha256": "91145fea607b5821f83e87e412d5ccc74474d09da1937cf7d49b66a71c9035bb",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/prompt.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/request.json",
+      "bytes": 176,
+      "sha256": "b00faa41474732989ae7ea1af2b415f1754265e27c6d749dd8b9edf0e7355146",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/request.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/response.txt",
+      "bytes": 2110,
+      "sha256": "5b04ce04ff4200b8b52d187b0ea37772680a0325df8dee28693ece2f151d500a",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/response.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/stderr.txt",
+      "bytes": 15496,
+      "sha256": "8e8737864a97a599a2fc4c35a1345cfaf3236de50d2aa625482ccfefd430052a",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/stderr.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/stdout.txt",
+      "bytes": 2112,
+      "sha256": "b398ad1cf62d0410f0c21d7fa04ca3a70f8b379a945f78f35fdb89b1664920bb",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/stdout.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/worker-claim.json",
+      "bytes": 62,
+      "sha256": "34f411a14b5065e068d47ee05abe074b211654d05d5a69dc5f06568c3568b715",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/worker-claim.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-03/worker-timing.json",
+      "bytes": 39,
+      "sha256": "c13fee02e3318c7229b6ac3e0c01d362eb3596346b79b161e1bc41c1330daace",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-03/worker-timing.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/exit.json",
+      "bytes": 1019,
+      "sha256": "ec4673bd28487423168a63cc9814b5f6f17eec2fa21365eee20b95eeedf3c747",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/exit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/input_audit.json",
+      "bytes": 6854,
+      "sha256": "bb8716d97f805792097ea71cd5a9ae5fa7fd1a3d398e563aea59d6450b67b956",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/input_audit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/prompt.txt",
+      "bytes": 11896,
+      "sha256": "fdf10f664ccb2e53c2f0c1098ca7a8ff3f4abec7f7838ef0c5d71fe0e6d2fef0",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/prompt.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/request.json",
+      "bytes": 176,
+      "sha256": "894ea882559d0590b88cf93f6836024e074666bde4f2c518514f98d15dbb0b9e",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/request.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/response.txt",
+      "bytes": 1947,
+      "sha256": "36c0c8d6445e1599f910b3e3a5970d20900a4892e12d93365ddcf68c6a653a02",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/response.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/stderr.txt",
+      "bytes": 15764,
+      "sha256": "4a5c0f846747895e52cfa78cc1edc11fcf78392e7b0279fc3b4227aab580ab67",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/stderr.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/stdout.txt",
+      "bytes": 1949,
+      "sha256": "ba0ba300f01edee69e75eac551bc78a7727fec60c1fb59db079611a578c178c2",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/stdout.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/worker-claim.json",
+      "bytes": 63,
+      "sha256": "bdbb60348ee7d31d6b81c2861c8cedeb2334b263ceb624ed8243037193c0ee7e",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/worker-claim.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-04/worker-timing.json",
+      "bytes": 39,
+      "sha256": "3833e9c2c04797a4c6cd2421c9026a4c9b4a4cef439d80314c95190e0e0c46bc",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-04/worker-timing.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/exit.json",
+      "bytes": 1019,
+      "sha256": "ec4673bd28487423168a63cc9814b5f6f17eec2fa21365eee20b95eeedf3c747",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/exit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/input_audit.json",
+      "bytes": 2195,
+      "sha256": "5e33d11ba875bc99353f23f4e4d05b40cf99f229c9fcc68e7c19f796d995ec2c",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/input_audit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/prompt.txt",
+      "bytes": 11068,
+      "sha256": "ac05b96637b70f0f0e74e4880f512807b767db18ca9e0df1c99f4e700d4bcfea",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/prompt.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/request.json",
+      "bytes": 176,
+      "sha256": "c17de1109dd254eaf3c36660a9a7629bb0456d1cff219769ce0061876512d900",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/request.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/response.txt",
+      "bytes": 1776,
+      "sha256": "dc3d2366c9dd5fd2ee525e0ef1e276e820ba61d7b547e344a7fb6d43b6e8c305",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/response.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/stderr.txt",
+      "bytes": 14765,
+      "sha256": "2f436e5b59a9d0fb193c66d2e977c8b6af385d423f2ef226d9677ceb267b1321",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/stderr.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/stdout.txt",
+      "bytes": 1778,
+      "sha256": "64d3249bcc07df3a69db42e6fde655a228dece43deebddfaf4de88d1470d3c3a",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/stdout.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/worker-claim.json",
+      "bytes": 63,
+      "sha256": "a8266a1b5b33c5fa848a3aa00b1223c56bce03fe757516793f8c8f9b104028d8",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/worker-claim.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-05/worker-timing.json",
+      "bytes": 39,
+      "sha256": "1d4fb78bd1267bc7576d216a08d6af849751c711807fde770ba2d15fd44667c4",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-05/worker-timing.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/exit.json",
+      "bytes": 1019,
+      "sha256": "ec4673bd28487423168a63cc9814b5f6f17eec2fa21365eee20b95eeedf3c747",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/exit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/input_audit.json",
+      "bytes": 2869,
+      "sha256": "865d6792272b2737133f68aa898ede5db2952e829cd649f273ad24f128247742",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/input_audit.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/prompt.txt",
+      "bytes": 11204,
+      "sha256": "0a2d1a37cd4c33ff1a16fe687610791a3850c40773b71f1b4e00c551fe587a32",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/prompt.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/request.json",
+      "bytes": 176,
+      "sha256": "b363ad91c5a5a465bd88ea54890965cf37b894965a089f9947458a2114c9ba74",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/request.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/response.txt",
+      "bytes": 1904,
+      "sha256": "1287a619d71bec8deb03c38c1d5a68d677e5f45fbaaea5a14e91931c807023c9",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/response.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/stderr.txt",
+      "bytes": 15029,
+      "sha256": "1b0f8be3aa78e2eac9ed662fe6a262b3112b106a840e4b837434c8b41190273e",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/stderr.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/stdout.txt",
+      "bytes": 1906,
+      "sha256": "539a83d00c3ae443bd66454052780b446f5c9231f38825ece4602751c56b9da7",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/stdout.txt"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/worker-claim.json",
+      "bytes": 63,
+      "sha256": "bbd9a3d523cd4e8a38356ea1fc7338c386ac673892c6d420cc5cc3ae8e87d73c",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/worker-claim.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/calls/call-06/worker-timing.json",
+      "bytes": 39,
+      "sha256": "3c4c0eb58704f3b1f1cb3e725efd7355610defa74591efdcd633fe1ec507f2ae",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/calls/call-06/worker-timing.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/generation-authorization.json",
+      "bytes": 896,
+      "sha256": "f6cd03828585148755f1ced60d061c2dbfa885f68b9331af0a509905905273f8",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/generation-authorization.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/generation-summary.json",
+      "bytes": 370,
+      "sha256": "ef494e4b9e55aab51d6471610f371530a988c1a315b363fd8d751636e3420c3a",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/generation-summary.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/history-review.json",
+      "bytes": 3804,
+      "sha256": "5d1d543107422eb4637e20822908cdb5fcc4256f34c17e23f14d2c09593da316",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/history-review.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/lineage.json",
+      "bytes": 14641,
+      "sha256": "d7607a78c904dd74b85b74cb599611a6fcf358ace0f88240d5605e9d90966897",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/lineage.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/selection.json",
+      "bytes": 281,
+      "sha256": "568ad091d73772f97c31ff559121586f77721f1b7b0a37be0f54f3dbc1efffd0",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/selection.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/tof.json",
+      "bytes": 376,
+      "sha256": "133923b7229bc8fbd568e927db4fc95266b7f9aa22585d2b2a0f10c600ca0bd3",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/tof.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/generation/tof.log",
+      "bytes": 807,
+      "sha256": "5330a79a6c68a65c3f95590d7a297302844fe8454160f409a8f1e6b766e80b15",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/tof.log"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/selected/code-fingerprints.json",
+      "bytes": 8440,
+      "sha256": "13226f14b627ecb0289a57d2be9365dc65d16b9f21fef417e1dc33e276601c4a",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/code-fingerprints.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/selected/files.json",
+      "bytes": 19240,
+      "sha256": "c64368cfe933b6ce635d7c0b2953f4cb2b8a42aa21418ad619497916f43c8ad2",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/files.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/selected/history-review.json",
+      "bytes": 3804,
+      "sha256": "5d1d543107422eb4637e20822908cdb5fcc4256f34c17e23f14d2c09593da316",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/history-review.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/selected/run.json",
+      "bytes": 424,
+      "sha256": "1c7b7e23b0ac3ec43074bd343c57c51e827b140904fa06d5819446927419c2ec",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/run.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/selected/seal.json",
+      "bytes": 2042,
+      "sha256": "afec889b5b928fc341364e11a875c6af3e066894eb73ab2ccf5b21878d691fc0",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/seal.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/selected/summary.json",
+      "bytes": 2754,
+      "sha256": "21588c82ef7f76c32fbb41ac1774236d8972084a49aca9436baa4b9a0de345c0",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/summary.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/selected/tests.xml",
+      "bytes": 44730,
+      "sha256": "f0ba67adbdf3048b6c92fd3d03e66f0a7d2b2783452c4ec874dc468065c424dd",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/tests.xml"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/_internal/selected/verification.json",
+      "bytes": 88,
+      "sha256": "305f44ce97028e9bbb3d3c3a0267348d55dc934a1103c7392a2e93c1818a0f38",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/verification.json"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/data/detector/train.pkl",
+      "bytes": 1376,
+      "sha256": "4bf15300d90d1d6083583e79729eede3912bd57525661c4d094ba3b74cf02c87",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/detector/train.pkl"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/data/detector/validation.pkl",
+      "bytes": 368,
+      "sha256": "f7dd259c110f6e9527fbe3f09d3aad15e0e7bb2b4a66c49c25cb753676134a64",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/detector/validation.pkl"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/data/generated.pkl",
+      "bytes": 1728,
+      "sha256": "ce44a06f158ab5c115c8cb9ef22bd535a6a16e1fa045f1488dc9e0ed3d8a8b32",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/runtime/filter_data/fr/night/fr_night_generation_SPPC_th=0.92_portable-B3-s2024_seq.pkl"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/data/predictions.npz",
+      "bytes": 3279,
+      "sha256": "07c363bf3756ef1aeb2fc160238a8f92a5f21456172bbaca403a4a04af037e58",
+      "original_source": "formal_experiments/Gen_RaSR/FR-DT/predictions.npz"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/data/tof.pkl",
+      "bytes": 1728,
+      "sha256": "ce44a06f158ab5c115c8cb9ef22bd535a6a16e1fa045f1488dc9e0ed3d8a8b32",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/runtime/filter_data/fr/night/fr_night_generation_SPPC_th=0.92_portable-B3-s2024_seq_filter_true.pkl"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/models/detector.pth",
+      "bytes": 59788764,
+      "sha256": "5747c3e39b5c31d8be9506ecab138e356a799a5aeb25961d14ec1f213fd902fa",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/detector/detector.pth"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/FR-DT/models/tof/best_fr_portable-B3-s2024_SPPC.pth",
+      "bytes": 59790366,
+      "sha256": "92910b8beb9a1e32c62645f4b44cb24eb4bc84a29c1f71e142552686fef57e1a",
+      "original_source": "runs/gen-rasr-fr-dt-20261209/runtime/check_model/best_fr_portable-B3-s2024_SPPC.pth"
+    }
+  ],
+  "includes_only_selected_model": true,
+  "alternative_experiment_models_included": false
+}

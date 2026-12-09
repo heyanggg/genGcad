@@ -7,6 +7,7 @@ import argparse
 import base64
 import copy
 import hashlib
+import http.client
 import json
 from pathlib import Path
 import shutil
@@ -30,6 +31,7 @@ SOURCES={
  'FR-MT':('gen-rasr-fr-mt-rerun-20261207','gen-rasr-fr-mt-rerun-20261207'),
  'SP-DT':('gen-rasr-sp-dt-pool-calibration-20261207','gen-rasr-sp-dt-20261207'),
  'US-DT':('gen-rasr-us-dt-20261207','gen-rasr-us-dt-20261207'),
+ 'FR-DT':('gen-rasr-fr-dt-20261209','gen-rasr-fr-dt-20261209'),
 }
 
 def ref(path):
@@ -38,6 +40,36 @@ def ref(path):
 def exact_text(path):
     """Git Data API text content must preserve CRLF as well as UTF-8 bytes."""
     return Path(path).read_bytes().decode('utf-8')
+
+def changed_tree_entries(contents,existing_blobs):
+    """Avoid resending unchanged code/reports after an incremental addition."""
+    entries=[]
+    for name,value in contents.items():
+        raw=value.encode('utf-8')
+        sha=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+        if existing_blobs.get(name)!=sha:
+            entries.append(dict(path=name,mode='100644',type='blob',content=value))
+    return entries
+
+def post_git_tree_chunked(client,base_tree,entries):
+    """Send the same authorized Git Data request in bounded TLS writes.
+
+    Match the already working Release asset transport instead of urllib's
+    single large send through its proxy route. Credentials stay in memory.
+    """
+    body=json.dumps(dict(base_tree=base_tree,tree=entries),ensure_ascii=False).encode('utf-8')
+    connection=http.client.HTTPSConnection('api.github.com',timeout=60)
+    try:
+        connection.putrequest('POST','/repos/heyanggg/genGcad/git/trees')
+        for key,value in {'Authorization':'Bearer '+client.token,'Accept':'application/vnd.github+json',
+            'User-Agent':'SmartGen-formal-organization','Content-Type':'application/json',
+            'Content-Length':str(len(body))}.items():connection.putheader(key,value)
+        connection.endheaders()
+        for offset in range(0,len(body),64*1024):connection.send(body[offset:offset+64*1024])
+        response=connection.getresponse();raw=response.read()
+        if response.status!=201:raise RuntimeError('Git tree HTTP '+str(response.status)+'; inspect remote before retrying')
+        return json.loads(raw)
+    finally:connection.close()
 
 def register_selected():
     registry=p.read(FAMILY/'registry.json')
@@ -248,8 +280,12 @@ def publish():
     contents['formal_experiments/_internal/release-manifest.json']=code_manifest
     contents['release.json']=root_release
     tree_sha=client.api('GET',BASE+'/git/commits/'+head)['tree']['sha']
-    tree=client.api('POST',BASE+'/git/trees',dict(base_tree=tree_sha,
-        tree=[dict(path=name,mode='100644',type='blob',content=text) for name,text in contents.items()]))
+    baseline=client.api('GET',BASE+'/git/trees/'+tree_sha+'?recursive=1')
+    assert not baseline['truncated']
+    existing_blobs={row['path']:row['sha'] for row in baseline['tree'] if row['type']=='blob'}
+    changed=changed_tree_entries(contents,existing_blobs)
+    print('CHANGED_GIT_FILES '+str(len(changed)),flush=True)
+    tree=post_git_tree_chunked(client,tree_sha,changed)
     commit=client.api('POST',BASE+'/git/commits',dict(message='Publish selected Gen+RaSR formal experiments and verified portable assets',
         tree=tree['sha'],parents=[head]))
     assert client.api('GET',BASE+'/git/ref/heads/'+BRANCH)['object']['sha']==head
@@ -272,6 +308,7 @@ def publish():
         release=release['html_url'],groups=list(SOURCES),archives=metadata['archives'],
         nonformal_groups_uploaded=False,original18_records_unchanged=True,main_branch_changed=False,
         git_blob_bytes_verified=len(contents))
+    receipt['changed_git_files']=len(changed)
     p.write(STATE/'publication.json',receipt)
     print(json.dumps(receipt,ensure_ascii=False,indent=2),flush=True)
 

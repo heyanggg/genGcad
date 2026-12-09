@@ -1,0 +1,94 @@
+{
+  "scenario": "FR-DT",
+  "method": "Gen+RaSR",
+  "metrics": {
+    "TP": 952,
+    "TN": 923,
+    "FP": 29,
+    "FN": 0,
+    "precision": 0.9704383282364933,
+    "recall": 1.0,
+    "FPR": 0.03046218487394958,
+    "FNR": 0.0,
+    "accuracy": 0.9847689075630253,
+    "f1_score": 0.9849974133471289,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "original_Gen": {
+    "f1_score": 0.9699,
+    "source": "https://arxiv.org/html/2508.03484v1#S5.T2",
+    "description": "Paper Table2 SmartGen F1; project DT corresponds to paper TT"
+  },
+  "Gen_GCAD_F1": 0.9719244512506381,
+  "Gen_GCAD_RaSR_F1": 0.9916666666666667,
+  "difference_from_Gen_percentage_points": 1.5097413347128885,
+  "difference_from_full_percentage_points": -0.6669253319537827,
+  "within_requested_comparison_range": true,
+  "generation": {
+    "completed_calls": 7,
+    "failed_calls": 0,
+    "actual_cli_calls": 7,
+    "raw_text_sequences": 28,
+    "sequences_per_call": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "format_corrected_calls": 0,
+    "actual_model": "gpt-5.6-sol",
+    "reused_full_model_responses": false,
+    "all_prompts_only_removed_GCAD": true,
+    "all_SSC_example_records_unchanged": true
+  },
+  "selection": {
+    "mode": "I+J joint original SSC",
+    "forced_origin_quota": null,
+    "reused_archived_selection": true,
+    "original_count": 319,
+    "augmentation_count": 392,
+    "calls": 7,
+    "actual_prompt_examples": 47,
+    "actual_J_prompt_examples": 16,
+    "new_generation_calls": 0
+  },
+  "tof": {
+    "input_count": 28,
+    "first_pass_count": 28,
+    "final_count": 28,
+    "output_path": "filter_data/fr/night/fr_night_generation_SPPC_th=0.92_portable-B3-s2024_seq_filter_true.pkl",
+    "data": "runtime/filter_data/fr/night/fr_night_generation_SPPC_th=0.92_portable-B3-s2024_seq_filter_true.pkl",
+    "sha256": "ce44a06f158ab5c115c8cb9ef22bd535a6a16e1fa045f1488dc9e0ed3d8a8b32"
+  },
+  "calibration": {
+    "threshold": 3.108180081844328,
+    "parameters": {
+      "epochs": 5,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "score": "mean",
+      "percentile": 97.5,
+      "seed": 2024,
+      "input_feature": "hour",
+      "scoring_batch_size": 64,
+      "split": "coverage",
+      "calibration_views": true
+    },
+    "train_count": 22,
+    "validation_count": 6,
+    "calibration_count": 72,
+    "input_sha256": "ce44a06f158ab5c115c8cb9ef22bd535a6a16e1fa045f1488dc9e0ed3d8a8b32",
+    "checkpoint_sha256": "5747c3e39b5c31d8be9506ecab138e356a799a5aeb25961d14ec1f213fd902fa",
+    "target_test_read": false
+  },
+  "test_used_for_parameter_selection": false,
+  "parameter_searches": 0,
+  "new_scenarios_run": 1,
+  "github_modified": false,
+  "existing_formal_records_overwritten": false
+}

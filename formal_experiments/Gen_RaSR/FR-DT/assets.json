@@ -1,0 +1,20 @@
+{
+  "path_base": "repository root",
+  "files": [
+    {
+      "path": "runs/gen-rasr-fr-dt-20261209/detector/detector.pth",
+      "bytes": 59788764,
+      "sha256": "5747c3e39b5c31d8be9506ecab138e356a799a5aeb25961d14ec1f213fd902fa"
+    },
+    {
+      "path": "runs/gen-rasr-fr-dt-20261209/detector/train.pkl",
+      "bytes": 1376,
+      "sha256": "4bf15300d90d1d6083583e79729eede3912bd57525661c4d094ba3b74cf02c87"
+    },
+    {
+      "path": "runs/gen-rasr-fr-dt-20261209/detector/validation.pkl",
+      "bytes": 368,
+      "sha256": "f7dd259c110f6e9527fbe3f09d3aad15e0e7bb2b4a66c49c25cb753676134a64"
+    }
+  ]
+}

@@ -86,7 +86,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "339bd9e1b200875c12249c40757db6caa5aa89646db0f6a47f4699fb92d8d414",
+      "sha256": "39f5fabf8ade4389dd2d958c53b9cf8bbe030976133a471d6e78f75f01f89436",
       "previous_sha256": [
         "9b9fd2a90959189b88c51196760819d2837380036529f00ca848d039bb8446b6",
         "bbb01768993ac32f780b2017a0fdd993143290b58f01521fc0c85c5cc96e220b",
@@ -117,7 +117,7 @@
     },
     {
       "path": "formal_experiments/_internal/release-manifest.json",
-      "sha256": "b3385c7c22dec425f975f005fced837bdea9c242a1a7c9a71655508bc74150d7",
+      "sha256": "3e351fba1ff09deb74b3ffabbb7a7f4593d74fa9f2085b011f889d7d76373f28",
       "previous_sha256": [
         "0aa86de3dc470f0eff66fc5a0359461eed5866cabb418d2b004bffc5d0726cc7",
         "0ea0e1d0fe67f08f4e53209f908007b824a84b52bb1e20393e6e1fa582961e34",
@@ -138,6 +138,7 @@
         "d1a719fa174bf89a3f6be40cc9c55ba2d4f24f9be1806846007cda30e4a0bc8c",
         "d611a104b366bbc59179c1c47fd7b173073b77509e06ff91956be097022af258",
         "e7ece22e8e04aee4eef8249d19e0143d3e9390a55a08d4860d14d8af6e5990a0",
+        "ec65cba0634bb96b4ca36cf1a0177819a605eae938c9c9613d94b717c0fe9598",
         "fcadaa1cc680c92464c8bf12246117b5f96538aedfbdebe0b390d6dd6a24c89a",
         "fd380d57f8626158f72e9a288e7bcee07ad2891d65016c3ba868170feccf1a0f",
         "fdbf25af932dcd08d5ccbc07824fbb30ba15789cc64067da303919e8e83ca7b6",
@@ -245,7 +246,7 @@
   },
   "local_gen_rasr_revision": {
     "local_only": true,
-    "scenario": "US-DT",
+    "scenario": "FR-DT",
     "configuration": "configs/gen_rasr.json",
     "algorithms_changed": false,
     "separate_generation_and_detector_required": true,

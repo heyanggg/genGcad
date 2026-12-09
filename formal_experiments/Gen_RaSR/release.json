@@ -11,7 +11,8 @@
     "US-ST",
     "FR-MT",
     "SP-DT",
-    "US-DT"
+    "US-DT",
+    "FR-DT"
   ],
   "archives": [
     {
@@ -69,9 +70,16 @@
       "sha256": "93e0850d0cb0e92a85a87a8cb0ce3bd63021e5efcc938fb0c986f466819aa4f9",
       "scenario": "US-DT",
       "url": "https://github.com/heyanggg/genGcad/releases/download/gen-rasr-formal-20261207/gen-rasr-us-dt-formal-20261207.zip"
+    },
+    {
+      "archive": "gen-rasr-fr-dt-formal-20261207.zip",
+      "bytes": 110978386,
+      "sha256": "05df2a3ca58c3cbbfdc7f36c0d1a68cd503c83efbe278bc12cbd6129afe0fb64",
+      "scenario": "FR-DT",
+      "url": "https://github.com/heyanggg/genGcad/releases/download/gen-rasr-formal-20261207/gen-rasr-fr-dt-formal-20261207.zip"
     }
   ],
-  "bytes": 891317894,
+  "bytes": 1002296280,
   "requires_base_release": "release.json at repository root",
   "availability": "published",
   "release_url": "https://github.com/heyanggg/genGcad/releases/tag/gen-rasr-formal-20261207"

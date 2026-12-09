@@ -6,8 +6,7 @@ import pytest
 from tools import gen_rasr_release as release
 
 def test_publication_scope_only_selected_scenarios():
-    assert set(release.SOURCES)=={'SP-ST','US-ST','FR-ST','SP-MT','US-MT','FR-MT','SP-DT','US-DT'}
-    assert 'FR-DT' not in release.SOURCES
+    assert set(release.SOURCES)=={dataset+'-'+task for dataset in ('SP','US','FR') for task in ('ST','DT','MT')}
 
 @pytest.mark.parametrize('scenario',list(release.SOURCES))
 def test_portable_selected_recipe_matches_canonical_parameters(scenario):
@@ -55,7 +54,7 @@ def test_publication_requires_replay_for_every_selected_group():
     release.validate_publication()
 
 def test_previous_replay_cannot_cover_newly_added_group(monkeypatch):
-    monkeypatch.setattr(release,'SOURCES',dict(release.SOURCES,**{'FR-DT':('unconfirmed','unconfirmed')}))
+    monkeypatch.setattr(release,'SOURCES',dict(release.SOURCES,**{'XX-DT':('unconfirmed','unconfirmed')}))
     with pytest.raises(AssertionError):
         release.validate_publication()
 
@@ -88,6 +87,32 @@ def test_publication_preserves_sealed_crlf_bytes(tmp_path):
     source=tmp_path/'record.json'
     source.write_bytes(b'{\r\n  "sealed": true\r\n}\r\n')
     assert release.exact_text(source).encode('utf-8')==source.read_bytes()
+
+def test_incremental_tree_skips_only_byte_identical_existing_files():
+    value='sealed\r\n'
+    raw=value.encode('utf-8')
+    sha=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+    changed=release.changed_tree_entries({'same.txt':value,'new.txt':'new','different.txt':'changed'},
+        {'same.txt':sha,'different.txt':'old'})
+    assert [row['path'] for row in changed]==['new.txt','different.txt']
+
+def test_git_tree_chunk_transport_preserves_exact_json(monkeypatch):
+    from types import SimpleNamespace
+    chunks=[]
+    class Connection:
+        def __init__(self,host,timeout):assert host=='api.github.com' and timeout==60
+        def putrequest(self,method,path):assert method=='POST' and path.endswith('/git/trees')
+        def putheader(self,*args):pass
+        def endheaders(self):pass
+        def send(self,value):chunks.append(value)
+        def getresponse(self):return SimpleNamespace(status=201,read=lambda:b'{"sha":"tree"}')
+        def close(self):pass
+    monkeypatch.setattr(release.http.client,'HTTPSConnection',Connection)
+    entries=[dict(path='report.txt',content='正式结果'*30000)]
+    result=release.post_git_tree_chunked(SimpleNamespace(token='test-only'),'base',entries)
+    assert result=={'sha':'tree'}
+    assert len(chunks)>1 and max(map(len,chunks))<=64*1024
+    assert json.loads(b''.join(chunks))==dict(base_tree='base',tree=entries)
 
 def test_restore_recovers_original_prediction_record_without_unknown_overwrite(tmp_path):
     (tmp_path/'data').mkdir()
