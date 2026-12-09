@@ -7,12 +7,13 @@ AGENTS.md                      后续实验约定：先查对应完整正式组�
 smartgen.py                    换电脑后的统一入口，默认不启动实验
 configs/portable.json          9组Gen+GCAD+RaSR的相对路径、资产摘要、调用上限与配置
 configs/gen_gcad.json          另外9组Gen+GCAD的相对路径、模型、数据及原阈值
-configs/gen_rasr.json          Gen+RaSR逐组消融配置；已配置SP-ST、US-ST、FR-ST、SP-MT、US-MT、FR-MT，固定复用原SSC输入
+configs/gen_rasr.json          Gen+RaSR九场景逐组消融配置，固定复用原SSC输入；配置存在不代表已经运行
 configs/publication.json       17组基础包的原发布设置；当前包清单以release.json为准
 docs/MIGRATION.md              新电脑安装、恢复、运行与排错
 docs/COMMANDS.md               每个阶段的命令和输出位置
 docs/PUBLICATION.md            上传位置及后续分支清理安排
 docs/PAPER_WRITING_GUIDE.md     GCAD前三模块的论文组织约定
+docs/GEN_RASR.md               Gen+RaSR所选正式记录、增量恢复和复评命令
 docs/LOCAL_CLEANUP.md           本地整理范围、外部归档位置与恢复方式
 environment.yml               Python3.8.20 / PyTorch2.2.0 / CUDA11.8
 requirements-runtime.txt       当前核心Python依赖
@@ -58,10 +59,11 @@ rasr_research/                  完整融合项目运行代码
   generation-policy.json       生成范围与暂停策略
   formal_records/              旧工作流程使用的原始记录，不改写
   runs/                       仅保留历史归档说明；当前入口不读取旧运行目录
-  backups/                    当前18组及FR-MT备用组的四个正式发布ZIP
+  backups/                    原18组及备用组发布包、Gen+RaSR按场景划分的增量ZIP
 
 tools/
   gen_rasr_experiment.py        单组Gen+RaSR流程、结果报告和完整性归档；不调用生成模型
+  gen_rasr_release.py           Gen+RaSR所选正式组的增量打包、显式上传、恢复和只读复评
   portable_project.py          迁移入口实现，复用当前SSC/TOF/检测器
   build_portable.py            从冻结正式组生成相对路径配置
   check_portable.py            解压目录离线验收，不训练不生成
@@ -74,6 +76,7 @@ tools/
 formal_experiments/             结果汇总，不放项目代码
   Gen_GCAD/                    本地9组结果
   Gen_GCAD_RaSR/               9组完整项目结果
+  Gen_RaSR/                    独立生成的Gen+RaSR正式消融组；results.json与release.json为本系列索引
   Gen_GCAD/FR-MT/variants/p85/  FR-MT正式备用参数组
   datasets/                    共用数据与固定语义向量
     semantic_embeddings/       正式流程统一读取的3份冻结动作语义向量
@@ -124,4 +127,5 @@ SP-MT参考历史记录后的恢复：runs/gen-rasr-sp-mt-fullpool-20261204/prof
   18组主记录：9组Gen+GCAD + 9组Gen+GCAD+RaSR，另有FR-MT正式备用参数组。
   18组以两个17组基础ZIP加FR-MT补充ZIP共同恢复；备用组另有小补充包。
   当前发布分支：codex/smartgen-gcad-rasr。大包和文本均已发布。
-  本次仅整理本地，不同步修改GitHub，不推送本地混合历史或项目外归档。
+  Gen+RaSR所选正式组单独增量上传；具体场景与附件见formal_experiments/Gen_RaSR/release.json。
+  不推送本地混合历史、未采用实验或项目外归档。

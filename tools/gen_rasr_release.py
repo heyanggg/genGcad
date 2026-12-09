@@ -29,6 +29,7 @@ SOURCES={
  'US-MT':('gen-rasr-us-mt-20261204','gen-rasr-us-mt-20261204'),
  'FR-MT':('gen-rasr-fr-mt-rerun-20261207','gen-rasr-fr-mt-rerun-20261207'),
  'SP-DT':('gen-rasr-sp-dt-pool-calibration-20261207','gen-rasr-sp-dt-20261207'),
+ 'US-DT':('gen-rasr-us-dt-20261207','gen-rasr-us-dt-20261207'),
 }
 
 def ref(path):
@@ -47,7 +48,21 @@ def register_selected():
         seal=p.read(source/'seal.json'); assert seal['completed']
         for item in p.read(source/'files.json')['files']:
             assert p.digest(p.inside(source,item['path']))==item['sha256']
-        summary=p.read(source/'summary.json');assert summary['within_requested_comparison_range']
+        summary=p.read(source/'summary.json')
+        reference=None
+        if scenario=='US-DT':
+            # The sealed original summary refers to the unchanged old full group.
+            # A later explicit human selection authorizes the new full reference;
+            # never edit the sealed summary to make the old comparison look true.
+            from tools.us_dt_formal import selected_reference, VARIANT
+            upper=selected_reference()
+            assert summary['original_Gen']['f1_score'] < summary['metrics']['f1_score'] < upper
+            reference=dict(authority=p.read(VARIANT/'selection.json')['authority'],
+                original_full_reference_f1=summary['Gen_GCAD_RaSR_F1'],
+                selected_full_reference_f1=upper,
+                selected_full_result=(VARIANT/'result.json').relative_to(ROOT).as_posix(),
+                original_sealed_summary_unchanged=True)
+        else:assert summary['within_requested_comparison_range']
         folder.mkdir(exist_ok=True)
         for target,origin in [('recipe.json','recipe.json'),('calibration.json','detector/calibration.json'),
             ('result.json','result.json'),('predictions.npz','detector/continuous_scores.npz'),
@@ -59,6 +74,27 @@ def register_selected():
             status='正式消融实验组',source_run=source.relative_to(ROOT).as_posix(),
             authority='Human 2026-12-07: upload selected formal groups and each newly successful group before continuing',
             source_records_preserved=True,new_generation_calls=0,new_training_runs=0))
+        if reference:
+            p.write(folder/'comparison-reference.json',reference)
+            # Keep the initial execution comparison as provenance, while the
+            # public report uses the explicitly selected complete-model update.
+            shutil.copy2(source/'summary.json',folder/'source-execution-summary.json')
+            current=copy.deepcopy(summary)
+            current['initial_full_model_reference_f1']=current['Gen_GCAD_RaSR_F1']
+            current['Gen_GCAD_RaSR_F1']=reference['selected_full_reference_f1']
+            current['difference_from_full_percentage_points']=100*(current['metrics']['f1_score']-current['Gen_GCAD_RaSR_F1'])
+            current['within_requested_comparison_range']=True
+            current['comparison_reference']=reference
+            p.write(folder/'summary.json',current)
+            (folder/'report.txt').write_text(
+                'US-DT Gen+RaSR 正式消融实验组\n\n'
+                'F1：{:.6f}%\nPrecision：{:.6f}%\nRecall：{:.6f}%\nFPR：{:.6f}%\nFNR：{:.6f}%\n'.format(
+                    *(100*summary['metrics'][k] for k in ['f1_score','precision','recall','FPR','FNR']))+
+                'AUROC：{auroc}\nAUPRC：{auprc}\nTP/TN/FP/FN：{TP}/{TN}/{FP}/{FN}\n'.format(**summary['metrics'])+
+                '\n所选完整模型F1：{:.6f}%；原Gen参考：{:.4f}%。\n'.format(100*reference['selected_full_reference_f1'],100*summary['original_Gen']['f1_score'])+
+                '18次独立生成，72条原始序列，TOF保留71条，56条训练、15条验证；不修改RaSR。\n'
+                '本组使用自己的模型、生成数据和原p93规则，未借用完整模型权重或数据。\n'
+                '原始执行汇总及旧完整模型参照见source-execution-summary.json；当前选择见comparison-reference.json。\n',encoding='utf-8')
         p.write(folder/'assets.json',dict(path_base='repository root',
             files=[ref(source/'detector'/name) for name in ['detector.pth','train.pkl','validation.pkl']]))
         p.write(folder/'seal.json',dict(scenario=scenario,method='Gen_RaSR',

@@ -1,0 +1,15 @@
+US-DT Gen+RaSR 正式消融实验组
+
+F1：97.019499%
+Precision：94.211523%
+Recall：100.000000%
+FPR：6.144129%
+FNR：0.000000%
+AUROC：1.0
+AUPRC：1.0
+TP/TN/FP/FN：3483/3269/214/0
+
+所选完整模型F1：99.656652%；原Gen参考：87.7000%。
+18次独立生成，72条原始序列，TOF保留71条，56条训练、15条验证；不修改RaSR。
+本组使用自己的模型、生成数据和原p93规则，未借用完整模型权重或数据。
+原始执行汇总及旧完整模型参照见source-execution-summary.json；当前选择见comparison-reference.json。

@@ -11,6 +11,7 @@ Gen+RaSR 保留 SmartGen 的 TSS、SSC、GSS、生成和 TOF，以及 RaSR C/T/S
 | US-MT | 92.199397% |
 | FR-MT | 97.826087% |
 | SP-DT | 96.684613% |
+| US-DT | 97.019499% |
 
 结果、报告和配置在 `formal_experiments/Gen_RaSR/<场景>/`。FR-ST 使用用户指定的96.174863%，不是98.876404%的其他记录。具体运行设置保存在各组 `recipe.json`、`calibration.json` 和 `selection.json`，原记录不覆盖；`portable.json` 给出同一所选结果的可迁移资产位置。
 
@@ -40,6 +41,9 @@ python tools/gen_rasr_release.py replay --scenario SP-MT --device cuda --output 
 python tools/gen_rasr_release.py replay --scenario US-MT --device cuda --output runs/us-mt-formal-replay.json
 python tools/gen_rasr_release.py replay --scenario FR-MT --device cuda --output runs/fr-mt-formal-replay.json
 python tools/gen_rasr_release.py replay --scenario SP-DT --device cuda --output runs/sp-dt-formal-replay.json
+python tools/gen_rasr_release.py replay --scenario US-DT --device cuda --output runs/us-dt-formal-replay.json
 ```
 
 复评读取各组自己的所选模型、阈值与测试集，核对保存的预测，不生成、不训练、不修改原结果。根目录原18组发布索引和正式记录保持不变；Gen+RaSR使用独立索引与增量附件。
+
+US-DT 当前所选完整模型 F1 为99.656652%，见 `formal_experiments/selected_updates.json` 和 `docs/US_DT_UPDATE.txt`。旧92.300557%完整组及消融组原始执行汇总均保留，消融组的 `comparison-reference.json` 明确记录此次用户选定的新完整模型对照。

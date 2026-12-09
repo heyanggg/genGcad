@@ -1,0 +1,31 @@
+{
+  "completed_calls": 18,
+  "failed_calls": 0,
+  "actual_cli_calls": 18,
+  "raw_text_sequences": 72,
+  "sequences_per_call": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "format_corrected_calls": 0,
+  "actual_model": "gpt-5.6-sol",
+  "reused_full_model_responses": false,
+  "all_prompts_only_removed_GCAD": true,
+  "all_SSC_example_records_unchanged": true
+}

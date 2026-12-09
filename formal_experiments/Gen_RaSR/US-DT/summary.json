@@ -1,0 +1,113 @@
+{
+  "scenario": "US-DT",
+  "method": "Gen+RaSR",
+  "metrics": {
+    "TP": 3483,
+    "TN": 3269,
+    "FP": 214,
+    "FN": 0,
+    "precision": 0.9421152285637003,
+    "recall": 1.0,
+    "FPR": 0.0614412862474878,
+    "FNR": 0.0,
+    "accuracy": 0.9692793568762561,
+    "f1_score": 0.9701949860724234,
+    "auroc": 1.0,
+    "auprc": 1.0
+  },
+  "original_Gen": {
+    "f1_score": 0.877,
+    "source": "https://arxiv.org/html/2508.03484v1#S5.T2",
+    "description": "Paper Table2 SmartGen F1; project DT corresponds to paper TT"
+  },
+  "Gen_GCAD_F1": 0.9035871045860452,
+  "Gen_GCAD_RaSR_F1": 0.9965665236051502,
+  "difference_from_Gen_percentage_points": 9.319498607242338,
+  "difference_from_full_percentage_points": -2.6371537532726808,
+  "within_requested_comparison_range": true,
+  "generation": {
+    "completed_calls": 18,
+    "failed_calls": 0,
+    "actual_cli_calls": 18,
+    "raw_text_sequences": 72,
+    "sequences_per_call": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "format_corrected_calls": 0,
+    "actual_model": "gpt-5.6-sol",
+    "reused_full_model_responses": false,
+    "all_prompts_only_removed_GCAD": true,
+    "all_SSC_example_records_unchanged": true
+  },
+  "selection": {
+    "mode": "I+J joint original SSC",
+    "forced_origin_quota": null,
+    "reused_archived_selection": true,
+    "original_count": 1364,
+    "augmentation_count": 3825,
+    "calls": 18,
+    "actual_prompt_examples": 450,
+    "actual_J_prompt_examples": 323,
+    "new_generation_calls": 0
+  },
+  "tof": {
+    "input_count": 72,
+    "first_pass_count": 64,
+    "final_count": 71,
+    "output_path": "filter_data/us/night/us_night_generation_SPPC_th=0.919_portable-B3-s2024_seq_filter_true.pkl",
+    "data": "runtime/filter_data/us/night/us_night_generation_SPPC_th=0.919_portable-B3-s2024_seq_filter_true.pkl",
+    "sha256": "f3e36133d8a3a3fb9186927b05158ff189817aaccc951b48015059e1e7401e29"
+  },
+  "calibration": {
+    "threshold": 0.0037060136673972015,
+    "parameters": {
+      "epochs": 15,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "score": "mean",
+      "percentile": 93.0,
+      "seed": 2024,
+      "input_feature": "hour",
+      "scoring_batch_size": 1,
+      "split": "random80",
+      "calibration_views": false
+    },
+    "train_count": 56,
+    "validation_count": 15,
+    "calibration_count": 15,
+    "input_sha256": "f3e36133d8a3a3fb9186927b05158ff189817aaccc951b48015059e1e7401e29",
+    "checkpoint_sha256": "61028e66d8c1daded3b04cb68c0dc4926753fdaf49567310ee4be5ba443c69c4",
+    "target_test_read": false
+  },
+  "test_used_for_parameter_selection": false,
+  "parameter_searches": 0,
+  "new_scenarios_run": 1,
+  "github_modified": false,
+  "existing_formal_records_overwritten": false,
+  "initial_full_model_reference_f1": 0.9230055658627088,
+  "comparison_reference": {
+    "authority": "Human 2026-12-09: save and upload complete model 99.656652% and Gen+RaSR 97.019499%; retain old 92.300557%, then continue FR-DT",
+    "original_full_reference_f1": 0.9230055658627088,
+    "selected_full_reference_f1": 0.9965665236051502,
+    "selected_full_result": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/result.json",
+    "original_sealed_summary_unchanged": true
+  }
+}

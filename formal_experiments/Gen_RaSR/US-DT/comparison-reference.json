@@ -1,0 +1,7 @@
+{
+  "authority": "Human 2026-12-09: save and upload complete model 99.656652% and Gen+RaSR 97.019499%; retain old 92.300557%, then continue FR-DT",
+  "original_full_reference_f1": 0.9230055658627088,
+  "selected_full_reference_f1": 0.9965665236051502,
+  "selected_full_result": "formal_experiments/Gen_GCAD_RaSR/US-DT/variants/coverage-20261207/result.json",
+  "original_sealed_summary_unchanged": true
+}

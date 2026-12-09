@@ -6,8 +6,8 @@ import pytest
 from tools import gen_rasr_release as release
 
 def test_publication_scope_only_selected_scenarios():
-    assert set(release.SOURCES)=={'SP-ST','US-ST','FR-ST','SP-MT','US-MT','FR-MT','SP-DT'}
-    assert not {'US-DT','FR-DT'} & set(release.SOURCES)
+    assert set(release.SOURCES)=={'SP-ST','US-ST','FR-ST','SP-MT','US-MT','FR-MT','SP-DT','US-DT'}
+    assert 'FR-DT' not in release.SOURCES
 
 @pytest.mark.parametrize('scenario',list(release.SOURCES))
 def test_portable_selected_recipe_matches_canonical_parameters(scenario):
@@ -32,6 +32,18 @@ def test_fr_st_formal_selection_is_96174863_not_previous_98876404():
     assert result['metrics']['f1_score']==pytest.approx(.9617486338797814)
     assert release.p.read(release.FAMILY/'FR-ST/portable.json')['detector']['percentile']==95.
 
+
+def test_us_dt_selected_reference_keeps_original_execution_comparison():
+    group=release.FAMILY/'US-DT'
+    current=release.p.read(group/'summary.json')
+    original=release.p.read(group/'source-execution-summary.json')
+    reference=release.p.read(group/'comparison-reference.json')
+    assert original['Gen_GCAD_RaSR_F1']==.9230055658627088
+    assert original['within_requested_comparison_range'] is False
+    assert current['Gen_GCAD_RaSR_F1']==reference['selected_full_reference_f1']==.9965665236051502
+    assert current['metrics']==original['metrics']
+    assert reference['original_sealed_summary_unchanged']
+
 def test_large_data_stays_in_release_while_code_and_reports_are_readable():
     metadata=release.p.read(release.FAMILY/'release.json')
     assert len(metadata['archives'])==len(release.SOURCES)
@@ -43,7 +55,7 @@ def test_publication_requires_replay_for_every_selected_group():
     release.validate_publication()
 
 def test_previous_replay_cannot_cover_newly_added_group(monkeypatch):
-    monkeypatch.setattr(release,'SOURCES',dict(release.SOURCES,**{'US-DT':('unconfirmed','unconfirmed')}))
+    monkeypatch.setattr(release,'SOURCES',dict(release.SOURCES,**{'FR-DT':('unconfirmed','unconfirmed')}))
     with pytest.raises(AssertionError):
         release.validate_publication()
 

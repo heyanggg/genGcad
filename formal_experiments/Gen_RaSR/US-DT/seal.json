@@ -1,0 +1,65 @@
+{
+  "scenario": "US-DT",
+  "method": "Gen_RaSR",
+  "f1_score": 0.9701949860724234,
+  "files": [
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/assets.json",
+      "bytes": 631,
+      "sha256": "a9046d1b866ecfdc92e786c672ba0b04e28e20a3d45fe10769939fbcfcfefbe5"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/calibration.json",
+      "bytes": 614,
+      "sha256": "e6e217a9ca1e494c70f356071673024ba9ceb73ede041ebf1beecb7916886a56"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/comparison-reference.json",
+      "bytes": 412,
+      "sha256": "1dca60c95f4b87791d6e5fd882c22aaec18d37df6c0e5d663b839b807759cba3"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/generation-summary.json",
+      "bytes": 449,
+      "sha256": "7ce6e067abe7bb59e8775aab0308962aa1655ffa85a17d21eb51d118ab7b0676"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/predictions.npz",
+      "bytes": 10385,
+      "sha256": "d720a603449225bb87f08c3bd6973f9bdf3aa668575647931c78aa6ec3ec76c2"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/recipe.json",
+      "bytes": 7671,
+      "sha256": "1ce984fc54e4fbab2170ccb52517bad79cd16bd3d5535f29aa7547f7cb789c4f"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/report.txt",
+      "bytes": 586,
+      "sha256": "9eb9ec243bb71f165d1bba8464bbea729a989e4cf89378ea33dc31631cbc6870"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/result.json",
+      "bytes": 531,
+      "sha256": "620e662d6f17e9ff5df2780a9269512c628665decd6452983f4021c9dd87190a"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/selection.json",
+      "bytes": 352,
+      "sha256": "2eb73faf662b3e8f9ecbff9f5533d84385839dbcb19e305cd7bd6dd9ca845c58"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/source-execution-summary.json",
+      "bytes": 2867,
+      "sha256": "3c88fed4d5ceb8d01cf727fbac9bf0f89ff207a27dcacb25c300a3eddfde979e"
+    },
+    {
+      "path": "formal_experiments/Gen_RaSR/US-DT/summary.json",
+      "bytes": 3482,
+      "sha256": "6f2274ce0d4c4ceda2f949fc67ed3b017e92b7ef8c97e441200a3bb387e75ae1"
+    }
+  ],
+  "source_files_unchanged": true,
+  "new_generation_calls": 0,
+  "new_training_runs": 0
+}
