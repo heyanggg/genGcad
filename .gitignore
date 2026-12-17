@@ -1,0 +1,7 @@
+_local_archive/
+outputs/
+.venv/
+__pycache__/
+*.pyc
+.agents/
+AGENTS.md

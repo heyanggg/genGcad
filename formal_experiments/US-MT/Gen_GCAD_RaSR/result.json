@@ -1,0 +1,19 @@
+{
+  "id": "Gen_GCAD_RaSR:US-MT",
+  "scenario": "US-NT",
+  "method": "Gen+GCAD+RaSR",
+  "metrics": {
+    "TP": 3209,
+    "TN": 2889,
+    "FP": 320,
+    "FN": 0,
+    "precision": 0.9093227543213375,
+    "recall": 1.0,
+    "FPR": 0.09971953879713306,
+    "FNR": 0.0,
+    "accuracy": 0.9501402306014335,
+    "f1_score": 0.9525081626595429,
+    "auroc": 0.9376878153440567,
+    "auprc": 0.8938529741278457
+  }
+}

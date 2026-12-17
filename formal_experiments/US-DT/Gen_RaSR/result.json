@@ -1,0 +1,19 @@
+{
+  "id": "Gen_RaSR:US-DT",
+  "scenario": "US-TT",
+  "method": "Gen+RaSR",
+  "metrics": {
+    "TP": 3483,
+    "TN": 3374,
+    "FP": 109,
+    "FN": 0,
+    "precision": 0.9696547884187082,
+    "recall": 1.0,
+    "FPR": 0.031294860752225095,
+    "FNR": 0.0,
+    "accuracy": 0.9843525696238875,
+    "f1_score": 0.9845936395759717,
+    "auroc": 1.0,
+    "auprc": 1.0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "scenario": "US-TT",
+  "method": "Gen+GCAD+RaSR",
+  "compression_threshold": 0.919,
+  "responses": 18,
+  "generated": 407,
+  "after_tof": 358,
+  "training": 286,
+  "validation": 72,
+  "detector": {
+    "epochs": 15,
+    "seed": 2024,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0,
+    "input_feature": "hour",
+    "split": "coverage",
+    "score": "mean",
+    "calibration_source": "validation",
+    "percentile": 93,
+    "rtol": 0,
+    "atol": 0,
+    "operator": ">",
+    "threshold": 6.9141146923357155e-06,
+    "rank": 68,
+    "quantile_rule": "ceil(0.93*(n+1)), one-based",
+    "optimizer": "Adam",
+    "shuffle": false,
+    "quantile": "rank"
+  }
+}

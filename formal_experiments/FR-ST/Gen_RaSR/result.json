@@ -1,0 +1,19 @@
+{
+  "id": "Gen_RaSR:FR-ST",
+  "scenario": "FR-ST",
+  "method": "Gen+RaSR",
+  "metrics": {
+    "TP": 88,
+    "TN": 69,
+    "FP": 19,
+    "FN": 0,
+    "precision": 0.822429906542056,
+    "recall": 1.0,
+    "FPR": 0.2159090909090909,
+    "FNR": 0.0,
+    "accuracy": 0.8920454545454546,
+    "f1_score": 0.9025641025641026,
+    "auroc": 1.0,
+    "auprc": 1.0
+  }
+}

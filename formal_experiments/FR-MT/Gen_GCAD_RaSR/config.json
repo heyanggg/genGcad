@@ -1,0 +1,29 @@
+{
+  "scenario": "FR-NT",
+  "method": "Gen+GCAD+RaSR",
+  "compression_threshold": 0.915,
+  "responses": 9,
+  "generated": 90,
+  "after_tof": 90,
+  "training": 90,
+  "validation": 0,
+  "detector": {
+    "epochs": 15,
+    "seed": 2024,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0,
+    "input_feature": "device",
+    "split": "all",
+    "score": "mean",
+    "calibration_source": "training",
+    "percentile": 95,
+    "rtol": 0,
+    "atol": 0,
+    "threshold": 0.00032753654086263833,
+    "optimizer": "Adam",
+    "shuffle": false,
+    "operator": ">=",
+    "quantile": "linear"
+  }
+}

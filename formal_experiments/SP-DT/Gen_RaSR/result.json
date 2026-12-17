@@ -1,0 +1,19 @@
+{
+  "id": "Gen_RaSR:SP-DT",
+  "scenario": "SP-TT",
+  "method": "Gen+RaSR",
+  "metrics": {
+    "TP": 1706,
+    "TN": 1341,
+    "FP": 365,
+    "FN": 0,
+    "precision": 0.8237566393046837,
+    "recall": 1.0,
+    "FPR": 0.21395076201641267,
+    "FNR": 0.0,
+    "accuracy": 0.8930246189917936,
+    "f1_score": 0.9033624569764364,
+    "auroc": 1.0,
+    "auprc": 1.0000000000000002
+  }
+}

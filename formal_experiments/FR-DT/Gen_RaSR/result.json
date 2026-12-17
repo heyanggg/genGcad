@@ -1,0 +1,19 @@
+{
+  "id": "Gen_RaSR:FR-DT",
+  "scenario": "FR-TT",
+  "method": "Gen+RaSR",
+  "metrics": {
+    "TP": 952,
+    "TN": 914,
+    "FP": 38,
+    "FN": 0,
+    "precision": 0.9616161616161616,
+    "recall": 1.0,
+    "FPR": 0.03991596638655462,
+    "FNR": 0.0,
+    "accuracy": 0.9800420168067226,
+    "f1_score": 0.98043254376931,
+    "auroc": 1.0,
+    "auprc": 0.9999999999999999
+  }
+}

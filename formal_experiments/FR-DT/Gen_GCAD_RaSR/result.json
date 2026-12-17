@@ -1,0 +1,19 @@
+{
+  "id": "Gen_GCAD_RaSR:FR-DT",
+  "scenario": "FR-TT",
+  "method": "Gen+GCAD+RaSR",
+  "metrics": {
+    "TP": 952,
+    "TN": 928,
+    "FP": 24,
+    "FN": 0,
+    "precision": 0.9754098360655737,
+    "recall": 1.0,
+    "FPR": 0.025210084033613446,
+    "FNR": 0.0,
+    "accuracy": 0.9873949579831933,
+    "f1_score": 0.9875518672199171,
+    "auroc": 1.0,
+    "auprc": 0.9999999999999999
+  }
+}

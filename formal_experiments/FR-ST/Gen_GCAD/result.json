@@ -1,0 +1,19 @@
+{
+  "id": "Gen_GCAD:FR-ST",
+  "scenario": "FR-ST",
+  "method": "Gen+GCAD",
+  "metrics": {
+    "TP": 88,
+    "TN": 67,
+    "FP": 21,
+    "FN": 0,
+    "precision": 0.8073394495412844,
+    "recall": 1.0,
+    "FPR": 0.23863636363636365,
+    "FNR": 0.0,
+    "accuracy": 0.8806818181818182,
+    "f1_score": 0.8934010152284264,
+    "auroc": 1.0,
+    "auprc": 1.0
+  }
+}

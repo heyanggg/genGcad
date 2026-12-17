@@ -1,0 +1,19 @@
+{
+  "id": "Gen_GCAD_RaSR:SP-MT",
+  "scenario": "SP-NT",
+  "method": "Gen+GCAD+RaSR",
+  "metrics": {
+    "TP": 158,
+    "TN": 126,
+    "FP": 32,
+    "FN": 0,
+    "precision": 0.8315789473684211,
+    "recall": 1.0,
+    "FPR": 0.20253164556962025,
+    "FNR": 0.0,
+    "accuracy": 0.8987341772151899,
+    "f1_score": 0.9080459770114943,
+    "auroc": 0.9525316455696203,
+    "auprc": 0.9294117647058824
+  }
+}

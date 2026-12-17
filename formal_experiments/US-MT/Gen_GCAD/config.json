@@ -1,0 +1,29 @@
+{
+  "scenario": "US-NT",
+  "method": "Gen+GCAD",
+  "compression_threshold": 0.913,
+  "responses": 26,
+  "generated": 297,
+  "after_tof": 297,
+  "training": 297,
+  "validation": 0,
+  "detector": {
+    "epochs": 15,
+    "seed": 2024,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0,
+    "input_feature": "device",
+    "split": "all",
+    "score": "mean",
+    "calibration_source": "source_validation",
+    "percentile": 99,
+    "rtol": 1.1920928955078125e-07,
+    "atol": 0,
+    "threshold": 0.0016054134804289787,
+    "optimizer": "Adam",
+    "shuffle": false,
+    "operator": ">=",
+    "quantile": "linear"
+  }
+}

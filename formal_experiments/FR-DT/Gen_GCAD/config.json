@@ -1,0 +1,29 @@
+{
+  "scenario": "FR-TT",
+  "method": "Gen+GCAD",
+  "compression_threshold": 0.92,
+  "responses": 7,
+  "generated": 28,
+  "after_tof": 25,
+  "training": 20,
+  "validation": 5,
+  "detector": {
+    "epochs": 15,
+    "seed": 2024,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0,
+    "input_feature": "hour",
+    "split": "coverage",
+    "score": "mean",
+    "calibration_source": "generated_pool",
+    "percentile": 95,
+    "rtol": 0,
+    "atol": 0,
+    "threshold": 0.007379854191094637,
+    "optimizer": "Adam",
+    "shuffle": false,
+    "operator": ">=",
+    "quantile": "linear"
+  }
+}

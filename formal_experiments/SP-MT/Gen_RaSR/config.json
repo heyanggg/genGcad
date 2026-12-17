@@ -1,0 +1,29 @@
+{
+  "scenario": "SP-NT",
+  "method": "Gen+RaSR",
+  "compression_threshold": 0.915,
+  "responses": 8,
+  "generated": 126,
+  "after_tof": 119,
+  "training": 112,
+  "validation": 0,
+  "detector": {
+    "epochs": 15,
+    "seed": 2024,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0,
+    "input_feature": "device",
+    "split": "all",
+    "score": "mean",
+    "calibration_source": "training",
+    "percentile": 95,
+    "rtol": 0,
+    "atol": 0,
+    "shuffle": true,
+    "threshold": 0.0001470011135097593,
+    "optimizer": "Adam",
+    "operator": ">=",
+    "quantile": "linear"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "scenario": "SP-TT",
+  "method": "Gen+RaSR",
+  "compression_threshold": 0.917,
+  "responses": 13,
+  "generated": 250,
+  "after_tof": 228,
+  "training": 182,
+  "validation": 46,
+  "detector": {
+    "epochs": 15,
+    "seed": 2024,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0,
+    "input_feature": "hour",
+    "split": "coverage",
+    "score": "mean",
+    "calibration_source": "generated_pool",
+    "percentile": 95,
+    "rtol": 0,
+    "atol": 0,
+    "threshold": 1.5735502529423684e-05,
+    "optimizer": "Adam",
+    "shuffle": false,
+    "operator": ">=",
+    "quantile": "linear"
+  }
+}

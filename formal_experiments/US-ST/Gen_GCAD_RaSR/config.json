@@ -1,0 +1,29 @@
+{
+  "scenario": "US-ST",
+  "method": "Gen+GCAD+RaSR",
+  "compression_threshold": 0.905,
+  "responses": 11,
+  "generated": 207,
+  "after_tof": 197,
+  "training": 158,
+  "validation": 39,
+  "detector": {
+    "epochs": 15,
+    "seed": 2024,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0,
+    "input_feature": "action",
+    "split": "coverage",
+    "score": "mean",
+    "calibration_source": "validation",
+    "percentile": 95,
+    "rtol": 0,
+    "atol": 0,
+    "operator": ">=",
+    "threshold": 0.004887667810544378,
+    "optimizer": "Adam",
+    "shuffle": false,
+    "quantile": "linear"
+  }
+}
