@@ -1,0 +1,92 @@
+{
+  "FR-ST_ARGUS": {
+    "file": "FR-ST_ARGUS.pth",
+    "sha256": "af88f38e1364b441bd5ca0af7f4934e7b672769b1662df078e6a95c21bba19f3",
+    "source": "local"
+  },
+  "FR-ST_TransAE": {
+    "file": "FR-ST_TransAE.pth",
+    "sha256": "32d4021a91dd576c8812cef0f54dea0a160b28ea9afcbca9ffe44e3eddfc86c4",
+    "source": "local"
+  },
+  "FR-TT_ARGUS": {
+    "file": "FR-TT_ARGUS.pth",
+    "sha256": "27c82f70b285d4c6e6f3612886228fd628bba07bd27f6d98d8c1352e5300c900",
+    "source": "local"
+  },
+  "FR-TT_TransAE": {
+    "file": "FR-TT_TransAE.pth",
+    "sha256": "781091df08e2c290ce2030c011fa6339f0acc5c15bcde1184f5f8884d9f93d62",
+    "source": "SmartGen"
+  },
+  "FR-NT_ARGUS": {
+    "file": "FR-NT_ARGUS.pth",
+    "sha256": "e73afe90345b06b1e4d821688087d19d2f5e7814429cb2eab0d2a10baaaaede5",
+    "source": "local"
+  },
+  "FR-NT_TransAE": {
+    "file": "FR-NT_TransAE.pth",
+    "sha256": "ac6201a7c101daff8bf1e4dc93be542dba9fe9d46373768c6fbabe9740221939",
+    "source": "SmartGen"
+  },
+  "SP-ST_ARGUS": {
+    "file": "SP-ST_ARGUS.pth",
+    "sha256": "6a2cc7099d778a75ae0c87037f3ca6a90c54bd3785b3fc419918ba9e1356fa0f",
+    "source": "local"
+  },
+  "SP-ST_TransAE": {
+    "file": "SP-ST_TransAE.pth",
+    "sha256": "124320010ae72f09688c3f0e356980f1c43beb598755b4011db59c14cce6bde4",
+    "source": "local"
+  },
+  "SP-TT_ARGUS": {
+    "file": "SP-TT_ARGUS.pth",
+    "sha256": "0197641d0254506b0da52fe4d8cf2c5f7e9bebde57852bcceacd4a1ee77e9150",
+    "source": "local"
+  },
+  "SP-TT_TransAE": {
+    "file": "SP-TT_TransAE.pth",
+    "sha256": "d3d815c22a887108ba07c974a5cebfddc0dd84812c1f71f808c956a978834514",
+    "source": "SmartGen"
+  },
+  "SP-NT_ARGUS": {
+    "file": "SP-NT_ARGUS.pth",
+    "sha256": "296030b77bf010cd41dce32635fdc59d235fb548d120f1405f457ee19cacc19a",
+    "source": "local"
+  },
+  "SP-NT_TransAE": {
+    "file": "SP-NT_TransAE.pth",
+    "sha256": "ed4f9ee5e68eb5d667cc98204f97a7db9caae2aceda2428cd40177c52bddf8f6",
+    "source": "SmartGen"
+  },
+  "US-ST_ARGUS": {
+    "file": "US-ST_ARGUS.pth",
+    "sha256": "94d4c666a75accd947b9830291bfc3ef42562685e9843ee8a0efb153c0247c41",
+    "source": "local"
+  },
+  "US-ST_TransAE": {
+    "file": "US-ST_TransAE.pth",
+    "sha256": "202f2b4868b8a75b91be825d9de6b83314baf051aa9db8f275263dbaded1a31c",
+    "source": "local"
+  },
+  "US-TT_ARGUS": {
+    "file": "US-TT_ARGUS.pth",
+    "sha256": "8cc050897c5d49b7d0245788b2c58490a7b87374f777cbc5cf92610170d91248",
+    "source": "local"
+  },
+  "US-TT_TransAE": {
+    "file": "US-TT_TransAE.pth",
+    "sha256": "49f40b0962ddc513a7759a5b86e1f56335799f678ba93308e66cf1449918ff21",
+    "source": "SmartGen"
+  },
+  "US-NT_ARGUS": {
+    "file": "US-NT_ARGUS.pth",
+    "sha256": "c7a36d1eb2d576a31de51225797853fd4d4d8d58b41cda2f6cca663e3fd83d08",
+    "source": "local"
+  },
+  "US-NT_TransAE": {
+    "file": "US-NT_TransAE.pth",
+    "sha256": "f53fe3734caa8f69ecb5d6223a0c7c661df91ed93cee350a96a72e611f3cfa07",
+    "source": "local"
+  }
+}
